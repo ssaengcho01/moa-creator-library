@@ -7,6 +7,7 @@ import { Grain } from "./Grain";
 import { Body, Character, Headline } from "./parts";
 import { Bean, Blob, Clock, DrawLine, Ice, Puff, Sfx, Sparkle, SpeedLines, Steam, Sunburst, Tag, useBoil } from "./doodles";
 import { Hi, Kr, SceneDrip, SceneGrind } from "./SsaengCoffee";
+import { Soundtrack } from "./Soundtrack";
 
 import coffeePot from "./lottie/coffeePot.json";
 import mokaPot from "./lottie/mokaPot.json";
@@ -224,5 +225,6 @@ export const SsaengCoffeeNotes: React.FC = () => (
       ))}
     </Series>
     <Grain />
+    <Soundtrack />
   </AbsoluteFill>
 );
