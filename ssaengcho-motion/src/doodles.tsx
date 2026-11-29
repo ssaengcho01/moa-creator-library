@@ -202,11 +202,11 @@ export const Sparkle: React.FC<{ x: number; y: number; size?: number; delay?: nu
 };
 
 // ── Yellow blob shadow under a character ───────────────────
-export const Blob: React.FC<{ x: number; y: number; w: number; delay?: number; seed: string }> = ({ x, y, w, delay = 0, seed }) => {
+export const Blob: React.FC<{ x: number; y: number; w: number; delay?: number; seed: string; fill?: string }> = ({ x, y, w, delay = 0, seed, fill = Y }) => {
   const p = usePop(delay, 160);
   return (
     <Box x={x} y={y} w={w} h={w * 0.22} seed={seed} transform={`scaleX(${p})`}>
-      <ellipse cx={w / 2} cy={w * 0.11} rx={w / 2 - 4} ry={w * 0.11 - 4} fill={Y} stroke={INK} strokeWidth={SW} />
+      <ellipse cx={w / 2} cy={w * 0.11} rx={w / 2 - 4} ry={w * 0.11 - 4} fill={fill} stroke={INK} strokeWidth={SW} />
     </Box>
   );
 };

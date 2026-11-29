@@ -20,12 +20,12 @@ const GROUND = 950;
 const Y = COLORS.yellow;
 
 // Korean line under an English headline, with one highlighted word.
-const Kr: React.FC<{ children: React.ReactNode; delay: number; top: number; left?: number; width?: number }> = ({ children, delay, top, left = 0, width = 1920 }) => (
+export const Kr: React.FC<{ children: React.ReactNode; delay: number; top: number; left?: number; width?: number }> = ({ children, delay, top, left = 0, width = 1920 }) => (
   <Body size={50} weight={700} delay={delay} style={{ position: "absolute", left, width, top }}>
     {children}
   </Body>
 );
-const Hi: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const Hi: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <span style={{ background: Y, padding: "0 10px", borderRadius: 8 }}>{children}</span>
 );
 
@@ -46,7 +46,7 @@ const SceneMorning: React.FC = () => (
 );
 
 // 2. Grinder + bean bag. "FRESH GRIND / 갓 볶은 원두, 바로 갈아서"
-const SceneGrind: React.FC = () => (
+export const SceneGrind: React.FC = () => (
   <AbsoluteFill>
     <AbsoluteFill style={{ alignItems: "center", paddingTop: 60 }}>
       <Headline size={150} delay={2} seed="a1">Fresh Grind</Headline>
@@ -86,7 +86,7 @@ const Mug: React.FC<{ x: number; bottom: number; delay: number }> = ({ x, bottom
 };
 
 // 3. Kettle pour-over into a mug. "SLOW DRIP / 한 방울씩, 천천히"
-const SceneDrip: React.FC = () => (
+export const SceneDrip: React.FC = () => (
   <AbsoluteFill>
     <AbsoluteFill style={{ alignItems: "center", paddingTop: 60 }}>
       <Headline size={150} delay={2} seed="b1">Slow Drip</Headline>
