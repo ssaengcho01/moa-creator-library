@@ -17,8 +17,8 @@ import cup from "./lottie/cup.json";
 import milkBox from "./lottie/milkBox.json";
 import grinder from "./lottie/grinder.json";
 
-export const NOTE_SCENES = [45, 50, 50, 55, 50, 50];
-export const NOTE_TOTAL = NOTE_SCENES.reduce((a, b) => a + b, 0); // 300 frames = 10s
+export const NOTE_SCENES = [45, 50, 50, 55, 50, 110];
+export const NOTE_TOTAL = NOTE_SCENES.reduce((a, b) => a + b, 0); // 360 frames = 12s
 
 const Y = COLORS.yellow;
 const INK = COLORS.ink;
