@@ -160,7 +160,7 @@ const SceneRun: React.FC = () => {
           })}
         </div>
       </Note>
-      <Note src="streamline/tape-yellow.svg" x={1520} y={300} size={260} rot={-6} delay={12} seed="rt" />
+      <Note src="streamline/tape-yellow.svg" x={1585} y={352} size={250} rot={8} delay={12} seed="rt" />
     </AbsoluteFill>
   );
 };
