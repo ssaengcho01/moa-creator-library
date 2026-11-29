@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T07:39:33.136Z",
+  "updatedAt": "2026-11-29T07:16:03.952Z",
   "items": [
     {
       "id": "e6bef2c6feb4ea2976a5",
@@ -25,7 +25,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/RenderComp/free-remotion-templates/tree/main",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-21T06:58:33.552Z",
+        "checkedAt": "2026-11-29T07:16:01.975Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -35,7 +35,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T10:23:52.722Z",
-      "lastSeenAt": "2026-11-21T06:58:35.139Z",
+      "lastSeenAt": "2026-11-29T07:16:03.952Z",
       "updatedAt": "2026-11-14T10:23:52.722Z",
       "usageKo": "강의 영상의 인트로와 이름 자막, 제품 소개 영상의 전환, 성과 발표용 움직이는 차트를 만들 때 필요한 템플릿을 이 모음에서 골라 쓰세요.",
       "stepsKo": [
@@ -1091,8 +1091,8 @@
       "access": "free",
       "accessNote": "가이드 본문이 로그인·결제 없이 공개되어 있음을 확인했습니다. 소개 도구의 사용 요금과는 별개입니다.",
       "firstSeenAt": "2026-11-14T06:25:57.108Z",
-      "lastSeenAt": "2026-11-14T10:55:55.776Z",
-      "updatedAt": "2026-11-14T10:55:55.776Z",
+      "lastSeenAt": "2026-11-29T07:16:03.952Z",
+      "updatedAt": "2026-11-29T07:16:03.952Z",
       "sourceEntryUrl": "https://nifty-licorice-663.notion.site/26-11-10-GPT-414fd99f0e5f81c88c0de2457998b719",
       "originalSocialUrl": "https://www.instagram.com/prompt_what/reel/DfiwBVUSwzW/",
       "collectionMethod": "공개 자료실의 목록 데이터",
@@ -1131,8 +1131,8 @@
       "access": "free",
       "accessNote": "가이드 본문이 로그인·결제 없이 공개되어 있음을 확인했습니다. 소개 도구의 사용 요금과는 별개입니다.",
       "firstSeenAt": "2026-11-14T06:25:57.108Z",
-      "lastSeenAt": "2026-11-14T10:55:55.776Z",
-      "updatedAt": "2026-11-14T10:55:55.776Z",
+      "lastSeenAt": "2026-11-29T07:16:03.952Z",
+      "updatedAt": "2026-11-29T07:16:03.952Z",
       "sourceEntryUrl": "https://nifty-licorice-663.notion.site/26-11-07-GPT-411fd99f0e5f8144abb6c9f05e9aba07",
       "originalSocialUrl": "https://www.instagram.com/prompt_what/reel/Dfbg_dPS-DA/",
       "collectionMethod": "공개 자료실의 목록 데이터",
@@ -1174,8 +1174,8 @@
       "access": "free",
       "accessNote": "가이드 본문이 로그인·결제 없이 공개되어 있음을 확인했습니다. 소개 도구의 사용 요금과는 별개입니다.",
       "firstSeenAt": "2026-11-14T06:25:57.108Z",
-      "lastSeenAt": "2026-11-14T10:55:55.776Z",
-      "updatedAt": "2026-11-14T10:55:55.776Z",
+      "lastSeenAt": "2026-11-29T07:16:03.952Z",
+      "updatedAt": "2026-11-29T07:16:03.952Z",
       "sourceEntryUrl": "https://nifty-licorice-663.notion.site/26-11-07-3-411fd99f0e5f816e92ccd9e6c005f680",
       "originalSocialUrl": "https://www.instagram.com/prompt_what/reel/DfcBUkDSb0y/",
       "collectionMethod": "공개 자료실의 목록 데이터",
@@ -1216,8 +1216,8 @@
       "access": "free",
       "accessNote": "가이드 본문이 로그인·결제 없이 공개되어 있음을 확인했습니다. 소개 도구의 사용 요금과는 별개입니다.",
       "firstSeenAt": "2026-11-14T06:25:57.108Z",
-      "lastSeenAt": "2026-11-14T10:55:55.776Z",
-      "updatedAt": "2026-11-14T10:55:55.776Z",
+      "lastSeenAt": "2026-11-29T07:16:03.952Z",
+      "updatedAt": "2026-11-29T07:16:03.952Z",
       "sourceEntryUrl": "https://app.notion.com/p/3c9fd99f0e5f8155acb3cb607913bee3",
       "originalSocialUrl": "https://www.instagram.com/prompt_what/p/DciaB-vkeV8/",
       "collectionMethod": "공개 자료실의 목록 데이터",
@@ -11166,17 +11166,17 @@
       "id": "promptwhat",
       "name": "프롬왓",
       "url": "https://promptwhat-ai-library.promptwhatt.chatgpt.site/",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-14T10:55:55.776Z",
-      "lastSuccessAt": "2026-11-14T10:55:55.776Z",
-      "itemCount": 205,
-      "newCount": 0,
-      "changedCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
+      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
+      "itemCount": 210,
+      "newCount": 12,
+      "changedCount": 4,
       "error": null,
       "eligibleCount": 5,
       "paidCount": 0,
-      "unverifiedCount": 200
+      "unverifiedCount": 212
     },
     {
       "id": "threeui",
@@ -11214,8 +11214,8 @@
       "id": "djz-workflows",
       "name": "드리프트 존슨 워크플로",
       "url": "https://github.com/MushroomFleet/DJZ-Workflows",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-28T07:39:33.136Z",
       "lastSuccessAt": "2026-11-28T07:39:33.136Z",
       "itemCount": 6,
@@ -11230,10 +11230,10 @@
       "id": "rendercomp",
       "name": "RenderComp 무료 Remotion 템플릿",
       "url": "https://github.com/RenderComp/free-remotion-templates",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-21T06:58:35.139Z",
-      "lastSuccessAt": "2026-11-21T06:58:35.139Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
+      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11246,8 +11246,8 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-28T07:39:33.136Z",
       "lastSuccessAt": "2026-11-28T07:39:33.136Z",
       "itemCount": 5,
@@ -11406,8 +11406,8 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-28T07:39:33.136Z",
       "lastSuccessAt": "2026-11-28T07:39:33.136Z",
       "itemCount": 1,
@@ -11438,10 +11438,10 @@
       "id": "discovered-touzanisaeed-ux-ai-prompts-collection",
       "name": "크리에이터·강사 생산성 · touzanisaeed-ux",
       "url": "https://github.com/touzanisaeed-ux/AI-Prompts-Collection",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-24T09:47:07.750Z",
-      "lastSuccessAt": "2026-11-24T09:47:07.750Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
+      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11726,10 +11726,10 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-26T08:07:58.421Z",
-      "lastSuccessAt": "2026-11-26T08:07:58.421Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
+      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11790,10 +11790,42 @@
       "id": "discovered-webvrdev-webvrdev-labs",
       "name": "크리에이터·강사 생산성 · webvrdev",
       "url": "https://github.com/webvrdev/webvrdev-labs",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-28T07:39:33.136Z",
       "lastSuccessAt": "2026-11-28T07:39:33.136Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-designrevision-shards-dashboard-vue",
+      "name": "디자인·웹 제작 · DesignRevision",
+      "url": "https://github.com/DesignRevision/shards-dashboard-vue",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-jitsengupta-modeltemplate",
+      "name": "디자인·웹 제작 · jitsengupta",
+      "url": "https://github.com/jitsengupta/ModelTemplate",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
+      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -11836,6 +11868,51 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-29T07:16:03.952Z",
+      "newCount": 13,
+      "changedCount": 4,
+      "baseline": false,
+      "sourcesOk": 5,
+      "totalSources": 44,
+      "selectedSourceIds": [
+        "discovered-touzanisaeed-ux-ai-prompts-collection",
+        "discovered-jitsengupta-modeltemplate",
+        "rendercomp",
+        "discovered-create-with-swift-creative-coding-pragma-2025",
+        "promptwhat"
+      ],
+      "selectedCount": 5,
+      "sampledItemIds": [
+        "9d4afb4e00801646aee2",
+        "91545715ab7d03c87c35",
+        "0e7de564b80ec88856bb",
+        "956d30ca5b6e6f3815fa",
+        "fe2c06aa3792e52f51d7",
+        "e6bef2c6feb4ea2976a5",
+        "fa98bd581382184075f5",
+        "c69e5cb5e2ee7058bb2a",
+        "fa72ee6e86503c55c697"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "design system templates fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "motion graphics examples fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "motion graphics examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-11-28T07:39:33.136Z",
       "newCount": 1,
@@ -12846,52 +12923,56 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-11-28T07:39:29.059Z",
+    "at": "2026-11-29T07:15:58.573Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "creator productivity workflow fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "design system templates fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       },
       {
-        "query": "text-to-video tutorial fork:false archived:false",
+        "query": "motion graphics examples fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+      },
+      {
+        "query": "motion graphics examples fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=text-to-video%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-webvrdev-webvrdev-labs"
+      "discovered-designrevision-shards-dashboard-vue",
+      "discovered-jitsengupta-modeltemplate"
     ],
     "errors": [],
-    "poolCount": 32,
+    "poolCount": 34,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 40,
+    "totalSourceCount": 42,
     "selectedSourceIds": [
-      "discovered-a719689614-comfyui-workflow",
-      "discovered-webvrdev-webvrdev-labs",
-      "motion-prompt",
-      "djz-workflows"
+      "discovered-touzanisaeed-ux-ai-prompts-collection",
+      "discovered-jitsengupta-modeltemplate",
+      "rendercomp",
+      "discovered-create-with-swift-creative-coding-pragma-2025",
+      "promptwhat"
     ],
-    "selectedCount": 4,
+    "selectedCount": 5,
     "sampledItemIds": [
-      "20a6099e68a75b1942b0",
-      "0ce89a8a78d897f5ff64",
-      "e8bfd06512ca64cd733d",
-      "3dc16d546e8095e459ae",
-      "55632c35b84be56bc785",
-      "a762e54dd05fea587d05",
-      "e45eddc0e66877bb1d4c",
-      "10f2fa1d7cbb9012bb7d",
-      "216ead7cce5e6a1d03a7",
-      "05f6161d527c70faaeed",
-      "c4ce1712ac69c553c094",
-      "bb9d5a8a0935dce6a3f3"
+      "9d4afb4e00801646aee2",
+      "91545715ab7d03c87c35",
+      "0e7de564b80ec88856bb",
+      "956d30ca5b6e6f3815fa",
+      "fe2c06aa3792e52f51d7",
+      "e6bef2c6feb4ea2976a5",
+      "fa98bd581382184075f5",
+      "c69e5cb5e2ee7058bb2a",
+      "fa72ee6e86503c55c697"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-11-28T07:39:33.151Z"
+    "sampledCount": 9,
+    "selectedAt": "2026-11-29T07:16:03.971Z"
   },
   "policy": {
     "freeOnly": true,
@@ -12903,14 +12984,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-11-28T07:39:33.165Z",
-    "originalItemCount": 1110,
+    "checkedAt": "2026-11-29T07:16:03.987Z",
+    "originalItemCount": 1123,
     "visibleItemCount": 276,
     "excludedCounts": {
       "paid": 606,
-      "unverified": 201,
+      "unverified": 213,
       "outOfScope": 2,
-      "translationPending": 25
+      "translationPending": 26
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -12922,6 +13003,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-11-28T07:39:33.166Z"
+    "updatedAt": "2026-11-29T07:16:03.987Z"
   }
 }
