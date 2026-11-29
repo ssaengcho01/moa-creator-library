@@ -22,13 +22,13 @@ export const TOTAL = SCENES.a + SCENES.b + SCENES.c + SCENES.d - 3 * TRANSITION;
 
 // 1. Beans being ground. "잠 깨는 소리, 쌩—"
 const SceneGrind: React.FC = () => (
-  <AbsoluteFill style={{ background: COLORS.yellow }}>
+  <AbsoluteFill style={{ background: COLORS.black }}>
     <Character data={grinder} x={330} bottom={1010} height={720} delay={4} />
     <Character data={beanBag} x={1590} bottom={1010} height={700} delay={10} />
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", gap: 28 }}>
-      <Headline size={120} delay={14} seed="a1">잠 깨는 소리,</Headline>
-      <Headline size={230} delay={24} seed="a2">쌩—</Headline>
-      <Body size={44} delay={38}>갓 볶은 원두를 매일 직접 갈아요</Body>
+      <Headline size={120} delay={14} seed="a1" color={COLORS.white}>잠 깨는 소리,</Headline>
+      <Headline size={230} delay={24} seed="a2" color={COLORS.yellow}>쌩—</Headline>
+      <Body size={44} delay={38} color={COLORS.white}>갓 볶은 원두를 매일 직접 갈아요</Body>
     </AbsoluteFill>
   </AbsoluteFill>
 );
@@ -73,10 +73,12 @@ const SceneTakeout: React.FC = () => {
   const frame = useCurrentFrame();
   const x = interpolate(frame, [0, 72], [260, 1180]);
   return (
-    <AbsoluteFill style={{ background: COLORS.yellow }}>
+    <AbsoluteFill style={{ background: COLORS.black }}>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 110, gap: 18 }}>
-        <Headline size={120} delay={4} seed="d1">바쁜 아침엔</Headline>
-        <Headline size={120} delay={12} seed="d2">테이크아웃도 쌩—</Headline>
+        <Headline size={120} delay={4} seed="d1" color={COLORS.white}>바쁜 아침엔</Headline>
+        <Headline size={120} delay={12} seed="d2" color={COLORS.white}>
+          테이크아웃도 <span style={{ color: COLORS.yellow }}>쌩—</span>
+        </Headline>
       </AbsoluteFill>
       <div style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, transform: `translateX(${x - 960}px)` }}>
         <Character data={takeoutCup} x={960} bottom={1040} height={600} delay={0} speed={1.2} />
@@ -88,7 +90,7 @@ const SceneTakeout: React.FC = () => {
           right: 0,
           top: 1036,
           height: 6,
-          background: COLORS.ink,
+          background: COLORS.yellow,
         }}
       />
     </AbsoluteFill>

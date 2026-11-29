@@ -3,8 +3,10 @@ import { staticFile } from "remotion";
 
 export const COLORS = {
   yellow: "#FFD43B",
-  paper: "#F5F0E6",
+  paper: "#FFFFFF",
   ink: "#141414",
+  black: "#111111",
+  white: "#FFFFFF",
 };
 
 export const GUMI = "GumiRomance";
