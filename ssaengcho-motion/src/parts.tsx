@@ -1,6 +1,6 @@
 import React from "react";
 import { Lottie, LottieAnimationData } from "@remotion/lottie";
-import { interpolate, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { COLORS, GUMI, PRETENDARD } from "./theme";
 
 // A LottieFiles character that springs up into place after `delay` frames.
@@ -33,6 +33,37 @@ export const Character: React.FC<{
     >
       <Lottie animationData={d} loop playbackRate={speed} style={{ width: "100%", height: "100%" }} />
     </div>
+  );
+};
+
+// A Streamline (Sketchvalley) illustration that pops in; (x, y) is its centre.
+export const Illus: React.FC<{ src: string; x: number; y: number; size: number; delay?: number; flip?: boolean; seed: string }> = ({
+  src,
+  x,
+  y,
+  size,
+  delay = 0,
+  flip,
+  seed,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = spring({ frame: frame - delay, fps, config: { damping: 12, stiffness: 170 } });
+  const boil = useBoil(seed, 1.2);
+  const sway = Math.sin(frame / 9) * 1.2;
+  return (
+    <Img
+      src={staticFile(src)}
+      style={{
+        position: "absolute",
+        left: x - size / 2,
+        top: y - size / 2,
+        width: size,
+        height: size,
+        transform: `${boil} rotate(${sway}deg) scale(${flip ? -p : p}, ${p})`,
+        opacity: p > 0.01 ? 1 : 0,
+      }}
+    />
   );
 };
 
