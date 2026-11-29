@@ -34,7 +34,8 @@ const Note: React.FC<{
   seed: string;
   children?: React.ReactNode;
   pad?: number;
-}> = ({ src, x, y, size, rot = 0, delay = 0, seed, children, pad = 0.2 }) => {
+  box?: [number, number, number, number]; // text area as fractions: top, right, bottom, left
+}> = ({ src, x, y, size, rot = 0, delay = 0, seed, children, pad = 0.2, box }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = spring({ frame: frame - delay, fps, config: { damping: 10, stiffness: 220 } });
@@ -56,7 +57,7 @@ const Note: React.FC<{
         <div
           style={{
             position: "absolute",
-            inset: size * pad,
+            inset: box ? box.map((f) => `${f * size}px`).join(" ") : size * pad,
             display: "flex",
             flexDirection: "column",
             alignItems: "center",
@@ -79,17 +80,17 @@ const Small: React.FC<{ size?: number; children: React.ReactNode }> = ({ size = 
   <div style={{ fontFamily: PRETENDARD, fontWeight: 700, fontSize: size, letterSpacing: "-0.02em" }}>{children}</div>
 );
 
-// 1. YELLOW. The coffee pot wakes up and leaves a note: "Still sleepy?"
+// 1. YELLOW. The coffee pot wakes up and leaves a note: "Coffee first."
 const SceneWake: React.FC = () => (
   <AbsoluteFill style={{ background: Y }}>
     <Blob x={640} y={970} w={520} delay={0} seed="w0" fill={COLORS.white} />
     <Character data={coffeePot} x={640} bottom={985} height={760} delay={0} />
     <Clock x={250} y={240} size={190} delay={6} seed="w1" />
     <Sfx x={420} y={130} text="따르릉" delay={4} seed="w2" rot={8} />
-    <Note src="streamline/note-stack.svg" x={1360} y={540} size={680} rot={4} delay={8} seed="w3" pad={0.2}>
+    <Note src="streamline/note-stack.svg" x={1360} y={540} size={680} rot={4} delay={8} seed="w3" box={[0.17, 0.27, 0.33, 0.11]}>
       <Small size={36}>7:00 AM</Small>
-      <Hand size={120}>{"Still\nsleepy?"}</Hand>
-      <Small size={38}>아직 잠이 덜 깼다면</Small>
+      <Hand size={104}>{"Coffee\nfirst."}</Hand>
+      <Small size={34}>하루는 커피 한 잔부터</Small>
     </Note>
     <Note src="streamline/tape-star.svg" x={1340} y={230} size={300} rot={-4} delay={14} seed="w4" />
     <Sparkle x={1000} y={300} size={60} delay={18} seed="w5" fill={COLORS.white} />
@@ -108,12 +109,12 @@ const SceneVersus: React.FC = () => (
     </Note>
     <Note src="streamline/tape-dot.svg" x={960} y={110} size={240} rot={5} delay={16} seed="v3" />
     <Body size={46} weight={800} delay={18} style={{ position: "absolute", left: 660, width: 600, top: 600 }}>
-      오늘은 어떤 <span style={{ background: COLORS.white, padding: "0 10px", borderRadius: 8 }}>쌩</span>으로?
+      <span style={{ background: COLORS.white, padding: "2px 14px", borderRadius: 8 }}>따뜻하게도, 시원하게도</span>
     </Body>
     <Puff x={430} y={250} delay={12} seed="v4" />
     <Puff x={560} y={220} size={90} delay={22} seed="v5" />
     <Tag x={230} y={380} text="HOT" delay={14} seed="v6" rot={-8} />
-    <Ice x={1220} y={560} size={86} delay={14} seed="v7" />
+    <Ice x={1250} y={780} size={86} delay={14} seed="v7" />
     <Ice x={1680} y={430} size={74} delay={18} seed="v8" />
     <Ice x={1730} y={640} size={90} delay={22} seed="v9" />
     <Tag x={1740} y={210} text="ICE" delay={18} seed="v10" rot={7} />
@@ -133,14 +134,14 @@ const SceneRun: React.FC = () => {
       </Headline>
       <Kr delay={8} top={235} left={80} width={860}>
         <span style={{ display: "block", textAlign: "left" }}>
-          바쁜 아침엔 <Hi>들고 쌩—</Hi>
+          바쁜 출근길엔 <Hi>테이크아웃</Hi>으로
         </span>
       </Kr>
       <DrawLine x={680} y={ground + 4} w={1300} h={30} d="M 0 15 C 250 8, 500 22, 750 14 S 1100 8, 1300 16" delay={0} dur={12} seed="rg" />
       <Blob x={x} y={ground} w={330} seed="rb" />
       <SpeedLines x={x - 170} y={760} delay={4} />
       <Character data={takeoutCup} x={x} bottom={ground + 10} height={680} delay={0} speed={1.3} />
-      <Sfx x={x - 330} y={470} text="쌩—" delay={10} seed="rs" rot={-6} />
+      <Sfx x={x - 330} y={470} text="휙—" delay={10} seed="rs" rot={-6} />
       <Note src="streamline/note-flip.svg" x={1540} y={600} size={600} rot={5} delay={6} seed="rn" pad={0.2}>
         <Hand size={64}>TO DO</Hand>
         <div style={{ marginTop: 18, display: "flex", flexDirection: "column", gap: 10, alignItems: "flex-start" }}>
@@ -181,7 +182,6 @@ const SceneStar: React.FC = () => {
               top: "50%",
               height: "44%",
               background: Y,
-              border: `5px solid ${INK}`,
               transformOrigin: "0% 50%",
               transform: `scaleX(${sweep}) rotate(-1.2deg)`,
               borderRadius: 16,
@@ -192,7 +192,7 @@ const SceneStar: React.FC = () => {
           </Headline>
         </div>
         <Body size={48} weight={700} delay={12} style={{ marginTop: 6 }}>
-          하루가 <Hi>쌩쌩</Hi>해지는 한 잔
+          매일 아침, <Hi>갓 내린</Hi> 한 잔
         </Body>
       </AbsoluteFill>
       <Blob x={340} y={1040} w={330} delay={10} seed="sb1" />

@@ -52,7 +52,7 @@ export const SceneGrind: React.FC = () => (
       <Headline size={150} delay={2} seed="a1">Fresh Grind</Headline>
     </AbsoluteFill>
     <Kr delay={8} top={250}>
-      갓 볶은 원두, <Hi>바로 갈아서</Hi>
+      주문하면 그때, <Hi>원두를 갈아요</Hi>
     </Kr>
     <Blob x={560} y={GROUND} w={420} delay={2} seed="ab1" />
     <Blob x={1400} y={GROUND} w={440} delay={6} seed="ab2" />
