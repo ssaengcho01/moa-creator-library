@@ -49,10 +49,10 @@ const SceneMorning: React.FC = () => (
 export const SceneGrind: React.FC = () => (
   <AbsoluteFill>
     <AbsoluteFill style={{ alignItems: "center", paddingTop: 60 }}>
-      <Headline size={150} delay={2} seed="a1">Fresh Grind</Headline>
+      <Headline size={150} delay={2} seed="a1">Good beans,</Headline>
     </AbsoluteFill>
     <Kr delay={8} top={250}>
-      주문하면 그때, <Hi>원두를 갈아요</Hi>
+      <Hi>좋은 원두는</Hi> 그대로,
     </Kr>
     <Blob x={560} y={GROUND} w={420} delay={2} seed="ab1" />
     <Blob x={1400} y={GROUND} w={440} delay={6} seed="ab2" />
@@ -89,10 +89,10 @@ const Mug: React.FC<{ x: number; bottom: number; delay: number }> = ({ x, bottom
 export const SceneDrip: React.FC = () => (
   <AbsoluteFill>
     <AbsoluteFill style={{ alignItems: "center", paddingTop: 60 }}>
-      <Headline size={150} delay={2} seed="b1">Slow Drip</Headline>
+      <Headline size={150} delay={2} seed="b1">Fair price.</Headline>
     </AbsoluteFill>
     <Kr delay={8} top={250}>
-      한 방울씩, <Hi>천천히</Hi> 내려요
+      <Hi>가격은</Hi> 가볍게
     </Kr>
     <Blob x={760} y={GROUND} w={440} delay={2} seed="bb1" />
     <Character data={kettle} x={760} bottom={GROUND + 10} height={580} delay={2} />
@@ -102,7 +102,7 @@ export const SceneDrip: React.FC = () => (
     <Steam x={1040} y={710} h={140} delay={26} seed="bs2" />
     <Sparkle x={1300} y={520} size={64} delay={16} seed="bsp1" />
     <Sparkle x={420} y={520} size={50} delay={22} seed="bsp2" />
-    <Tag x={1420} y={760} text="Hand Drip" delay={14} seed="bt1" rot={8} />
+    <Tag x={1420} y={760} text="부담 없는 가격" delay={14} seed="bt1" rot={8} />
   </AbsoluteFill>
 );
 

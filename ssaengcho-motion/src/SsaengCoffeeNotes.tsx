@@ -88,9 +88,9 @@ const SceneWake: React.FC = () => (
     <Clock x={250} y={240} size={190} delay={6} seed="w1" />
     <Sfx x={420} y={130} text="따르릉" delay={4} seed="w2" rot={8} />
     <Note src="streamline/note-stack.svg" x={1360} y={540} size={680} rot={4} delay={8} seed="w3" box={[0.17, 0.27, 0.33, 0.11]}>
-      <Small size={36}>7:00 AM</Small>
-      <Hand size={104}>{"Coffee\nfirst."}</Hand>
-      <Small size={34}>하루는 커피 한 잔부터</Small>
+      <Small size={36}>SSAENG COFFEE</Small>
+      <Hand size={110}>{"Open\nat 7"}</Hand>
+      <Small size={34}>아침 7시부터 문 열어요</Small>
     </Note>
     <Note src="streamline/tape-star.svg" x={1340} y={230} size={300} rot={-4} delay={14} seed="w4" />
     <Sparkle x={1000} y={300} size={60} delay={18} seed="w5" fill={COLORS.white} />
@@ -109,7 +109,7 @@ const SceneVersus: React.FC = () => (
     </Note>
     <Note src="streamline/tape-dot.svg" x={960} y={110} size={240} rot={5} delay={16} seed="v3" />
     <Body size={46} weight={800} delay={18} style={{ position: "absolute", left: 660, width: 600, top: 600 }}>
-      <span style={{ background: COLORS.white, padding: "2px 14px", borderRadius: 8 }}>따뜻하게도, 시원하게도</span>
+      <span style={{ background: COLORS.white, padding: "2px 14px", borderRadius: 8 }}>뭘 골라도 부담 없이</span>
     </Body>
     <Puff x={430} y={250} delay={12} seed="v4" />
     <Puff x={560} y={220} size={90} delay={22} seed="v5" />
@@ -134,7 +134,7 @@ const SceneRun: React.FC = () => {
       </Headline>
       <Kr delay={8} top={235} left={80} width={860}>
         <span style={{ display: "block", textAlign: "left" }}>
-          바쁜 출근길엔 <Hi>테이크아웃</Hi>으로
+          출근 전 <Hi>7시</Hi>, 들러서 바로 픽업
         </span>
       </Kr>
       <DrawLine x={680} y={ground + 4} w={1300} h={30} d="M 0 15 C 250 8, 500 22, 750 14 S 1100 8, 1300 16" delay={0} dur={12} seed="rg" />
@@ -145,7 +145,7 @@ const SceneRun: React.FC = () => {
       <Note src="streamline/note-flip.svg" x={1540} y={600} size={600} rot={5} delay={6} seed="rn" pad={0.2}>
         <Hand size={64}>TO DO</Hand>
         <div style={{ marginTop: 18, display: "flex", flexDirection: "column", gap: 10, alignItems: "flex-start" }}>
-          {["출근 준비", "9시 회의", "커피 챙기기"].map((t, i) => {
+          {["알람 끄기", "출근 준비", "7시 커피 픽업"].map((t, i) => {
             const done = i < 2 || tick > 0.5;
             return (
               <div key={t} style={{ display: "flex", alignItems: "center", gap: 14 }}>
@@ -192,7 +192,7 @@ const SceneStar: React.FC = () => {
           </Headline>
         </div>
         <Body size={48} weight={700} delay={12} style={{ marginTop: 6 }}>
-          매일 아침, <Hi>갓 내린</Hi> 한 잔
+          아침 <Hi>7시</Hi>, 가볍게 즐기는 한 잔
         </Body>
       </AbsoluteFill>
       <Blob x={340} y={1040} w={330} delay={10} seed="sb1" />
@@ -203,6 +203,7 @@ const SceneStar: React.FC = () => {
       <Note src="streamline/note-bubble-yellow.svg" x={1290} y={520} size={300} rot={6} delay={18} seed="s2" pad={0.2}>
         <Hand size={46}>{"Good\nmorning!"}</Hand>
       </Note>
+      <Tag x={1650} y={300} text="OPEN 7:00" delay={16} seed="s8" rot={6} size={44} />
       <Steam x={930} y={430} h={110} delay={10} seed="s3" />
       <Steam x={990} y={420} h={130} delay={18} seed="s4" />
       <Sparkle x={640} y={560} size={60} delay={16} seed="s5" />
