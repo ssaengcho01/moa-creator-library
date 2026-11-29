@@ -3,7 +3,7 @@ import { AbsoluteFill, interpolate, Series, useCurrentFrame } from "remotion";
 import { COLORS, PRETENDARD } from "./theme";
 import { Grain } from "./Grain";
 import { Body, Character, Headline, Illus } from "./parts";
-import { Bean, BeanArc, Blob, DrawLine, Drips, Ice, Puff, Sfx, Sparkle, SpeedLines, Steam, Sunburst, Tag, useBoil } from "./doodles";
+import { Bean, BeanArc, Blob, Coins, DrawLine, Drips, Ice, PriceTag, Puff, Sfx, Sparkle, SpeedLines, Steam, Sunburst, Tag, useBoil } from "./doodles";
 
 import grinder from "./lottie/grinder.json";
 import beanBag from "./lottie/beanBag.json";
@@ -100,9 +100,11 @@ export const SceneDrip: React.FC = () => (
     <Mug x={1010} bottom={GROUND + 6} delay={6} />
     <Steam x={990} y={720} h={120} delay={18} seed="bs1" />
     <Steam x={1040} y={710} h={140} delay={26} seed="bs2" />
-    <Sparkle x={1300} y={520} size={64} delay={16} seed="bsp1" />
+    <Sparkle x={1190} y={430} size={64} delay={16} seed="bsp1" />
+    <PriceTag x={1470} top={320} delay={10} seed="bpt" />
+    <Coins x={1360} y={915} delay={16} seed="bcn" />
     <Sparkle x={420} y={520} size={50} delay={22} seed="bsp2" />
-    <Tag x={1420} y={760} text="부담 없는 가격" delay={14} seed="bt1" rot={8} />
+    <Tag x={1520} y={770} text="부담 없는 가격" delay={14} seed="bt1" rot={-4} />
   </AbsoluteFill>
 );
 

@@ -356,15 +356,27 @@ export const Sfx: React.FC<{ x: number; y: number; text: string; delay?: number;
 };
 
 // ── Doodle clock with spinning hands ───────────────────────
-export const Clock: React.FC<{ x: number; y: number; size?: number; delay?: number; seed: string }> = ({ x, y, size = 150, delay = 0, seed }) => {
+export const Clock: React.FC<{ x: number; y: number; size?: number; delay?: number; seed: string; at7?: boolean; fill?: string }> = ({
+  x,
+  y,
+  size = 150,
+  delay = 0,
+  seed,
+  at7,
+  fill = Y,
+}) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const p = usePop(delay, 200);
   const c = size / 2;
-  const a1 = frame * 18;
-  const a2 = frame * 1.5;
+  // Either spin forever, or whizz round and snap to 7:00.
+  const settle = spring({ frame: frame - delay - 4, fps, config: { damping: 9, stiffness: 120 } });
+  const a1 = at7 ? 720 * (1 - settle) + 360 * settle : frame * 18;
+  const a2 = at7 ? 60 * (1 - settle) + 210 * settle : frame * 1.5;
+  const ring = at7 && settle > 0.95 ? Math.sin(frame * 2.2) * 4 * Math.max(0, 1 - (frame - delay - 20) / 25) : 0;
   return (
-    <Box x={x} y={y} w={size} h={size} seed={seed} transform={`scale(${p}) rotate(-8deg)`}>
-      <circle cx={c} cy={c} r={c - 6} fill={Y} stroke={INK} strokeWidth={SW} />
+    <Box x={x} y={y} w={size} h={size} seed={seed} transform={`scale(${p}) rotate(${-8 + ring}deg)`}>
+      <circle cx={c} cy={c} r={c - 6} fill={fill} stroke={INK} strokeWidth={SW} />
       {[0, 90, 180, 270].map((a) => (
         <line key={a} x1={c} y1={14} x2={c} y2={26} stroke={INK} strokeWidth={SW} strokeLinecap="round" transform={`rotate(${a} ${c} ${c})`} />
       ))}
@@ -372,6 +384,93 @@ export const Clock: React.FC<{ x: number; y: number; size?: number; delay?: numb
       <line x1={c} y1={c} x2={c} y2={c * 0.6} stroke={INK} strokeWidth={SW + 1} strokeLinecap="round" transform={`rotate(${a2} ${c} ${c})`} />
       <circle cx={c} cy={c} r={6} fill={INK} />
     </Box>
+  );
+};
+
+// ── Hanging sign that swings on a nail (OPEN sign, price tag) ─────
+const useSwing = (delay: number, amp = 14) => {
+  const frame = useCurrentFrame();
+  const t = Math.max(0, frame - delay);
+  return amp * Math.exp(-t / 28) * Math.sin(t / 3.2) + Math.sin(frame / 14) * 2;
+};
+
+export const OpenSign: React.FC<{ x: number; top: number; drop?: number; text?: string; sub?: string; delay?: number; seed: string; fill?: string }> = ({
+  x,
+  top,
+  drop = 150,
+  text = "OPEN",
+  sub = "7:00 AM",
+  delay = 0,
+  seed,
+  fill = COLORS.white,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const fall = spring({ frame: frame - delay, fps, config: { damping: 9, stiffness: 160 } });
+  const swing = useSwing(delay + 6, 16);
+  const boil = useBoil(seed, 1);
+  const w = 300;
+  const h = 170;
+  return (
+    <div style={{ position: "absolute", left: x - w / 2, top: top - (1 - fall) * 400, width: w, height: drop + h, transformOrigin: "50% 0%", transform: `${boil} rotate(${swing}deg)` }}>
+      <svg width={w} height={drop + h} style={{ position: "absolute", overflow: "visible" }}>
+        <circle cx={w / 2} cy={6} r={8} fill={INK} />
+        <path d={`M ${w / 2} 6 L 40 ${drop + 8} M ${w / 2} 6 L ${w - 40} ${drop + 8}`} stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" />
+        <rect x={6} y={drop} width={w - 12} height={h - 10} rx={22} fill={fill} stroke={INK} strokeWidth={SW + 1} />
+        <circle cx={40} cy={drop + 10} r={7} fill={INK} />
+        <circle cx={w - 40} cy={drop + 10} r={7} fill={INK} />
+      </svg>
+      <div style={{ position: "absolute", left: 0, width: w, top: drop + 14, textAlign: "center", fontFamily: GUMI, fontSize: 76, lineHeight: 1, color: INK }}>{text}</div>
+      <div style={{ position: "absolute", left: 0, width: w, top: drop + 98, textAlign: "center", fontFamily: GUMI, fontSize: 36, color: INK }}>{sub}</div>
+    </div>
+  );
+};
+
+export const PriceTag: React.FC<{ x: number; top: number; drop?: number; text?: string; delay?: number; seed: string }> = ({ x, top, drop = 110, text = "₩", delay = 0, seed }) => {
+  const p = usePop(delay, 200);
+  const swing = useSwing(delay + 4, 9);
+  const boil = useBoil(seed, 1);
+  const w = 200;
+  const h = 250;
+  return (
+    <div style={{ position: "absolute", left: x - w / 2, top, width: w, height: drop + h, transformOrigin: "50% 0%", transform: `${boil} rotate(${swing}deg) scale(${p})` }}>
+      <svg width={w} height={drop + h} style={{ position: "absolute", overflow: "visible" }}>
+        <path d={`M ${w / 2} 0 C ${w / 2 - 30} ${drop * 0.4}, ${w / 2 + 30} ${drop * 0.7}, ${w / 2} ${drop + 34}`} stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" />
+        <path
+          d={`M ${w / 2} ${drop} L ${w - 12} ${drop + 60} L ${w - 12} ${drop + h - 10} L 12 ${drop + h - 10} L 12 ${drop + 60} Z`}
+          fill={Y}
+          stroke={INK}
+          strokeWidth={SW + 1}
+          strokeLinejoin="round"
+        />
+        <circle cx={w / 2} cy={drop + 40} r={11} fill={COLORS.white} stroke={INK} strokeWidth={SW} />
+      </svg>
+      <div style={{ position: "absolute", left: 0, width: w, top: drop + 78, textAlign: "center", fontFamily: GUMI, fontSize: 120, lineHeight: 1, color: INK }}>{text}</div>
+    </div>
+  );
+};
+
+// Coins hopping in turn, flipping as they jump.
+export const Coins: React.FC<{ x: number; y: number; count?: number; delay?: number; seed: string }> = ({ x, y, count = 3, delay = 0, seed }) => {
+  const frame = useCurrentFrame();
+  return (
+    <>
+      {new Array(count).fill(0).map((_, i) => {
+        const local = frame - delay - i * 5;
+        const p = interpolate(local, [0, 6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        const t = Math.max(0, local) % 18;
+        const hop = Math.sin((t / 18) * Math.PI) * 70;
+        const flip = Math.cos((t / 18) * Math.PI * 2);
+        const d = 92;
+        return (
+          <Box key={i} x={x + i * 112} y={y - hop} w={d} h={d} seed={`${seed}${i}`} style={{ opacity: p }} transform={`scale(${p}) scaleX(${0.35 + 0.65 * Math.abs(flip)})`}>
+            <circle cx={d / 2} cy={d / 2} r={d / 2 - 4} fill={Y} stroke={INK} strokeWidth={SW} />
+            <circle cx={d / 2} cy={d / 2} r={d / 2 - 16} fill="none" stroke={INK} strokeWidth={3} />
+            <text x={d / 2} y={d / 2 + 15} textAnchor="middle" fontFamily={GUMI} fontSize={42} fill={INK}>₩</text>
+          </Box>
+        );
+      })}
+    </>
   );
 };
 

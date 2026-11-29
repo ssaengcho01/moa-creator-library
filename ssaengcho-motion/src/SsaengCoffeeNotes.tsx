@@ -5,7 +5,7 @@ import { AbsoluteFill, Img, interpolate, Series, spring, staticFile, useCurrentF
 import { COLORS, GUMI, PRETENDARD } from "./theme";
 import { Grain } from "./Grain";
 import { Body, Character, Headline } from "./parts";
-import { Bean, Blob, Clock, DrawLine, Ice, Puff, Sfx, Sparkle, SpeedLines, Steam, Sunburst, Tag, useBoil } from "./doodles";
+import { Bean, Blob, Clock, DrawLine, Ice, OpenSign, Puff, Sfx, Sparkle, SpeedLines, Steam, Sunburst, Tag, useBoil } from "./doodles";
 import { Hi, Kr, SceneDrip, SceneGrind } from "./SsaengCoffee";
 import { Soundtrack } from "./Soundtrack";
 
@@ -83,17 +83,18 @@ const Small: React.FC<{ size?: number; children: React.ReactNode }> = ({ size = 
 // 1. YELLOW. The coffee pot wakes up and leaves a note: "Coffee first."
 const SceneWake: React.FC = () => (
   <AbsoluteFill style={{ background: Y }}>
-    <Blob x={640} y={970} w={520} delay={0} seed="w0" fill={COLORS.white} />
-    <Character data={coffeePot} x={640} bottom={985} height={760} delay={0} />
-    <Clock x={250} y={240} size={190} delay={6} seed="w1" />
-    <Sfx x={420} y={130} text="따르릉" delay={4} seed="w2" rot={8} />
+    <Blob x={560} y={970} w={520} delay={0} seed="w0" fill={COLORS.white} />
+    <Character data={coffeePot} x={560} bottom={985} height={760} delay={0} />
+    <Clock x={190} y={230} size={190} delay={4} seed="w1" at7 fill={COLORS.white} />
+    <Sfx x={360} y={110} text="따르릉" delay={4} seed="w2" rot={8} />
+    <OpenSign x={985} top={0} drop={36} delay={12} seed="wo" />
     <Note src="streamline/note-stack.svg" x={1360} y={540} size={680} rot={4} delay={8} seed="w3" box={[0.17, 0.27, 0.33, 0.11]}>
       <Small size={36}>SSAENG COFFEE</Small>
       <Hand size={110}>{"Open\nat 7"}</Hand>
       <Small size={34}>아침 7시부터 문 열어요</Small>
     </Note>
     <Note src="streamline/tape-star.svg" x={1340} y={230} size={300} rot={-4} delay={14} seed="w4" />
-    <Sparkle x={1000} y={300} size={60} delay={18} seed="w5" fill={COLORS.white} />
+    <Sparkle x={930} y={330} size={60} delay={18} seed="w5" fill={COLORS.white} />
   </AbsoluteFill>
 );
 
@@ -137,6 +138,7 @@ const SceneRun: React.FC = () => {
           출근 전 <Hi>7시</Hi>, 들러서 바로 픽업
         </span>
       </Kr>
+      <Clock x={1120} y={170} size={150} delay={6} seed="rc" at7 />
       <DrawLine x={680} y={ground + 4} w={1300} h={30} d="M 0 15 C 250 8, 500 22, 750 14 S 1100 8, 1300 16" delay={0} dur={12} seed="rg" />
       <Blob x={x} y={ground} w={330} seed="rb" />
       <SpeedLines x={x - 170} y={760} delay={4} />
