@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T07:16:03.952Z",
+  "updatedAt": "2026-11-30T08:05:20.811Z",
   "items": [
     {
       "id": "e6bef2c6feb4ea2976a5",
@@ -11166,13 +11166,13 @@
       "id": "promptwhat",
       "name": "프롬왓",
       "url": "https://promptwhat-ai-library.promptwhatt.chatgpt.site/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-29T07:16:03.952Z",
       "lastSuccessAt": "2026-11-29T07:16:03.952Z",
       "itemCount": 210,
-      "newCount": 12,
-      "changedCount": 4,
+      "newCount": 0,
+      "changedCount": 0,
       "error": null,
       "eligibleCount": 5,
       "paidCount": 0,
@@ -11230,8 +11230,8 @@
       "id": "rendercomp",
       "name": "RenderComp 무료 Remotion 템플릿",
       "url": "https://github.com/RenderComp/free-remotion-templates",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-29T07:16:03.952Z",
       "lastSuccessAt": "2026-11-29T07:16:03.952Z",
       "itemCount": 1,
@@ -11342,10 +11342,10 @@
       "id": "discovered-fkimmel25-claude-video-editing-kit",
       "name": "모션·Remotion · fkimmel25",
       "url": "https://github.com/fkimmel25/claude-video-editing-kit",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-22T06:38:24.225Z",
-      "lastSuccessAt": "2026-11-22T06:38:24.225Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
+      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11438,8 +11438,8 @@
       "id": "discovered-touzanisaeed-ux-ai-prompts-collection",
       "name": "크리에이터·강사 생산성 · touzanisaeed-ux",
       "url": "https://github.com/touzanisaeed-ux/AI-Prompts-Collection",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-29T07:16:03.952Z",
       "lastSuccessAt": "2026-11-29T07:16:03.952Z",
       "itemCount": 1,
@@ -11534,10 +11534,10 @@
       "id": "discovered-davidcarayon-inraethemes",
       "name": "디자인·웹 제작 · davidcarayon",
       "url": "https://github.com/davidcarayon/InraeThemes",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-23T07:27:39.326Z",
-      "lastSuccessAt": "2026-11-23T07:27:39.326Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
+      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11614,10 +11614,10 @@
       "id": "discovered-conorbronsdon-ai-tools-for-creators",
       "name": "크리에이터·강사 생산성 · conorbronsdon",
       "url": "https://github.com/conorbronsdon/ai-tools-for-creators",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-23T07:27:39.326Z",
-      "lastSuccessAt": "2026-11-23T07:27:39.326Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
+      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11728,8 +11728,8 @@
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
-      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
+      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
+      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11824,8 +11824,40 @@
       "url": "https://github.com/jitsengupta/ModelTemplate",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
-      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
+      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
+      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-overtlids-overtli-studio-suite",
+      "name": "AI 영상 제작 · OvertliDS",
+      "url": "https://github.com/OvertliDS/overtli-studio-suite",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-maxidonkey-delphigemini",
+      "name": "AI 영상 제작 · MaxiDonkey",
+      "url": "https://github.com/MaxiDonkey/DelphiGemini",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
+      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -11868,6 +11900,44 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-30T08:05:20.811Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 6,
+      "totalSources": 46,
+      "selectedSourceIds": [
+        "discovered-maxidonkey-delphigemini",
+        "discovered-davidcarayon-inraethemes",
+        "discovered-conorbronsdon-ai-tools-for-creators",
+        "discovered-create-with-swift-creative-coding-pragma-2025",
+        "discovered-jitsengupta-modeltemplate",
+        "discovered-fkimmel25-claude-video-editing-kit"
+      ],
+      "selectedCount": 6,
+      "sampledItemIds": [
+        "28bf5337062ac23071b7",
+        "91545715ab7d03c87c35",
+        "fa98bd581382184075f5",
+        "605d3d7c05d21f90c42b",
+        "9833b2dbed5f2275ea4f",
+        "e4404dc619a4a441681d"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "video generation workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=video%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "creator productivity workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-11-29T07:16:03.952Z",
       "newCount": 13,
@@ -12923,56 +12993,49 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-11-29T07:15:58.573Z",
+    "at": "2026-11-30T08:05:13.686Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "design system templates fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
-      },
-      {
-        "query": "motion graphics examples fork:false archived:false",
+        "query": "video generation workflow fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=video%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "motion graphics examples fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "creator productivity workflow fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-designrevision-shards-dashboard-vue",
-      "discovered-jitsengupta-modeltemplate"
+      "discovered-overtlids-overtli-studio-suite",
+      "discovered-maxidonkey-delphigemini"
     ],
     "errors": [],
-    "poolCount": 34,
+    "poolCount": 36,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 42,
+    "totalSourceCount": 44,
     "selectedSourceIds": [
-      "discovered-touzanisaeed-ux-ai-prompts-collection",
-      "discovered-jitsengupta-modeltemplate",
-      "rendercomp",
+      "discovered-maxidonkey-delphigemini",
+      "discovered-davidcarayon-inraethemes",
+      "discovered-conorbronsdon-ai-tools-for-creators",
       "discovered-create-with-swift-creative-coding-pragma-2025",
-      "promptwhat"
+      "discovered-jitsengupta-modeltemplate",
+      "discovered-fkimmel25-claude-video-editing-kit"
     ],
-    "selectedCount": 5,
+    "selectedCount": 6,
     "sampledItemIds": [
-      "9d4afb4e00801646aee2",
+      "28bf5337062ac23071b7",
       "91545715ab7d03c87c35",
-      "0e7de564b80ec88856bb",
-      "956d30ca5b6e6f3815fa",
-      "fe2c06aa3792e52f51d7",
-      "e6bef2c6feb4ea2976a5",
       "fa98bd581382184075f5",
-      "c69e5cb5e2ee7058bb2a",
-      "fa72ee6e86503c55c697"
+      "605d3d7c05d21f90c42b",
+      "9833b2dbed5f2275ea4f",
+      "e4404dc619a4a441681d"
     ],
-    "sampledCount": 9,
-    "selectedAt": "2026-11-29T07:16:03.971Z"
+    "sampledCount": 6,
+    "selectedAt": "2026-11-30T08:05:20.837Z"
   },
   "policy": {
     "freeOnly": true,
@@ -12984,14 +13047,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-11-29T07:16:03.987Z",
-    "originalItemCount": 1123,
+    "checkedAt": "2026-11-30T08:05:20.854Z",
+    "originalItemCount": 1124,
     "visibleItemCount": 276,
     "excludedCounts": {
       "paid": 606,
       "unverified": 213,
       "outOfScope": 2,
-      "translationPending": 26
+      "translationPending": 27
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -13003,6 +13066,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-11-29T07:16:03.987Z"
+    "updatedAt": "2026-11-30T08:05:20.854Z"
   }
 }
