@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T08:05:20.811Z",
+  "updatedAt": "2026-12-01T15:59:14.096Z",
   "items": [
+    {
+      "id": "cde355e21dfe5726becf",
+      "url": "https://github.com/maomaochong-ai/astravia-design-system-templates/blob/main/README.md",
+      "title": "디자인·웹 제작 · astravia-design-system-templates",
+      "description": "디자인·웹 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "astravia-design-system-templates",
+      "originalDescription": "Astravia 桌面端「设计」工作台的设计体系模板库。",
+      "sourceId": "discovered-maomaochong-ai-astravia-design-system-templates",
+      "sourceName": "디자인·웹 제작 · maomaochong-ai",
+      "sourceUrl": "https://github.com/maomaochong-ai/astravia-design-system-templates",
+      "sourceEntryUrl": "https://github.com/maomaochong-ai/astravia-design-system-templates",
+      "sourceRevision": "944064f0a0acc2e8868860d1191409848fd53c13",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "디자인·웹 제작",
+      "tags": [
+        "디자인·웹 제작",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/maomaochong-ai/astravia-design-system-templates/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-01T15:59:12.410Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "디자인·웹 제작 · astravia-design-system-templates 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-01T15:59:14.096Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
+      "updatedAt": "2026-12-01T15:59:14.096Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "7ac9232398db131202a2",
+      "url": "https://github.com/DesignRevision/shards-dashboard-vue/blob/master/README.md",
+      "title": "디자인·웹 제작 · shards-dashboard-vue",
+      "description": "디자인·웹 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "shards-dashboard-vue",
+      "originalDescription": "A free Vue admin dashboard template pack featuring a modern design system  and lots of custom templates and components.",
+      "sourceId": "discovered-designrevision-shards-dashboard-vue",
+      "sourceName": "디자인·웹 제작 · DesignRevision",
+      "sourceUrl": "https://github.com/DesignRevision/shards-dashboard-vue",
+      "sourceEntryUrl": "https://github.com/DesignRevision/shards-dashboard-vue",
+      "sourceRevision": "c80e1295a510938bbd59608b78c9fa7c9b056fb5",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "디자인·웹 제작",
+      "tags": [
+        "디자인·웹 제작",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/DesignRevision/shards-dashboard-vue/blob/master/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-01T15:59:13.808Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "디자인·웹 제작 · shards-dashboard-vue 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-01T15:59:14.096Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
+      "updatedAt": "2026-12-01T15:59:14.096Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "e4404dc619a4a441681d",
       "url": "https://github.com/MaxiDonkey/DelphiGemini/blob/main/README.md",
@@ -26,7 +106,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MaxiDonkey/DelphiGemini/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-30T08:05:18.738Z",
+        "checkedAt": "2026-12-01T15:59:13.427Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -37,7 +117,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-30T08:05:20.811Z",
-      "lastSeenAt": "2026-11-30T08:05:20.811Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
       "updatedAt": "2026-11-30T08:05:20.811Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -700,7 +780,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/conorbronsdon/ai-tools-for-creators/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-30T08:05:19.457Z",
+        "checkedAt": "2026-12-01T15:59:13.110Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -711,7 +791,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-22T06:38:24.225Z",
-      "lastSeenAt": "2026-11-30T08:05:20.811Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
       "updatedAt": "2026-11-22T06:38:24.225Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1259,7 +1339,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/sandbase-lab/awesome-gemini-4-carbon/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-27T08:17:48.360Z",
+        "checkedAt": "2026-12-01T15:59:12.097Z",
         "license": "NOASSERTION"
       },
       "toolCost": "unverified",
@@ -1270,7 +1350,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-16T06:18:48.266Z",
-      "lastSeenAt": "2026-11-27T08:17:49.011Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
       "updatedAt": "2026-11-16T06:18:48.266Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1419,7 +1499,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/touzanisaeed-ux/AI-Prompts-Collection/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-29T07:16:01.586Z",
+        "checkedAt": "2026-12-01T15:59:12.793Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1430,7 +1510,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T11:00:24.306Z",
-      "lastSeenAt": "2026-11-29T07:16:03.952Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
       "updatedAt": "2026-11-14T11:00:24.306Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1748,7 +1828,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Bruce1986/vibe-to-prod-lab/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-26T08:07:58.095Z",
+        "checkedAt": "2026-12-01T15:59:11.657Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1759,7 +1839,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T09:10:20.111Z",
-      "lastSeenAt": "2026-11-26T08:07:58.421Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
       "updatedAt": "2026-11-14T09:10:20.111Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2062,7 +2142,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ant-design/ant-design-landing/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-22T06:38:23.047Z",
+        "checkedAt": "2026-12-01T15:59:11.330Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2073,7 +2153,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-22T06:38:24.225Z",
+      "lastSeenAt": "2026-12-01T15:59:14.096Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "titleKo": "움직이는 제품·강의 소개 페이지 만들기 · Ant Design Landing",
       "descriptionKo": "배너·콘텐츠 구역을 조합해 움직임이 있는 소개 페이지를 만드는 React 템플릿 프로젝트입니다. 화면 구성과 모션 예제를 참고하고, 제공되는 코드를 개발 프로젝트에 활용할 수 있습니다.",
@@ -36230,10 +36310,10 @@
       "id": "discovered-ant-design-ant-design-landing",
       "name": "Ant Design 랜딩페이지 템플릿",
       "url": "https://github.com/ant-design/ant-design-landing",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-22T06:38:24.225Z",
-      "lastSuccessAt": "2026-11-22T06:38:24.225Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -36256,10 +36336,10 @@
       "id": "discovered-bruce1986-vibe-to-prod-lab",
       "name": "바이브 코딩 · Bruce1986",
       "url": "https://github.com/Bruce1986/vibe-to-prod-lab",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-26T08:07:58.421Z",
-      "lastSuccessAt": "2026-11-26T08:07:58.421Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -36269,8 +36349,8 @@
       "id": "discovered-fkimmel25-claude-video-editing-kit",
       "name": "모션·Remotion · fkimmel25",
       "url": "https://github.com/fkimmel25/claude-video-editing-kit",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-30T08:05:20.811Z",
       "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
@@ -36347,10 +36427,10 @@
       "id": "discovered-touzanisaeed-ux-ai-prompts-collection",
       "name": "크리에이터·강사 생산성 · touzanisaeed-ux",
       "url": "https://github.com/touzanisaeed-ux/AI-Prompts-Collection",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-29T07:16:03.952Z",
-      "lastSuccessAt": "2026-11-29T07:16:03.952Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -36412,10 +36492,10 @@
       "id": "discovered-sandbase-lab-awesome-gemini-4-carbon",
       "name": "모션·Remotion · sandbase-lab",
       "url": "https://github.com/sandbase-lab/awesome-gemini-4-carbon",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-27T08:17:49.011Z",
-      "lastSuccessAt": "2026-11-27T08:17:49.011Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -36425,8 +36505,8 @@
       "id": "discovered-davidcarayon-inraethemes",
       "name": "디자인·웹 제작 · davidcarayon",
       "url": "https://github.com/davidcarayon/InraeThemes",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-30T08:05:20.811Z",
       "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
@@ -36492,8 +36572,8 @@
       "url": "https://github.com/conorbronsdon/ai-tools-for-creators",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
-      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -36518,7 +36598,7 @@
       "url": "https://github.com/google-labs-code/jules-action",
       "status": "error",
       "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-24T09:47:07.750Z",
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
       "lastSuccessAt": "2026-11-23T07:27:39.326Z",
       "itemCount": 1,
       "newCount": 0,
@@ -36581,8 +36661,8 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-30T08:05:20.811Z",
       "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
@@ -36646,21 +36726,21 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
-      "error": null,
-      "selectedThisRun": false
+      "error": null
     },
     {
       "id": "discovered-jitsengupta-modeltemplate",
       "name": "디자인·웹 제작 · jitsengupta",
       "url": "https://github.com/jitsengupta/ModelTemplate",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-11-30T08:05:20.811Z",
       "lastSuccessAt": "2026-11-30T08:05:20.811Z",
       "itemCount": 1,
@@ -36687,12 +36767,38 @@
       "url": "https://github.com/MaxiDonkey/DelphiGemini",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
-      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-maomaochong-ai-astravia-design-system-templates",
+      "name": "디자인·웹 제작 · maomaochong-ai",
+      "url": "https://github.com/maomaochong-ai/astravia-design-system-templates",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
+      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
       "error": null
+    },
+    {
+      "id": "discovered-openvetta-vetta-design-templates",
+      "name": "디자인·웹 제작 · openvetta",
+      "url": "https://github.com/openvetta/vetta-design-templates",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
     },
     {
       "id": "discovered-jonhrafe-cexi-public",
@@ -36722,6 +36828,49 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-01T15:59:14.096Z",
+      "newCount": 2,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 8,
+      "totalSources": 48,
+      "selectedSourceIds": [
+        "discovered-ant-design-ant-design-landing",
+        "discovered-bruce1986-vibe-to-prod-lab",
+        "discovered-sandbase-lab-awesome-gemini-4-carbon",
+        "discovered-maomaochong-ai-astravia-design-system-templates",
+        "discovered-touzanisaeed-ux-ai-prompts-collection",
+        "discovered-conorbronsdon-ai-tools-for-creators",
+        "discovered-maxidonkey-delphigemini",
+        "discovered-designrevision-shards-dashboard-vue",
+        "discovered-google-labs-code-jules-action"
+      ],
+      "selectedCount": 9,
+      "sampledItemIds": [
+        "9833b2dbed5f2275ea4f",
+        "fe2c06aa3792e52f51d7",
+        "27df39823e6235fd36c8",
+        "c9e8f28e47000cc90bd7",
+        "1a6e655f3aef36b13c33",
+        "e4404dc619a4a441681d",
+        "cde355e21dfe5726becf",
+        "7ac9232398db131202a2"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "design system templates fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "text-to-video tutorial fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=text-to-video%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-11-30T08:05:20.811Z",
       "newCount": 1,
@@ -37811,52 +37960,57 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 37,
+    "pending": 39,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-11-30T08:05:13.686Z",
+    "at": "2026-12-01T15:59:06.931Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "video generation workflow fork:false archived:false",
+        "query": "design system templates fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=video%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "creator productivity workflow fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "text-to-video tutorial fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=text-to-video%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-overtlids-overtli-studio-suite",
-      "discovered-maxidonkey-delphigemini"
+      "discovered-maomaochong-ai-astravia-design-system-templates",
+      "discovered-openvetta-vetta-design-templates"
     ],
     "errors": [],
-    "poolCount": 36,
+    "poolCount": 38,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 44,
+    "totalSourceCount": 46,
     "selectedSourceIds": [
-      "discovered-maxidonkey-delphigemini",
-      "discovered-davidcarayon-inraethemes",
+      "discovered-ant-design-ant-design-landing",
+      "discovered-bruce1986-vibe-to-prod-lab",
+      "discovered-sandbase-lab-awesome-gemini-4-carbon",
+      "discovered-maomaochong-ai-astravia-design-system-templates",
+      "discovered-touzanisaeed-ux-ai-prompts-collection",
       "discovered-conorbronsdon-ai-tools-for-creators",
-      "discovered-create-with-swift-creative-coding-pragma-2025",
-      "discovered-jitsengupta-modeltemplate",
-      "discovered-fkimmel25-claude-video-editing-kit"
+      "discovered-maxidonkey-delphigemini",
+      "discovered-designrevision-shards-dashboard-vue",
+      "discovered-google-labs-code-jules-action"
     ],
-    "selectedCount": 6,
+    "selectedCount": 9,
     "sampledItemIds": [
-      "28bf5337062ac23071b7",
-      "91545715ab7d03c87c35",
-      "fa98bd581382184075f5",
-      "605d3d7c05d21f90c42b",
       "9833b2dbed5f2275ea4f",
-      "e4404dc619a4a441681d"
+      "fe2c06aa3792e52f51d7",
+      "27df39823e6235fd36c8",
+      "c9e8f28e47000cc90bd7",
+      "1a6e655f3aef36b13c33",
+      "e4404dc619a4a441681d",
+      "cde355e21dfe5726becf",
+      "7ac9232398db131202a2"
     ],
-    "sampledCount": 6,
-    "selectedAt": "2026-11-30T08:05:20.837Z"
+    "sampledCount": 8,
+    "selectedAt": "2026-12-01T15:59:14.114Z"
   }
 }
