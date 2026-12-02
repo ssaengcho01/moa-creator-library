@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-01T15:59:06.931Z",
+  "at": "2026-12-02T21:35:43.588Z",
   "provider": "github-public-search",
   "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
   "queries": [
     {
-      "query": "design system templates fork:false archived:false",
+      "query": "creative coding examples fork:false archived:false",
       "page": 2,
-      "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+      "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
     },
     {
       "query": "text-to-video tutorial fork:false archived:false",
@@ -15,9 +15,9 @@
     }
   ],
   "newSourceIds": [
-    "discovered-maomaochong-ai-astravia-design-system-templates",
-    "discovered-openvetta-vetta-design-templates"
+    "discovered-debanga-creative-ai-meetup",
+    "discovered-nexscope-ai-nexscope-ecommerce-api"
   ],
   "errors": [],
-  "poolCount": 38
+  "poolCount": 40
 }
