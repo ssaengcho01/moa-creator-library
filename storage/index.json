@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:35:58.706Z",
+  "updatedAt": "2026-12-06T07:23:46.597Z",
   "items": [
+    {
+      "id": "61fec198e081e127c022",
+      "url": "https://github.com/ianwieds/awesome-vibe-coding/blob/main/README.md",
+      "title": "바이브 코딩 · awesome-vibe-coding",
+      "description": "바이브 코딩 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "awesome-vibe-coding",
+      "originalDescription": "Prompt-to-app builders, agentic editors, starter templates, guides and practices for building software by describing it.",
+      "sourceId": "discovered-ianwieds-awesome-vibe-coding",
+      "sourceName": "바이브 코딩 · ianwieds",
+      "sourceUrl": "https://github.com/ianwieds/awesome-vibe-coding",
+      "sourceEntryUrl": "https://github.com/ianwieds/awesome-vibe-coding",
+      "sourceRevision": "5e0601b89adc5e33485f3d02d904eaa4a1852bd6",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "바이브 코딩",
+      "tags": [
+        "바이브 코딩",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/ianwieds/awesome-vibe-coding/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-06T07:23:46.370Z",
+        "license": "CC0-1.0"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "바이브 코딩 · awesome-vibe-coding 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-06T07:23:46.597Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
+      "updatedAt": "2026-12-06T07:23:46.597Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "7561a2ea3ec5e1a0f1c7",
       "url": "https://free.promptwhatstudio.com/real-pet-sheet",
@@ -449,7 +489,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/dseditor/ComfyuiWorkflows/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-04T00:59:49.060Z",
+        "checkedAt": "2026-12-06T07:23:45.465Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -460,7 +500,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-04T00:59:49.864Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-12-04T00:59:49.864Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -529,7 +569,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/eddyrexton-a11y/creatorops/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-04T00:59:47.947Z",
+        "checkedAt": "2026-12-06T07:23:45.228Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -540,7 +580,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-04T00:59:49.864Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-12-04T00:59:49.864Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -941,7 +981,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/debanga/Creative-AI-Meetup/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-02T21:35:50.505Z",
+        "checkedAt": "2026-12-06T07:23:45.684Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -952,7 +992,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-02T21:35:50.509Z",
-      "lastSeenAt": "2026-12-02T21:35:50.509Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-12-02T21:35:50.509Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1021,7 +1061,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/DesignRevision/shards-dashboard-vue/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-02T21:35:49.059Z",
+        "checkedAt": "2026-12-06T07:23:46.594Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1032,7 +1072,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-01T15:59:14.096Z",
-      "lastSeenAt": "2026-12-02T21:35:50.509Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-12-01T15:59:14.096Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1540,7 +1580,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/treza-labs/treza-examples/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-27T08:17:48.577Z",
+        "checkedAt": "2026-12-06T07:23:44.732Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1551,7 +1591,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-27T08:17:49.011Z",
-      "lastSeenAt": "2026-11-27T08:17:49.011Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-11-27T08:17:49.011Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1895,7 +1935,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/rudy2steiner/open-prompts/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-25T08:22:58.816Z",
+        "checkedAt": "2026-12-06T07:23:46.116Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -1906,7 +1946,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-19T07:16:37.887Z",
-      "lastSeenAt": "2026-11-25T08:22:58.819Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-11-19T07:16:37.887Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2534,7 +2574,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ltdrdata/ComfyUI-Workflow-Component/blob/Main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-05T07:35:56.225Z",
+        "checkedAt": "2026-12-06T07:23:45.895Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -2545,7 +2585,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:55:55.776Z",
-      "lastSeenAt": "2026-12-05T07:35:58.706Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-11-14T10:55:55.776Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2694,7 +2734,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/vedhs9131ocMC/hyperframes-demos/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-24T09:47:06.412Z",
+        "checkedAt": "2026-12-06T07:23:44.969Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2705,7 +2745,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:23:52.722Z",
-      "lastSeenAt": "2026-11-24T09:47:07.750Z",
+      "lastSeenAt": "2026-12-06T07:23:46.597Z",
       "updatedAt": "2026-11-14T10:23:52.722Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -37161,25 +37201,25 @@
       "id": "promptwhat",
       "name": "프롬왓",
       "url": "https://promptwhat-ai-library.promptwhatt.chatgpt.site/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-05T07:35:58.706Z",
       "lastSuccessAt": "2026-12-05T07:35:58.706Z",
       "itemCount": 222,
-      "newCount": 12,
-      "changedCount": 4,
+      "newCount": 0,
+      "changedCount": 0,
       "error": null
     },
     {
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-05T07:35:58.706Z",
       "lastSuccessAt": "2026-12-05T07:35:58.706Z",
       "itemCount": 868,
-      "newCount": 2,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -37317,10 +37357,10 @@
       "id": "discovered-vedhs9131ocmc-hyperframes-demos",
       "name": "모션·Remotion · vedhs9131ocMC",
       "url": "https://github.com/vedhs9131ocMC/hyperframes-demos",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-24T09:47:07.750Z",
-      "lastSuccessAt": "2026-11-24T09:47:07.750Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37356,8 +37396,8 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-05T07:35:58.706Z",
       "lastSuccessAt": "2026-12-05T07:35:58.706Z",
       "itemCount": 1,
@@ -37371,8 +37411,8 @@
       "url": "https://github.com/ltdrdata/ComfyUI-Workflow-Component",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-05T07:35:58.706Z",
-      "lastSuccessAt": "2026-12-05T07:35:58.706Z",
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37473,10 +37513,10 @@
       "id": "discovered-rudy2steiner-open-prompts",
       "name": "AI 이미지 제작 · rudy2steiner",
       "url": "https://github.com/rudy2steiner/open-prompts",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-25T08:22:58.819Z",
-      "lastSuccessAt": "2026-11-25T08:22:58.819Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37499,8 +37539,8 @@
       "id": "discovered-juansrx-monash-university-creative-coding-examples-p5-js",
       "name": "디자인·웹 제작 · juansrx",
       "url": "https://github.com/juansrx/Monash-University-Creative-Coding-Examples-p5.js",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-05T07:35:58.706Z",
       "lastSuccessAt": "2026-12-05T07:35:58.706Z",
       "itemCount": 1,
@@ -37525,8 +37565,8 @@
       "id": "discovered-conorbronsdon-ai-tools-for-creators",
       "name": "크리에이터·강사 생산성 · conorbronsdon",
       "url": "https://github.com/conorbronsdon/ai-tools-for-creators",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-05T07:35:58.706Z",
       "lastSuccessAt": "2026-12-05T07:35:58.706Z",
       "itemCount": 1,
@@ -37538,10 +37578,10 @@
       "id": "discovered-eddyrexton-a11y-creatorops",
       "name": "크리에이터·강사 생산성 · eddyrexton-a11y",
       "url": "https://github.com/eddyrexton-a11y/creatorops",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-04T00:59:49.864Z",
-      "lastSuccessAt": "2026-12-04T00:59:49.864Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37590,14 +37630,14 @@
       "id": "discovered-ianwieds-awesome-vibe-coding",
       "name": "바이브 코딩 · ianwieds",
       "url": "https://github.com/ianwieds/awesome-vibe-coding",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
-      "error": null,
-      "selectedThisRun": false
+      "error": null
     },
     {
       "id": "discovered-bfibrianto-vas-vibe",
@@ -37616,8 +37656,8 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-05T07:35:58.706Z",
       "lastSuccessAt": "2026-12-05T07:35:58.706Z",
       "itemCount": 1,
@@ -37642,10 +37682,10 @@
       "id": "discovered-treza-labs-treza-examples",
       "name": "ComfyUI 워크플로 · treza-labs",
       "url": "https://github.com/treza-labs/treza-examples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-27T08:17:49.011Z",
-      "lastSuccessAt": "2026-11-27T08:17:49.011Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37681,10 +37721,10 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-02T21:35:50.509Z",
-      "lastSuccessAt": "2026-12-02T21:35:50.509Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37746,12 +37786,12 @@
       "id": "discovered-openvetta-vetta-design-templates",
       "name": "디자인·웹 제작 · openvetta",
       "url": "https://github.com/openvetta/vetta-design-templates",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-05T07:35:58.706Z",
       "lastSuccessAt": "2026-12-05T07:35:58.706Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -37759,10 +37799,10 @@
       "id": "discovered-debanga-creative-ai-meetup",
       "name": "디자인·웹 제작 · debanga",
       "url": "https://github.com/debanga/Creative-AI-Meetup",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-02T21:35:50.509Z",
-      "lastSuccessAt": "2026-12-02T21:35:50.509Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37798,10 +37838,10 @@
       "id": "discovered-dseditor-comfyuiworkflows",
       "name": "ComfyUI 워크플로 · dseditor",
       "url": "https://github.com/dseditor/ComfyuiWorkflows",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-04T00:59:49.864Z",
-      "lastSuccessAt": "2026-12-04T00:59:49.864Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
+      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37835,6 +37875,50 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-06T07:23:46.597Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 9,
+      "totalSources": 52,
+      "selectedSourceIds": [
+        "discovered-treza-labs-treza-examples",
+        "discovered-vedhs9131ocmc-hyperframes-demos",
+        "discovered-eddyrexton-a11y-creatorops",
+        "discovered-dseditor-comfyuiworkflows",
+        "discovered-debanga-creative-ai-meetup",
+        "discovered-ltdrdata-comfyui-workflow-component",
+        "discovered-rudy2steiner-open-prompts",
+        "discovered-ianwieds-awesome-vibe-coding",
+        "discovered-designrevision-shards-dashboard-vue"
+      ],
+      "selectedCount": 9,
+      "sampledItemIds": [
+        "f5bf4e4bf6ac8ac89821",
+        "3e8e3535e5018a7b6a70",
+        "7ac9232398db131202a2",
+        "52e68311f3e05882434b",
+        "6f783e014a36d68c0270",
+        "f3b102f922103e0df421",
+        "541fc75ac5bea3a3b047",
+        "61fec198e081e127c022",
+        "e1f5a1681674dc384106"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "creator productivity workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "diffusion image tutorial fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-05T07:35:58.706Z",
       "newCount": 15,
@@ -39109,28 +39193,23 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 58,
+    "pending": 59,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-05T07:35:52.663Z",
+    "at": "2026-12-06T07:23:41.900Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "vibe coding templates fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
-      },
-      {
-        "query": "ComfyUI video examples fork:false archived:false",
+        "query": "creator productivity workflow fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "ComfyUI video examples fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "diffusion image tutorial fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [],
@@ -39140,31 +39219,29 @@
     "seedSourceCount": 8,
     "totalSourceCount": 50,
     "selectedSourceIds": [
-      "threeui",
+      "discovered-treza-labs-treza-examples",
+      "discovered-vedhs9131ocmc-hyperframes-demos",
+      "discovered-eddyrexton-a11y-creatorops",
+      "discovered-dseditor-comfyuiworkflows",
+      "discovered-debanga-creative-ai-meetup",
       "discovered-ltdrdata-comfyui-workflow-component",
-      "discovered-openvetta-vetta-design-templates",
-      "discovered-juansrx-monash-university-creative-coding-examples-p5-js",
-      "discovered-create-with-swift-creative-coding-pragma-2025",
-      "discovered-conorbronsdon-ai-tools-for-creators",
-      "promptwhat",
-      "discovered-a719689614-comfyui-workflow"
+      "discovered-rudy2steiner-open-prompts",
+      "discovered-ianwieds-awesome-vibe-coding",
+      "discovered-designrevision-shards-dashboard-vue"
     ],
-    "selectedCount": 8,
+    "selectedCount": 9,
     "sampledItemIds": [
-      "10daaa555591e9422e20",
-      "afbb61d4deee953552e2",
-      "78e4f35df512a45996ec",
-      "4f014296954551fc1287",
-      "c69e5cb5e2ee7058bb2a",
-      "fac265183934b2e749d8",
-      "d646d610a456019d5f48",
-      "80379fec997a7a1c37f0",
-      "f50a24faf8bed3be98cd",
-      "fef183323fd8cfeef482",
-      "0e7de564b80ec88856bb",
-      "f79bf7b281c5c96a4a1b"
+      "f5bf4e4bf6ac8ac89821",
+      "3e8e3535e5018a7b6a70",
+      "7ac9232398db131202a2",
+      "52e68311f3e05882434b",
+      "6f783e014a36d68c0270",
+      "f3b102f922103e0df421",
+      "541fc75ac5bea3a3b047",
+      "61fec198e081e127c022",
+      "e1f5a1681674dc384106"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-05T07:35:58.743Z"
+    "sampledCount": 9,
+    "selectedAt": "2026-12-06T07:23:46.617Z"
   }
 }
