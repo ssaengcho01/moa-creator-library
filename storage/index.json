@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:23:46.597Z",
+  "updatedAt": "2026-12-07T07:57:39.207Z",
   "items": [
+    {
+      "id": "6a6f8c51f6683e789959",
+      "url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO/blob/main/README.md",
+      "title": "ComfyUI 워크플로 · ComfyUI-Workflows-ZHO",
+      "description": "ComfyUI 워크플로 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "ComfyUI-Workflows-ZHO",
+      "originalDescription": "我的 ComfyUI 工作流合集 | My ComfyUI workflows collection",
+      "sourceId": "discovered-zho-zho-zho-comfyui-workflows-zho",
+      "sourceName": "ComfyUI 워크플로 · ZHO-ZHO-ZHO",
+      "sourceUrl": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
+      "sourceEntryUrl": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
+      "sourceRevision": "fe3a4235605c9451f62a0bf702adf448223c2e93",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "ComfyUI 워크플로",
+      "tags": [
+        "ComfyUI 워크플로",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-07T07:57:38.320Z",
+        "license": "GPL-3.0"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "ComfyUI 워크플로 · ComfyUI-Workflows-ZHO 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-07T07:57:39.207Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
+      "updatedAt": "2026-12-07T07:57:39.207Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "61fec198e081e127c022",
       "url": "https://github.com/ianwieds/awesome-vibe-coding/blob/main/README.md",
@@ -1620,7 +1660,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/create-with-swift/creative-coding-pragma-2025/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-05T07:35:56.911Z",
+        "checkedAt": "2026-12-07T07:57:38.023Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1631,7 +1671,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-26T08:07:58.421Z",
-      "lastSeenAt": "2026-12-05T07:35:58.706Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-26T08:07:58.421Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2374,7 +2414,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/HrudayVikas0203/Symposium_v2.0/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-25T08:22:58.003Z",
+        "checkedAt": "2026-12-07T07:57:38.926Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2385,7 +2425,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-15T06:20:33.387Z",
-      "lastSeenAt": "2026-11-25T08:22:58.819Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-15T06:20:33.387Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2654,7 +2694,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/imran31415/sloppyjoes-video/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-04T00:59:49.861Z",
+        "checkedAt": "2026-12-07T07:57:38.627Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2665,7 +2705,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:48:13.574Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T10:48:13.574Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2773,7 +2813,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/RenderComp/free-remotion-templates/tree/main",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-04T00:59:46.518Z",
+        "checkedAt": "2026-12-07T07:57:39.202Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2783,7 +2823,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T10:23:52.722Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T10:23:52.722Z",
       "usageKo": "강의 영상의 인트로와 이름 자막, 제품 소개 영상의 전환, 성과 발표용 움직이는 차트를 만들 때 필요한 템플릿을 이 모음에서 골라 쓰세요.",
       "stepsKo": [
@@ -3025,7 +3065,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MushroomFleet/DJZ-Workflows/tree/main/XODA-LTXV-Video-Pack",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-04T00:59:48.765Z",
+        "checkedAt": "2026-12-07T07:57:37.431Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -3035,7 +3075,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3137,7 +3177,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ant-design/ant-design-landing/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-04T00:59:48.254Z",
+        "checkedAt": "2026-12-07T07:57:37.677Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3148,7 +3188,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "titleKo": "움직이는 제품·강의 소개 페이지 만들기 · Ant Design Landing",
       "descriptionKo": "배너·콘텐츠 구역을 조합해 움직임이 있는 소개 페이지를 만드는 React 템플릿 프로젝트입니다. 화면 구성과 모션 예제를 참고하고, 제공되는 코드를 개발 프로젝트에 활용할 수 있습니다.",
@@ -3470,7 +3510,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MushroomFleet/DJZ-Workflows/tree/main/Roda-AudioReactive-Pack",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-04T00:59:48.765Z",
+        "checkedAt": "2026-12-07T07:57:37.431Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -3480,7 +3520,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3541,7 +3581,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MushroomFleet/DJZ-Workflows/tree/main/JustUpscalingThings-Pack",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-04T00:59:48.765Z",
+        "checkedAt": "2026-12-07T07:57:37.431Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -3551,7 +3591,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3577,7 +3617,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MushroomFleet/DJZ-Workflows/tree/main/DJZ-3D",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-04T00:59:48.765Z",
+        "checkedAt": "2026-12-07T07:57:37.431Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -3587,7 +3627,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3724,7 +3764,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MushroomFleet/DJZ-Workflows/tree/main/Foda_Flux",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-04T00:59:48.765Z",
+        "checkedAt": "2026-12-07T07:57:37.431Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -3734,7 +3774,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3760,7 +3800,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MushroomFleet/DJZ-Workflows/tree/main/Hoda-Hunyuan-Video",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-04T00:59:48.765Z",
+        "checkedAt": "2026-12-07T07:57:37.431Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -3770,7 +3810,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-04T00:59:49.864Z",
+      "lastSeenAt": "2026-12-07T07:57:39.207Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -37240,10 +37280,10 @@
       "id": "djz-workflows",
       "name": "드리프트 존슨 워크플로",
       "url": "https://github.com/MushroomFleet/DJZ-Workflows",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-04T00:59:49.864Z",
-      "lastSuccessAt": "2026-12-04T00:59:49.864Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
+      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
       "itemCount": 6,
       "newCount": 0,
       "changedCount": 0,
@@ -37253,10 +37293,10 @@
       "id": "rendercomp",
       "name": "RenderComp 무료 Remotion 템플릿",
       "url": "https://github.com/RenderComp/free-remotion-templates",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-04T00:59:49.864Z",
-      "lastSuccessAt": "2026-12-04T00:59:49.864Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
+      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37305,10 +37345,10 @@
       "id": "discovered-ant-design-ant-design-landing",
       "name": "Ant Design 랜딩페이지 템플릿",
       "url": "https://github.com/ant-design/ant-design-landing",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-04T00:59:49.864Z",
-      "lastSuccessAt": "2026-12-04T00:59:49.864Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
+      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37357,8 +37397,8 @@
       "id": "discovered-vedhs9131ocmc-hyperframes-demos",
       "name": "모션·Remotion · vedhs9131ocMC",
       "url": "https://github.com/vedhs9131ocMC/hyperframes-demos",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37383,10 +37423,10 @@
       "id": "discovered-imran31415-sloppyjoes-video",
       "name": "ComfyUI 워크플로 · imran31415",
       "url": "https://github.com/imran31415/sloppyjoes-video",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-04T00:59:49.864Z",
-      "lastSuccessAt": "2026-12-04T00:59:49.864Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
+      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37409,8 +37449,8 @@
       "id": "discovered-ltdrdata-comfyui-workflow-component",
       "name": "ComfyUI 워크플로 · ltdrdata",
       "url": "https://github.com/ltdrdata/ComfyUI-Workflow-Component",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37435,10 +37475,10 @@
       "id": "discovered-hrudayvikas0203-symposium-v2-0",
       "name": "AI 영상 제작 · HrudayVikas0203",
       "url": "https://github.com/HrudayVikas0203/Symposium_v2.0",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-25T08:22:58.819Z",
-      "lastSuccessAt": "2026-11-25T08:22:58.819Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
+      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37513,8 +37553,8 @@
       "id": "discovered-rudy2steiner-open-prompts",
       "name": "AI 이미지 제작 · rudy2steiner",
       "url": "https://github.com/rudy2steiner/open-prompts",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37578,8 +37618,8 @@
       "id": "discovered-eddyrexton-a11y-creatorops",
       "name": "크리에이터·강사 생산성 · eddyrexton-a11y",
       "url": "https://github.com/eddyrexton-a11y/creatorops",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37630,12 +37670,12 @@
       "id": "discovered-ianwieds-awesome-vibe-coding",
       "name": "바이브 코딩 · ianwieds",
       "url": "https://github.com/ianwieds/awesome-vibe-coding",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -37656,10 +37696,10 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-05T07:35:58.706Z",
-      "lastSuccessAt": "2026-12-05T07:35:58.706Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
+      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37682,8 +37722,8 @@
       "id": "discovered-treza-labs-treza-examples",
       "name": "ComfyUI 워크플로 · treza-labs",
       "url": "https://github.com/treza-labs/treza-examples",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37721,8 +37761,8 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37799,8 +37839,8 @@
       "id": "discovered-debanga-creative-ai-meetup",
       "name": "디자인·웹 제작 · debanga",
       "url": "https://github.com/debanga/Creative-AI-Meetup",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37825,21 +37865,21 @@
       "id": "discovered-zho-zho-zho-comfyui-workflows-zho",
       "name": "ComfyUI 워크플로 · ZHO-ZHO-ZHO",
       "url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
+      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
-      "error": null,
-      "selectedThisRun": false
+      "error": null
     },
     {
       "id": "discovered-dseditor-comfyuiworkflows",
       "name": "ComfyUI 워크플로 · dseditor",
       "url": "https://github.com/dseditor/ComfyuiWorkflows",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-06T07:23:46.597Z",
       "lastSuccessAt": "2026-12-06T07:23:46.597Z",
       "itemCount": 1,
@@ -37875,6 +37915,51 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-07T07:57:39.207Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 7,
+      "totalSources": 52,
+      "selectedSourceIds": [
+        "djz-workflows",
+        "discovered-ant-design-ant-design-landing",
+        "discovered-create-with-swift-creative-coding-pragma-2025",
+        "discovered-zho-zho-zho-comfyui-workflows-zho",
+        "discovered-imran31415-sloppyjoes-video",
+        "discovered-hrudayvikas0203-symposium-v2-0",
+        "rendercomp"
+      ],
+      "selectedCount": 7,
+      "sampledItemIds": [
+        "10f2fa1d7cbb9012bb7d",
+        "bb9d5a8a0935dce6a3f3",
+        "91545715ab7d03c87c35",
+        "e6bef2c6feb4ea2976a5",
+        "6a6f8c51f6683e789959",
+        "51ef8dd814d61cdfb383",
+        "c9e8f28e47000cc90bd7",
+        "84c14f03c0c1d4b4ece0",
+        "216ead7cce5e6a1d03a7",
+        "a762e54dd05fea587d05",
+        "e45eddc0e66877bb1d4c",
+        "0ce89a8a78d897f5ff64"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "vibe coding templates fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "creative coding examples fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-06T07:23:46.597Z",
       "newCount": 1,
@@ -39193,23 +39278,23 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 59,
+    "pending": 60,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-06T07:23:41.900Z",
+    "at": "2026-12-07T07:57:32.815Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "creator productivity workflow fork:false archived:false",
+        "query": "vibe coding templates fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "diffusion image tutorial fork:false archived:false",
+        "query": "creative coding examples fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [],
@@ -39219,29 +39304,30 @@
     "seedSourceCount": 8,
     "totalSourceCount": 50,
     "selectedSourceIds": [
-      "discovered-treza-labs-treza-examples",
-      "discovered-vedhs9131ocmc-hyperframes-demos",
-      "discovered-eddyrexton-a11y-creatorops",
-      "discovered-dseditor-comfyuiworkflows",
-      "discovered-debanga-creative-ai-meetup",
-      "discovered-ltdrdata-comfyui-workflow-component",
-      "discovered-rudy2steiner-open-prompts",
-      "discovered-ianwieds-awesome-vibe-coding",
-      "discovered-designrevision-shards-dashboard-vue"
+      "djz-workflows",
+      "discovered-ant-design-ant-design-landing",
+      "discovered-create-with-swift-creative-coding-pragma-2025",
+      "discovered-zho-zho-zho-comfyui-workflows-zho",
+      "discovered-imran31415-sloppyjoes-video",
+      "discovered-hrudayvikas0203-symposium-v2-0",
+      "rendercomp"
     ],
-    "selectedCount": 9,
+    "selectedCount": 7,
     "sampledItemIds": [
-      "f5bf4e4bf6ac8ac89821",
-      "3e8e3535e5018a7b6a70",
-      "7ac9232398db131202a2",
-      "52e68311f3e05882434b",
-      "6f783e014a36d68c0270",
-      "f3b102f922103e0df421",
-      "541fc75ac5bea3a3b047",
-      "61fec198e081e127c022",
-      "e1f5a1681674dc384106"
+      "10f2fa1d7cbb9012bb7d",
+      "bb9d5a8a0935dce6a3f3",
+      "91545715ab7d03c87c35",
+      "e6bef2c6feb4ea2976a5",
+      "6a6f8c51f6683e789959",
+      "51ef8dd814d61cdfb383",
+      "c9e8f28e47000cc90bd7",
+      "84c14f03c0c1d4b4ece0",
+      "216ead7cce5e6a1d03a7",
+      "a762e54dd05fea587d05",
+      "e45eddc0e66877bb1d4c",
+      "0ce89a8a78d897f5ff64"
     ],
-    "sampledCount": 9,
-    "selectedAt": "2026-12-06T07:23:46.617Z"
+    "sampledCount": 12,
+    "selectedAt": "2026-12-07T07:57:39.227Z"
   }
 }
