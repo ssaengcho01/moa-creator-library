@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T10:52:03.794Z",
+  "updatedAt": "2026-12-09T11:11:00.021Z",
   "entries": {
     "https://filatov.design/sites/then": {
       "path": "./thumbnails/filatov-then.webp",
@@ -1944,6 +1944,13 @@
       "type": "page-image",
       "capturedAt": "2026-11-14T07:46:29.785Z",
       "bytes": 118
+    },
+    "https://filatov.design/sites/relay": {
+      "path": "./thumbnails/capture-82664bb8abddfdd19c3d4bb1.webp",
+      "sourceUrl": "https://filatov.design/sites/relay",
+      "type": "page-screenshot",
+      "capturedAt": "2026-12-09T11:10:59.986Z",
+      "bytes": 26654
     }
   }
 }
