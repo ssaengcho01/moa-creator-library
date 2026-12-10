@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:10:26.793Z",
+  "updatedAt": "2026-12-10T14:21:42.981Z",
   "items": [
+    {
+      "id": "0c66116734e3ed0c1770",
+      "url": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System/blob/master/Readme.md",
+      "title": "크리에이터·강사 생산성 · Hand-Gesture-Presentation-System",
+      "description": "크리에이터·강사 생산성 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "Hand-Gesture-Presentation-System",
+      "originalDescription": "An application based on Landmark Detection used for giving presentations with the help of Hand Gestures",
+      "sourceId": "discovered-vibhugupta10616-hand-gesture-presentation-system",
+      "sourceName": "크리에이터·강사 생산성 · Vibhugupta10616",
+      "sourceUrl": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System",
+      "sourceEntryUrl": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System",
+      "sourceRevision": "320dc3c6dcc1d67bd55cae1f1aa991445236fde2",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "크리에이터·강사 생산성",
+      "tags": [
+        "크리에이터·강사 생산성",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System/blob/master/Readme.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-10T14:21:41.113Z",
+        "license": "Apache-2.0"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "크리에이터·강사 생산성 · Hand-Gesture-Presentation-System 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-10T14:21:42.981Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
+      "updatedAt": "2026-12-10T14:21:42.981Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "21714152acac8793e744",
       "url": "https://threeui.com/landing-pages/exuvia",
@@ -1247,7 +1287,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/maomaochong-ai/astravia-design-system-templates/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-01T15:59:12.410Z",
+        "checkedAt": "2026-12-10T14:21:42.075Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1258,7 +1298,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-01T15:59:14.096Z",
-      "lastSeenAt": "2026-12-01T15:59:14.096Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-12-01T15:59:14.096Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1766,7 +1806,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Anil-matcha/flux-3-comfyui/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-27T08:17:49.006Z",
+        "checkedAt": "2026-12-10T14:21:41.700Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1777,7 +1817,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-27T08:17:49.011Z",
-      "lastSeenAt": "2026-11-27T08:17:49.011Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-27T08:17:49.011Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2640,7 +2680,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/zz41354899/SwiftClip/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-19T07:16:36.761Z",
+        "checkedAt": "2026-12-10T14:21:41.416Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2651,7 +2691,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-15T06:20:33.387Z",
-      "lastSeenAt": "2026-11-19T07:16:37.887Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-15T06:20:33.387Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2880,7 +2920,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/imran31415/sloppyjoes-video/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-07T07:57:38.627Z",
+        "checkedAt": "2026-12-10T14:21:40.789Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2891,7 +2931,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:48:13.574Z",
-      "lastSeenAt": "2026-12-07T07:57:39.207Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-14T10:48:13.574Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3288,7 +3328,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/ui/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-28T07:39:32.782Z",
+        "checkedAt": "2026-12-10T14:21:42.975Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3298,7 +3338,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-28T07:39:33.136Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3363,7 +3403,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ant-design/ant-design-landing/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-07T07:57:37.677Z",
+        "checkedAt": "2026-12-10T14:21:42.456Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3374,7 +3414,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-07T07:57:39.207Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "titleKo": "움직이는 제품·강의 소개 페이지 만들기 · Ant Design Landing",
       "descriptionKo": "배너·콘텐츠 구역을 조합해 움직임이 있는 소개 페이지를 만드는 React 템플릿 프로젝트입니다. 화면 구성과 모션 예제를 참고하고, 제공되는 코드를 개발 프로젝트에 활용할 수 있습니다.",
@@ -3475,7 +3515,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/lp/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-28T07:39:32.782Z",
+        "checkedAt": "2026-12-10T14:21:42.975Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3485,7 +3525,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-28T07:39:33.136Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3512,7 +3552,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/motion/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-28T07:39:32.782Z",
+        "checkedAt": "2026-12-10T14:21:42.975Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3522,7 +3562,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-28T07:39:33.136Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3660,7 +3700,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/photo/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-28T07:39:32.782Z",
+        "checkedAt": "2026-12-10T14:21:42.975Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3670,7 +3710,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-28T07:39:33.136Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -3877,7 +3917,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/camera/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-28T07:39:32.782Z",
+        "checkedAt": "2026-12-10T14:21:42.975Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3887,7 +3927,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-28T07:39:33.136Z",
+      "lastSeenAt": "2026-12-10T14:21:42.981Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -37440,12 +37480,12 @@
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 869,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -37479,8 +37519,8 @@
       "id": "rendercomp",
       "name": "RenderComp 무료 Remotion 템플릿",
       "url": "https://github.com/RenderComp/free-remotion-templates",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 1,
@@ -37492,10 +37532,10 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-28T07:39:33.136Z",
-      "lastSuccessAt": "2026-11-28T07:39:33.136Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
+      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
       "itemCount": 5,
       "newCount": 0,
       "changedCount": 0,
@@ -37518,12 +37558,12 @@
       "id": "filatov",
       "name": "다닐 필라토프 웹디자인",
       "url": "https://filatov.design/sites",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 2,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -37531,10 +37571,10 @@
       "id": "discovered-ant-design-ant-design-landing",
       "name": "Ant Design 랜딩페이지 템플릿",
       "url": "https://github.com/ant-design/ant-design-landing",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
-      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
+      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37609,10 +37649,10 @@
       "id": "discovered-imran31415-sloppyjoes-video",
       "name": "ComfyUI 워크플로 · imran31415",
       "url": "https://github.com/imran31415/sloppyjoes-video",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
-      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
+      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37687,10 +37727,10 @@
       "id": "discovered-zz41354899-swiftclip",
       "name": "모션·Remotion · zz41354899",
       "url": "https://github.com/zz41354899/SwiftClip",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-19T07:16:37.887Z",
-      "lastSuccessAt": "2026-11-19T07:16:37.887Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
+      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37882,8 +37922,8 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 1,
@@ -37908,8 +37948,8 @@
       "id": "discovered-treza-labs-treza-examples",
       "name": "ComfyUI 워크플로 · treza-labs",
       "url": "https://github.com/treza-labs/treza-examples",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 1,
@@ -37921,10 +37961,10 @@
       "id": "discovered-anil-matcha-flux-3-comfyui",
       "name": "ComfyUI 워크플로 · Anil-matcha",
       "url": "https://github.com/Anil-matcha/flux-3-comfyui",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-27T08:17:49.011Z",
-      "lastSuccessAt": "2026-11-27T08:17:49.011Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
+      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37960,8 +38000,8 @@
       "id": "discovered-jitsengupta-modeltemplate",
       "name": "디자인·웹 제작 · jitsengupta",
       "url": "https://github.com/jitsengupta/ModelTemplate",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 1,
@@ -37999,10 +38039,10 @@
       "id": "discovered-maomaochong-ai-astravia-design-system-templates",
       "name": "디자인·웹 제작 · maomaochong-ai",
       "url": "https://github.com/maomaochong-ai/astravia-design-system-templates",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
-      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
+      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38012,8 +38052,8 @@
       "id": "discovered-openvetta-vetta-design-templates",
       "name": "디자인·웹 제작 · openvetta",
       "url": "https://github.com/openvetta/vetta-design-templates",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 1,
@@ -38077,12 +38117,12 @@
       "id": "discovered-xenxeon-animagen",
       "name": "모션·Remotion · XenXeon",
       "url": "https://github.com/XenXeon/AnimaGen",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-09T11:10:26.793Z",
       "lastSuccessAt": "2026-12-09T11:10:26.793Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -38090,6 +38130,32 @@
       "id": "discovered-ukeme02-kogg-motion",
       "name": "모션·Remotion · ukeme02",
       "url": "https://github.com/ukeme02/kogg-motion",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
+    },
+    {
+      "id": "discovered-vibhugupta10616-hand-gesture-presentation-system",
+      "name": "크리에이터·강사 생산성 · Vibhugupta10616",
+      "url": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
+      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
+      "itemCount": 1,
+      "newCount": 1,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-elyezer-test-automation-examples",
+      "name": "크리에이터·강사 생산성 · elyezer",
+      "url": "https://github.com/elyezer/test-automation-examples",
       "status": "not-run",
       "lastAttemptAt": null,
       "lastSuccessAt": null,
@@ -38127,6 +38193,50 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-10T14:21:42.981Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 7,
+      "totalSources": 56,
+      "selectedSourceIds": [
+        "discovered-imran31415-sloppyjoes-video",
+        "discovered-vibhugupta10616-hand-gesture-presentation-system",
+        "discovered-zz41354899-swiftclip",
+        "discovered-anil-matcha-flux-3-comfyui",
+        "discovered-maomaochong-ai-astravia-design-system-templates",
+        "discovered-ant-design-ant-design-landing",
+        "motion-prompt"
+      ],
+      "selectedCount": 7,
+      "sampledItemIds": [
+        "a1dd7c38d796daf01e8c",
+        "0c66116734e3ed0c1770",
+        "c9e8f28e47000cc90bd7",
+        "c7c8daafdee894a4a2d3",
+        "51ef8dd814d61cdfb383",
+        "55632c35b84be56bc785",
+        "b511b038241ef20e4a56",
+        "05f6161d527c70faaeed",
+        "3dc16d546e8095e459ae",
+        "20a6099e68a75b1942b0",
+        "cde355e21dfe5726becf"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "presentation automation fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-09T11:10:26.793Z",
       "newCount": 3,
@@ -39587,60 +39697,58 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 64,
+    "pending": 65,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-09T11:10:19.334Z",
+    "at": "2026-12-10T14:21:36.344Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "motion graphics examples fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
-      },
-      {
         "query": "presentation automation fork:false archived:false",
         "page": 2,
         "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+      },
+      {
+        "query": "ComfyUI video examples fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-xenxeon-animagen",
-      "discovered-ukeme02-kogg-motion"
+      "discovered-vibhugupta10616-hand-gesture-presentation-system",
+      "discovered-elyezer-test-automation-examples"
     ],
     "errors": [],
-    "poolCount": 44,
+    "poolCount": 46,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 52,
+    "totalSourceCount": 54,
     "selectedSourceIds": [
-      "threeui",
-      "discovered-openvetta-vetta-design-templates",
-      "rendercomp",
-      "discovered-treza-labs-treza-examples",
-      "discovered-jitsengupta-modeltemplate",
-      "discovered-create-with-swift-creative-coding-pragma-2025",
-      "discovered-xenxeon-animagen",
-      "filatov"
+      "discovered-imran31415-sloppyjoes-video",
+      "discovered-vibhugupta10616-hand-gesture-presentation-system",
+      "discovered-zz41354899-swiftclip",
+      "discovered-anil-matcha-flux-3-comfyui",
+      "discovered-maomaochong-ai-astravia-design-system-templates",
+      "discovered-ant-design-ant-design-landing",
+      "motion-prompt"
     ],
-    "selectedCount": 8,
+    "selectedCount": 7,
     "sampledItemIds": [
-      "7ffb55c97bcb9c92e2f2",
-      "9b6cda60362c0d5fe90d",
-      "4af4e0cb300d8dea1bf9",
-      "38a10e8b5f15d39cf495",
-      "1151e9b29c3df79fce4a",
-      "3af4cf56b28a5dab184f",
-      "f09c0bb977ffc242d826",
-      "c0b5917a0b415d6aff3d",
-      "30ec2b10ad7cdd088dc3",
-      "6044b27b35ab2651d33a",
-      "97415685510a71b423d4",
-      "70038bfe37a3bbf0d42e"
+      "a1dd7c38d796daf01e8c",
+      "0c66116734e3ed0c1770",
+      "c9e8f28e47000cc90bd7",
+      "c7c8daafdee894a4a2d3",
+      "51ef8dd814d61cdfb383",
+      "55632c35b84be56bc785",
+      "b511b038241ef20e4a56",
+      "05f6161d527c70faaeed",
+      "3dc16d546e8095e459ae",
+      "20a6099e68a75b1942b0",
+      "cde355e21dfe5726becf"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-09T11:10:26.818Z"
+    "sampledCount": 11,
+    "selectedAt": "2026-12-10T14:21:43.003Z"
   }
 }
