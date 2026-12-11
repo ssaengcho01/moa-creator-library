@@ -1,23 +1,23 @@
 {
-  "at": "2026-12-10T14:21:36.344Z",
+  "at": "2026-12-11T14:56:52.069Z",
   "provider": "github-public-search",
   "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
   "queries": [
     {
-      "query": "presentation automation fork:false archived:false",
+      "query": "design system templates fork:false archived:false",
       "page": 2,
-      "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+      "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
     },
     {
-      "query": "ComfyUI video examples fork:false archived:false",
+      "query": "remotion templates fork:false archived:false",
       "page": 1,
-      "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
     }
   ],
   "newSourceIds": [
-    "discovered-vibhugupta10616-hand-gesture-presentation-system",
-    "discovered-elyezer-test-automation-examples"
+    "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+    "discovered-vaclavrut-docs-that-remember"
   ],
   "errors": [],
-  "poolCount": 46
+  "poolCount": 48
 }
