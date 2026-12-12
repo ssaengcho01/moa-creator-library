@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:56:58.053Z",
+  "updatedAt": "2026-12-12T14:43:15.052Z",
   "items": [
+    {
+      "id": "b949dc4a9d0a0cf670e2",
+      "url": "https://github.com/602387193c/ComfyUI-wiki/blob/main/README.md",
+      "title": "ComfyUI 워크플로 · ComfyUI-wiki",
+      "description": "ComfyUI 워크플로 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "ComfyUI-wiki",
+      "originalDescription": "Everything about ComfyUI, including workflow sharing, resource sharing, knowledge sharing, tutorial sharing, and more.关于ComfyUI的一切，工作流分享、资源分享、知识分享、教程分享等",
+      "sourceId": "discovered-602387193c-comfyui-wiki",
+      "sourceName": "ComfyUI 워크플로 · 602387193c",
+      "sourceUrl": "https://github.com/602387193c/ComfyUI-wiki",
+      "sourceEntryUrl": "https://github.com/602387193c/ComfyUI-wiki",
+      "sourceRevision": "d774bae4280b67f5c21e19b92aacea4a5766157f",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "ComfyUI 워크플로",
+      "tags": [
+        "ComfyUI 워크플로",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/602387193c/ComfyUI-wiki/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-12T14:43:11.627Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "ComfyUI 워크플로 · ComfyUI-wiki 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-12T14:43:15.052Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
+      "updatedAt": "2026-12-12T14:43:15.052Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "6be264405c6d79072cec",
+      "url": "https://github.com/ukeme02/kogg-motion/blob/main/README.md",
+      "title": "모션·Remotion · kogg-motion",
+      "description": "모션·Remotion 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "kogg-motion",
+      "originalDescription": "Brand-neutral motion graphics for Claude Code: HyperFrames, GSAP, selective blur, sound choreography, editable examples and optional Google narration.",
+      "sourceId": "discovered-ukeme02-kogg-motion",
+      "sourceName": "모션·Remotion · ukeme02",
+      "sourceUrl": "https://github.com/ukeme02/kogg-motion",
+      "sourceEntryUrl": "https://github.com/ukeme02/kogg-motion",
+      "sourceRevision": "9d94f6fc15f133334a3ec3c951fc1c487805ad35",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "모션·Remotion",
+      "tags": [
+        "모션·Remotion",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/ukeme02/kogg-motion/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-12T14:43:12.292Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "모션·Remotion · kogg-motion 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-12T14:43:15.052Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
+      "updatedAt": "2026-12-12T14:43:15.052Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "6639d4edaf8942af4cef",
       "url": "https://threeui.com/landing-pages/kyoto-tea-loft",
@@ -57,7 +137,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-11T14:56:58.050Z",
+        "checkedAt": "2026-12-12T14:43:11.946Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -68,7 +148,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-11T14:56:58.053Z",
-      "lastSeenAt": "2026-12-11T14:56:58.053Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-12-11T14:56:58.053Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -207,7 +287,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-09T11:10:26.789Z"
+        "checkedAt": "2026-12-12T14:43:14.449Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
@@ -215,7 +295,7 @@
       "thumbnailAlt": "RELAY 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-12-09T11:10:26.793Z",
-      "lastSeenAt": "2026-12-09T11:10:26.793Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-12-09T11:10:26.793Z",
       "translationStatus": "native"
     },
@@ -243,7 +323,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/OvertliDS/overtli-studio-suite/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-08T10:52:02.631Z",
+        "checkedAt": "2026-12-12T14:43:12.610Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -254,7 +334,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-08T10:52:03.754Z",
-      "lastSeenAt": "2026-12-08T10:52:03.754Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-12-08T10:52:03.754Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -363,7 +443,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ianwieds/awesome-vibe-coding/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-06T07:23:46.370Z",
+        "checkedAt": "2026-12-12T14:43:13.598Z",
         "license": "CC0-1.0"
       },
       "toolCost": "unverified",
@@ -374,7 +454,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-06T07:23:46.597Z",
-      "lastSeenAt": "2026-12-06T07:23:46.597Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-12-06T07:23:46.597Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -786,7 +866,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/openvetta/vetta-design-templates/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-09T11:10:24.798Z",
+        "checkedAt": "2026-12-12T14:43:13.272Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -797,7 +877,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-05T07:35:58.706Z",
-      "lastSeenAt": "2026-12-09T11:10:26.793Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-12-05T07:35:58.706Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -906,7 +986,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/eddyrexton-a11y/creatorops/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-06T07:23:45.228Z",
+        "checkedAt": "2026-12-12T14:43:15.050Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -917,7 +997,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-04T00:59:49.864Z",
-      "lastSeenAt": "2026-12-06T07:23:46.597Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-12-04T00:59:49.864Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2152,7 +2232,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/thelumiereguy/CreativeCodingExamples/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-26T08:07:57.418Z",
+        "checkedAt": "2026-12-12T14:43:14.742Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -2163,7 +2243,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-21T06:58:35.139Z",
-      "lastSeenAt": "2026-11-26T08:07:58.421Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-11-21T06:58:35.139Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2991,7 +3071,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/imran31415/sloppyjoes-video/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-11T14:56:55.924Z",
+        "checkedAt": "2026-12-12T14:43:12.906Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3002,7 +3082,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:48:13.574Z",
-      "lastSeenAt": "2026-12-11T14:56:58.053Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-11-14T10:48:13.574Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3844,7 +3924,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-09T11:10:26.789Z"
+        "checkedAt": "2026-12-12T14:43:14.449Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
@@ -3852,7 +3932,7 @@
       "thumbnailAlt": "THEN 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-09T11:10:26.793Z",
+      "lastSeenAt": "2026-12-12T14:43:15.052Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -37551,12 +37631,12 @@
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-11T14:56:58.053Z",
       "lastSuccessAt": "2026-12-11T14:56:58.053Z",
       "itemCount": 870,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -37629,10 +37709,10 @@
       "id": "filatov",
       "name": "다닐 필라토프 웹디자인",
       "url": "https://filatov.design/sites",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-09T11:10:26.793Z",
-      "lastSuccessAt": "2026-12-09T11:10:26.793Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 2,
       "newCount": 0,
       "changedCount": 0,
@@ -37642,8 +37722,8 @@
       "id": "discovered-ant-design-ant-design-landing",
       "name": "Ant Design 랜딩페이지 템플릿",
       "url": "https://github.com/ant-design/ant-design-landing",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-11T14:56:58.053Z",
       "lastSuccessAt": "2026-12-11T14:56:58.053Z",
       "itemCount": 1,
@@ -37722,8 +37802,8 @@
       "url": "https://github.com/imran31415/sloppyjoes-video",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-11T14:56:58.053Z",
-      "lastSuccessAt": "2026-12-11T14:56:58.053Z",
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37889,10 +37969,10 @@
       "id": "discovered-thelumiereguy-creativecodingexamples",
       "name": "디자인·웹 제작 · thelumiereguy",
       "url": "https://github.com/thelumiereguy/CreativeCodingExamples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-26T08:07:58.421Z",
-      "lastSuccessAt": "2026-11-26T08:07:58.421Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37915,10 +37995,10 @@
       "id": "discovered-eddyrexton-a11y-creatorops",
       "name": "크리에이터·강사 생산성 · eddyrexton-a11y",
       "url": "https://github.com/eddyrexton-a11y/creatorops",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
-      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -37967,10 +38047,10 @@
       "id": "discovered-ianwieds-awesome-vibe-coding",
       "name": "바이브 코딩 · ianwieds",
       "url": "https://github.com/ianwieds/awesome-vibe-coding",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
-      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38084,10 +38164,10 @@
       "id": "discovered-overtlids-overtli-studio-suite",
       "name": "AI 영상 제작 · OvertliDS",
       "url": "https://github.com/OvertliDS/overtli-studio-suite",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-08T10:52:03.754Z",
-      "lastSuccessAt": "2026-12-08T10:52:03.754Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38123,10 +38203,10 @@
       "id": "discovered-openvetta-vetta-design-templates",
       "name": "디자인·웹 제작 · openvetta",
       "url": "https://github.com/openvetta/vetta-design-templates",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-09T11:10:26.793Z",
-      "lastSuccessAt": "2026-12-09T11:10:26.793Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38162,8 +38242,8 @@
       "id": "discovered-zho-zho-zho-comfyui-workflows-zho",
       "name": "ComfyUI 워크플로 · ZHO-ZHO-ZHO",
       "url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-11T14:56:58.053Z",
       "lastSuccessAt": "2026-12-11T14:56:58.053Z",
       "itemCount": 1,
@@ -38188,8 +38268,8 @@
       "id": "discovered-xenxeon-animagen",
       "name": "모션·Remotion · XenXeon",
       "url": "https://github.com/XenXeon/AnimaGen",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-11T14:56:58.053Z",
       "lastSuccessAt": "2026-12-11T14:56:58.053Z",
       "itemCount": 1,
@@ -38201,14 +38281,14 @@
       "id": "discovered-ukeme02-kogg-motion",
       "name": "모션·Remotion · ukeme02",
       "url": "https://github.com/ukeme02/kogg-motion",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
-      "error": null,
-      "selectedThisRun": false
+      "error": null
     },
     {
       "id": "discovered-vibhugupta10616-hand-gesture-presentation-system",
@@ -38242,10 +38322,10 @@
       "url": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-11T14:56:58.053Z",
-      "lastSuccessAt": "2026-12-11T14:56:58.053Z",
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -38261,6 +38341,32 @@
       "changedCount": 0,
       "error": null,
       "selectedThisRun": false
+    },
+    {
+      "id": "discovered-andreszs-comfyui-openpose-studio",
+      "name": "ComfyUI 워크플로 · andreszs",
+      "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
+    },
+    {
+      "id": "discovered-602387193c-comfyui-wiki",
+      "name": "ComfyUI 워크플로 · 602387193c",
+      "url": "https://github.com/602387193c/ComfyUI-wiki",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
+      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
+      "itemCount": 1,
+      "newCount": 1,
+      "changedCount": 0,
+      "error": null
     },
     {
       "id": "discovered-jonhrafe-cexi-public",
@@ -38290,6 +38396,53 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-12T14:43:15.052Z",
+      "newCount": 2,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 10,
+      "totalSources": 60,
+      "selectedSourceIds": [
+        "discovered-602387193c-comfyui-wiki",
+        "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+        "discovered-ukeme02-kogg-motion",
+        "discovered-overtlids-overtli-studio-suite",
+        "discovered-imran31415-sloppyjoes-video",
+        "discovered-openvetta-vetta-design-templates",
+        "discovered-ianwieds-awesome-vibe-coding",
+        "filatov",
+        "discovered-thelumiereguy-creativecodingexamples",
+        "discovered-eddyrexton-a11y-creatorops"
+      ],
+      "selectedCount": 10,
+      "sampledItemIds": [
+        "82664bb8abddfdd19c3d",
+        "7340fa7151df5e341841",
+        "52e68311f3e05882434b",
+        "6897e6ef626d6276cc8c",
+        "0ec7f1e280c9e5c41968",
+        "a5ab4cc6a7e15a6ec32e",
+        "51ef8dd814d61cdfb383",
+        "6be264405c6d79072cec",
+        "b949dc4a9d0a0cf670e2",
+        "61fec198e081e127c022",
+        "0e9233bd09f0785d6d0c"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "ComfyUI workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "vibe coding templates fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-11T14:56:58.053Z",
       "newCount": 2,
@@ -39838,58 +39991,61 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 67,
+    "pending": 69,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-11T14:56:52.069Z",
+    "at": "2026-12-12T14:43:08.802Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "design system templates fork:false archived:false",
+        "query": "ComfyUI workflow fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "remotion templates fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "vibe coding templates fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
-      "discovered-vaclavrut-docs-that-remember"
+      "discovered-andreszs-comfyui-openpose-studio",
+      "discovered-602387193c-comfyui-wiki"
     ],
     "errors": [],
-    "poolCount": 48,
+    "poolCount": 50,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 56,
+    "totalSourceCount": 58,
     "selectedSourceIds": [
-      "discovered-ant-design-ant-design-landing",
+      "discovered-602387193c-comfyui-wiki",
+      "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+      "discovered-ukeme02-kogg-motion",
+      "discovered-overtlids-overtli-studio-suite",
       "discovered-imran31415-sloppyjoes-video",
-      "discovered-xenxeon-animagen",
-      "threeui",
-      "discovered-zho-zho-zho-comfyui-workflows-zho",
-      "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template"
+      "discovered-openvetta-vetta-design-templates",
+      "discovered-ianwieds-awesome-vibe-coding",
+      "filatov",
+      "discovered-thelumiereguy-creativecodingexamples",
+      "discovered-eddyrexton-a11y-creatorops"
     ],
-    "selectedCount": 6,
+    "selectedCount": 10,
     "sampledItemIds": [
-      "1d4c92f88acf088d79ad",
-      "7227fe4e8e2ac3e92733",
-      "89c29020c1ba855f5342",
-      "5f5e5c4a38f5ea139a58",
-      "e7ac23c2d541ce3ac2b9",
-      "f50a24faf8bed3be98cd",
-      "b1892e9dedb7172b7b7c",
-      "2cc8fef19f37d6bb9b98",
-      "3a14b67f9430e7a39a2f",
-      "9dae416915453c0b7059",
-      "2e362bcaeddc6c13c438",
-      "5a2bf7daac7847df889d"
+      "82664bb8abddfdd19c3d",
+      "7340fa7151df5e341841",
+      "52e68311f3e05882434b",
+      "6897e6ef626d6276cc8c",
+      "0ec7f1e280c9e5c41968",
+      "a5ab4cc6a7e15a6ec32e",
+      "51ef8dd814d61cdfb383",
+      "6be264405c6d79072cec",
+      "b949dc4a9d0a0cf670e2",
+      "61fec198e081e127c022",
+      "0e9233bd09f0785d6d0c"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-11T14:56:58.072Z"
+    "sampledCount": 11,
+    "selectedAt": "2026-12-12T14:43:15.065Z"
   }
 }
