@@ -998,5 +998,25 @@
     "readmeUrl": "https://github.com/602387193c/ComfyUI-wiki/blob/main/README.md",
     "readmeSha": "d774bae4280b67f5c21e19b92aacea4a5766157f",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-ludwigkienle-ai-video-production-editor",
+    "name": "AI 이미지 제작 · LudwigKienle",
+    "owner": "LudwigKienle",
+    "repo": "LudwigKienle/ai-video-production-editor",
+    "branch": "main",
+    "url": "https://github.com/LudwigKienle/ai-video-production-editor",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/LudwigKienle/ai-video-production-editor",
+    "seed": false,
+    "discoveredAt": "2026-12-13T13:17:14.601Z",
+    "discoveryQuery": "image generation workflow fork:false archived:false",
+    "topicLabel": "AI 이미지 제작",
+    "displayTitle": "AI 이미지 제작 · ai-video-production-editor",
+    "displayDescription": "AI 이미지 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Open-source AI video production editor for filmmakers and AI artists. React + Electron app with node pipelines, image/video generation, storyboarding, previs, editing and creative production workflows.",
+    "readmeUrl": "https://github.com/LudwigKienle/ai-video-production-editor/blob/main/README.md",
+    "readmeSha": "35c8137aad8742d68ee8f09f21251b1dae4c28d3",
+    "thumbnailUrl": null
   }
 ]
