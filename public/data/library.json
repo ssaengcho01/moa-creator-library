@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T13:17:21.026Z",
+  "updatedAt": "2026-12-14T13:56:02.371Z",
   "items": [
     {
       "id": "82664bb8abddfdd19c3d",
@@ -121,7 +121,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/haunted-subway",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-02T21:35:48.366Z",
+        "checkedAt": "2026-12-14T13:56:01.662Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -131,7 +131,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-02T21:35:50.509Z",
+      "lastSeenAt": "2026-12-14T13:56:02.371Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -589,7 +589,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/car-transition",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-02T21:35:48.366Z",
+        "checkedAt": "2026-12-14T13:56:01.662Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -599,7 +599,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-02T21:35:50.509Z",
+      "lastSeenAt": "2026-12-14T13:56:02.371Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -632,7 +632,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/halloween-sd",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-02T21:35:48.366Z",
+        "checkedAt": "2026-12-14T13:56:01.662Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -642,7 +642,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-02T21:35:50.509Z",
+      "lastSeenAt": "2026-12-14T13:56:02.371Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -11223,12 +11223,12 @@
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
       "itemCount": 871,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null,
       "eligibleCount": 248,
@@ -11239,10 +11239,10 @@
       "id": "comfy-workflows",
       "name": "Comfy 공식 워크플로",
       "url": "https://github.com/Comfy-Org/workflows",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-02T21:35:50.509Z",
-      "lastSuccessAt": "2026-12-02T21:35:50.509Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
+      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
       "itemCount": 3,
       "newCount": 0,
       "changedCount": 0,
@@ -11255,8 +11255,8 @@
       "id": "djz-workflows",
       "name": "드리프트 존슨 워크플로",
       "url": "https://github.com/MushroomFleet/DJZ-Workflows",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
       "itemCount": 6,
@@ -11287,8 +11287,8 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
       "itemCount": 5,
@@ -11447,10 +11447,10 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-05T07:35:58.706Z",
-      "lastSuccessAt": "2026-12-05T07:35:58.706Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
+      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11543,8 +11543,8 @@
       "id": "discovered-arielaizn-aftercode-plugin",
       "name": "모션·Remotion · arielaizn",
       "url": "https://github.com/arielaizn/aftercode-plugin",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
       "itemCount": 1,
@@ -11655,10 +11655,10 @@
       "id": "discovered-conorbronsdon-ai-tools-for-creators",
       "name": "크리에이터·강사 생산성 · conorbronsdon",
       "url": "https://github.com/conorbronsdon/ai-tools-for-creators",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-08T10:52:03.754Z",
-      "lastSuccessAt": "2026-12-08T10:52:03.754Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
+      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11703,8 +11703,8 @@
       "id": "discovered-ahekot-comfyui-vnccs-utils",
       "name": "ComfyUI 워크플로 · AHEKOT",
       "url": "https://github.com/AHEKOT/ComfyUI_VNCCS_Utils",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
       "itemCount": 1,
@@ -11767,10 +11767,10 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-09T11:10:26.793Z",
-      "lastSuccessAt": "2026-12-09T11:10:26.793Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
+      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11879,10 +11879,10 @@
       "id": "discovered-overtlids-overtli-studio-suite",
       "name": "AI 영상 제작 · OvertliDS",
       "url": "https://github.com/OvertliDS/overtli-studio-suite",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
-      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
+      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12071,8 +12071,8 @@
       "id": "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
       "name": "디자인·웹 제작 · lh728",
       "url": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
       "itemCount": 1,
@@ -12103,14 +12103,14 @@
       "id": "discovered-andreszs-comfyui-openpose-studio",
       "name": "ComfyUI 워크플로 · andreszs",
       "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
+      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
       "error": null,
-      "selectedThisRun": false,
       "eligibleCount": 0,
       "paidCount": 0,
       "unverifiedCount": 0
@@ -12119,8 +12119,8 @@
       "id": "discovered-602387193c-comfyui-wiki",
       "name": "ComfyUI 워크플로 · 602387193c",
       "url": "https://github.com/602387193c/ComfyUI-wiki",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
       "itemCount": 1,
@@ -12135,10 +12135,26 @@
       "id": "discovered-ludwigkienle-ai-video-production-editor",
       "name": "AI 이미지 제작 · LudwigKienle",
       "url": "https://github.com/LudwigKienle/ai-video-production-editor",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-13T13:17:21.026Z",
       "lastSuccessAt": "2026-12-13T13:17:21.026Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-clawnify-openstudio",
+      "name": "AI 이미지 제작 · clawnify",
+      "url": "https://github.com/clawnify/OpenStudio",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
+      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -12181,6 +12197,53 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-14T13:56:02.371Z",
+      "newCount": 2,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 7,
+      "totalSources": 62,
+      "selectedSourceIds": [
+        "discovered-clawnify-openstudio",
+        "discovered-andreszs-comfyui-openpose-studio",
+        "discovered-overtlids-overtli-studio-suite",
+        "discovered-create-with-swift-creative-coding-pragma-2025",
+        "comfy-workflows",
+        "discovered-a719689614-comfyui-workflow",
+        "discovered-conorbronsdon-ai-tools-for-creators"
+      ],
+      "selectedCount": 7,
+      "sampledItemIds": [
+        "2130641a9e10d6c1ea5a",
+        "9833b2dbed5f2275ea4f",
+        "7a11611d78bd7f32b9e6",
+        "91545715ab7d03c87c35",
+        "e179b86bccc1cb616bf5",
+        "32de5c9a7f5d15530bef",
+        "7340fa7151df5e341841",
+        "68ee4175e7690412c8ed",
+        "e8bfd06512ca64cd733d"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "image generation workflow fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-13T13:17:21.026Z",
       "newCount": 2,
@@ -13826,7 +13889,7 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-13T13:17:14.601Z",
+    "at": "2026-12-14T13:55:52.079Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
@@ -13836,46 +13899,47 @@
         "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       },
       {
-        "query": "vibe coding templates fork:false archived:false",
+        "query": "ComfyUI video examples fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+      },
+      {
+        "query": "ComfyUI video examples fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-ludwigkienle-ai-video-production-editor"
+      "discovered-clawnify-openstudio"
     ],
     "errors": [],
-    "poolCount": 51,
+    "poolCount": 52,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 59,
+    "totalSourceCount": 60,
     "selectedSourceIds": [
-      "motion-prompt",
-      "threeui",
-      "discovered-arielaizn-aftercode-plugin",
-      "djz-workflows",
-      "discovered-ahekot-comfyui-vnccs-utils",
-      "discovered-602387193c-comfyui-wiki",
-      "discovered-ludwigkienle-ai-video-production-editor",
-      "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template"
+      "discovered-clawnify-openstudio",
+      "discovered-andreszs-comfyui-openpose-studio",
+      "discovered-overtlids-overtli-studio-suite",
+      "discovered-create-with-swift-creative-coding-pragma-2025",
+      "comfy-workflows",
+      "discovered-a719689614-comfyui-workflow",
+      "discovered-conorbronsdon-ai-tools-for-creators"
     ],
-    "selectedCount": 8,
+    "selectedCount": 7,
     "sampledItemIds": [
-      "38a10e8b5f15d39cf495",
-      "14136b66e6faa425ac74",
-      "7a8590b4695439717f78",
-      "2613991db363d14e390c",
-      "047c02551b9f762cc67c",
-      "60289bcf60a06f387177",
-      "712410e0ab215110380c",
-      "5e4c58ca5f2c72fa44c0",
-      "9b566b92d026b2251add",
-      "d5490c599197a7f0ee4e",
-      "b475ac4334ddb7aa81ad",
-      "01d9d3bd3859f1bd5b63"
+      "2130641a9e10d6c1ea5a",
+      "9833b2dbed5f2275ea4f",
+      "7a11611d78bd7f32b9e6",
+      "91545715ab7d03c87c35",
+      "e179b86bccc1cb616bf5",
+      "32de5c9a7f5d15530bef",
+      "7340fa7151df5e341841",
+      "68ee4175e7690412c8ed",
+      "e8bfd06512ca64cd733d"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-13T13:17:21.045Z"
+    "sampledCount": 9,
+    "selectedAt": "2026-12-14T13:56:02.396Z"
   },
   "policy": {
     "freeOnly": true,
@@ -13887,14 +13951,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-12-13T13:17:21.060Z",
-    "originalItemCount": 1171,
+    "checkedAt": "2026-12-14T13:56:02.409Z",
+    "originalItemCount": 1173,
     "visibleItemCount": 277,
     "excludedCounts": {
       "paid": 620,
       "unverified": 225,
       "outOfScope": 2,
-      "translationPending": 47
+      "translationPending": 49
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -13906,6 +13970,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-12-13T13:17:21.060Z"
+    "updatedAt": "2026-12-14T13:56:02.409Z"
   }
 }

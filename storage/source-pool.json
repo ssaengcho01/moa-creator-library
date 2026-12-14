@@ -1018,5 +1018,25 @@
     "readmeUrl": "https://github.com/LudwigKienle/ai-video-production-editor/blob/main/README.md",
     "readmeSha": "35c8137aad8742d68ee8f09f21251b1dae4c28d3",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-clawnify-openstudio",
+    "name": "AI 이미지 제작 · clawnify",
+    "owner": "clawnify",
+    "repo": "clawnify/OpenStudio",
+    "branch": "main",
+    "url": "https://github.com/clawnify/OpenStudio",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/clawnify/OpenStudio",
+    "seed": false,
+    "discoveredAt": "2026-12-14T13:55:52.079Z",
+    "discoveryQuery": "image generation workflow fork:false archived:false",
+    "topicLabel": "AI 이미지 제작",
+    "displayTitle": "AI 이미지 제작 · OpenStudio",
+    "displayDescription": "AI 이미지 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Open-source Higgsfield alternative — AI image generation studio with justified gallery and node-based workflows. Preact + Tailwind + Hono + SQLite.",
+    "readmeUrl": "https://github.com/clawnify/OpenStudio/blob/main/README.md",
+    "readmeSha": "e7b789be5231464da013a542e6623cb951a531eb",
+    "thumbnailUrl": null
   }
 ]
