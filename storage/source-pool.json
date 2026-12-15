@@ -1038,5 +1038,25 @@
     "readmeUrl": "https://github.com/clawnify/OpenStudio/blob/main/README.md",
     "readmeSha": "e7b789be5231464da013a542e6623cb951a531eb",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-zyndor-xrhodes",
+    "name": "디자인·웹 제작 · zyndor",
+    "owner": "zyndor",
+    "repo": "zyndor/xrhodes",
+    "branch": "master",
+    "url": "https://github.com/zyndor/xrhodes",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/zyndor/xrhodes",
+    "seed": false,
+    "discoveredAt": "2026-12-15T19:29:12.569Z",
+    "discoveryQuery": "creative coding examples fork:false archived:false",
+    "topicLabel": "디자인·웹 제작",
+    "displayTitle": "디자인·웹 제작 · xrhodes",
+    "displayDescription": "디자인·웹 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Cross-platform game development / creative coding framework for the patient and awesome out there.",
+    "readmeUrl": "https://github.com/zyndor/xrhodes/blob/master/README.md",
+    "readmeSha": "7699d5a173830837b8b4aced83f689b16435a9e5",
+    "thumbnailUrl": null
   }
 ]
