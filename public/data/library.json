@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T11:42:53.740Z",
+  "updatedAt": "2026-12-17T05:43:06.399Z",
   "items": [
     {
       "id": "82664bb8abddfdd19c3d",
@@ -11207,13 +11207,13 @@
       "id": "promptwhat",
       "name": "프롬왓",
       "url": "https://promptwhat-ai-library.promptwhatt.chatgpt.site/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 234,
-      "newCount": 12,
-      "changedCount": 4,
+      "newCount": 0,
+      "changedCount": 0,
       "error": null,
       "eligibleCount": 5,
       "paidCount": 0,
@@ -11255,8 +11255,8 @@
       "id": "djz-workflows",
       "name": "드리프트 존슨 워크플로",
       "url": "https://github.com/MushroomFleet/DJZ-Workflows",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 6,
@@ -11415,10 +11415,10 @@
       "id": "discovered-aemotionstudio-comfyui-cdn-link-examples",
       "name": "ComfyUI 워크플로 · AEmotionStudio",
       "url": "https://github.com/AEmotionStudio/ComfyUI-CDN-Link-Examples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-19T07:16:37.887Z",
-      "lastSuccessAt": "2026-11-19T07:16:37.887Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
+      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11447,10 +11447,10 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
-      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
+      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11463,10 +11463,10 @@
       "id": "discovered-ltdrdata-comfyui-workflow-component",
       "name": "ComfyUI 워크플로 · ltdrdata",
       "url": "https://github.com/ltdrdata/ComfyUI-Workflow-Component",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
-      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
+      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11559,8 +11559,8 @@
       "id": "discovered-sandbase-lab-awesome-gemini-4-carbon",
       "name": "모션·Remotion · sandbase-lab",
       "url": "https://github.com/sandbase-lab/awesome-gemini-4-carbon",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 1,
@@ -11767,8 +11767,8 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 1,
@@ -11831,8 +11831,8 @@
       "id": "discovered-webvrdev-webvrdev-labs",
       "name": "크리에이터·강사 생산성 · webvrdev",
       "url": "https://github.com/webvrdev/webvrdev-labs",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 1,
@@ -12007,8 +12007,8 @@
       "id": "discovered-xenxeon-animagen",
       "name": "모션·Remotion · XenXeon",
       "url": "https://github.com/XenXeon/AnimaGen",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 1,
@@ -12023,8 +12023,8 @@
       "id": "discovered-ukeme02-kogg-motion",
       "name": "모션·Remotion · ukeme02",
       "url": "https://github.com/ukeme02/kogg-motion",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 1,
@@ -12041,8 +12041,8 @@
       "url": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-16T11:42:53.740Z",
-      "lastSuccessAt": "2026-12-16T11:42:53.740Z",
+      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
+      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12183,12 +12183,12 @@
       "id": "discovered-halicotampa-crypto-motion-pack",
       "name": "모션·Remotion · halicotampa-crypto",
       "url": "https://github.com/halicotampa-crypto/motion-pack",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-16T11:42:53.740Z",
       "lastSuccessAt": "2026-12-16T11:42:53.740Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null,
       "eligibleCount": 0,
@@ -12207,6 +12207,22 @@
       "changedCount": 0,
       "error": null,
       "selectedThisRun": false,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-alwaysmavs-agent-skills",
+      "name": "AI 이미지 제작 · alwaysmavs",
+      "url": "https://github.com/alwaysmavs/agent-skills",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
+      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
+      "itemCount": 1,
+      "newCount": 1,
+      "changedCount": 0,
+      "error": null,
       "eligibleCount": 0,
       "paidCount": 0,
       "unverifiedCount": 0
@@ -12245,6 +12261,42 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-17T05:43:06.399Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 5,
+      "totalSources": 66,
+      "selectedSourceIds": [
+        "discovered-ltdrdata-comfyui-workflow-component",
+        "discovered-a719689614-comfyui-workflow",
+        "discovered-vibhugupta10616-hand-gesture-presentation-system",
+        "discovered-aemotionstudio-comfyui-cdn-link-examples",
+        "discovered-alwaysmavs-agent-skills"
+      ],
+      "selectedCount": 5,
+      "sampledItemIds": [
+        "e8bfd06512ca64cd733d",
+        "541fc75ac5bea3a3b047",
+        "b578e0d115571d429b95",
+        "0c66116734e3ed0c1770",
+        "3a96fd4e3004de70e58e"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "image generation workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-16T11:42:53.740Z",
       "newCount": 13,
@@ -14018,58 +14070,46 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-16T11:42:46.488Z",
+    "at": "2026-12-17T05:43:02.462Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "remotion templates fork:false archived:false",
+        "query": "image generation workflow fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "diffusion image tutorial fork:false archived:false",
+        "query": "ComfyUI video examples fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-halicotampa-crypto-motion-pack",
-      "discovered-yuxuant2025-vision-video-in-a-weekend"
+      "discovered-alwaysmavs-agent-skills"
     ],
     "errors": [],
-    "poolCount": 55,
+    "poolCount": 56,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 63,
+    "totalSourceCount": 64,
     "selectedSourceIds": [
-      "promptwhat",
-      "discovered-ukeme02-kogg-motion",
+      "discovered-ltdrdata-comfyui-workflow-component",
+      "discovered-a719689614-comfyui-workflow",
       "discovered-vibhugupta10616-hand-gesture-presentation-system",
-      "djz-workflows",
-      "discovered-sandbase-lab-awesome-gemini-4-carbon",
-      "discovered-webvrdev-webvrdev-labs",
-      "discovered-xenxeon-animagen",
-      "discovered-halicotampa-crypto-motion-pack",
-      "discovered-create-with-swift-creative-coding-pragma-2025"
+      "discovered-aemotionstudio-comfyui-cdn-link-examples",
+      "discovered-alwaysmavs-agent-skills"
     ],
-    "selectedCount": 9,
+    "selectedCount": 5,
     "sampledItemIds": [
-      "216ead7cce5e6a1d03a7",
-      "91545715ab7d03c87c35",
+      "e8bfd06512ca64cd733d",
+      "541fc75ac5bea3a3b047",
+      "b578e0d115571d429b95",
       "0c66116734e3ed0c1770",
-      "2b873dbb5f2c10f5d362",
-      "0e7de564b80ec88856bb",
-      "0ce89a8a78d897f5ff64",
-      "1a6e655f3aef36b13c33",
-      "9d4afb4e00801646aee2",
-      "fa72ee6e86503c55c697",
-      "daf65bcae5981a8a4b71",
-      "a762e54dd05fea587d05",
-      "e45eddc0e66877bb1d4c"
+      "3a96fd4e3004de70e58e"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-16T11:42:53.772Z"
+    "sampledCount": 5,
+    "selectedAt": "2026-12-17T05:43:06.425Z"
   },
   "policy": {
     "freeOnly": true,
@@ -14081,14 +14121,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-12-16T11:42:53.793Z",
-    "originalItemCount": 1187,
+    "checkedAt": "2026-12-17T05:43:06.447Z",
+    "originalItemCount": 1188,
     "visibleItemCount": 277,
     "excludedCounts": {
       "paid": 620,
       "unverified": 237,
       "outOfScope": 2,
-      "translationPending": 51
+      "translationPending": 52
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -14100,6 +14140,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-12-16T11:42:53.794Z"
+    "updatedAt": "2026-12-17T05:43:06.447Z"
   }
 }

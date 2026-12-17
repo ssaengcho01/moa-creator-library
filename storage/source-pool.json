@@ -1098,5 +1098,25 @@
     "readmeUrl": "https://github.com/yuxuant2025/vision-video-in-a-weekend/blob/main/README.md",
     "readmeSha": "0cb0d6901531bdd1fd1ddf1b3a1b4dd741ed9039",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-alwaysmavs-agent-skills",
+    "name": "AI 이미지 제작 · alwaysmavs",
+    "owner": "alwaysmavs",
+    "repo": "alwaysmavs/agent-skills",
+    "branch": "main",
+    "url": "https://github.com/alwaysmavs/agent-skills",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/alwaysmavs/agent-skills",
+    "seed": false,
+    "discoveredAt": "2026-12-17T05:43:02.462Z",
+    "discoveryQuery": "image generation workflow fork:false archived:false",
+    "topicLabel": "AI 이미지 제작",
+    "displayTitle": "AI 이미지 제작 · agent-skills",
+    "displayDescription": "AI 이미지 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Reusable Agent Skills that turn powerful SaaS APIs into practical workflows for image generation, video creation, subtitling, automation, and more.",
+    "readmeUrl": "https://github.com/alwaysmavs/agent-skills/blob/main/README.md",
+    "readmeSha": "a37a098d4d61959860911988836023c9b1f7fe10",
+    "thumbnailUrl": null
   }
 ]
