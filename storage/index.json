@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T05:43:06.399Z",
+  "updatedAt": "2026-12-18T05:10:33.997Z",
   "items": [
+    {
+      "id": "a80891c425d8c8c7a2b8",
+      "url": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor/blob/main/README.md",
+      "title": "모션·Remotion · MONSTR-AI-Editor",
+      "description": "모션·Remotion 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "MONSTR-AI-Editor",
+      "originalDescription": "MONSTR AI Editor: expert motion-graphics + video-editing skill for AI agents. 20 motion styles + 41 editing styles with worked examples, reference-style cloning, pick by number. Free, offline, Python + FFmpeg. | مهارة خبيرة للموشن جرافيك والمونتاج",
+      "sourceId": "discovered-tecnodev-studio-monstr-ai-editor",
+      "sourceName": "모션·Remotion · Tecnodev-Studio",
+      "sourceUrl": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor",
+      "sourceEntryUrl": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor",
+      "sourceRevision": "d55568845884f71d3286d6efdfc3ec69419a2b3a",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "모션·Remotion",
+      "tags": [
+        "모션·Remotion",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-18T05:10:31.789Z",
+        "license": "Apache-2.0"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "모션·Remotion · MONSTR-AI-Editor 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-18T05:10:33.997Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
+      "updatedAt": "2026-12-18T05:10:33.997Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "3a96fd4e3004de70e58e",
       "url": "https://github.com/alwaysmavs/agent-skills/blob/main/README.md",
@@ -26,7 +66,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/alwaysmavs/agent-skills/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-17T05:43:06.395Z",
+        "checkedAt": "2026-12-18T05:10:31.475Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -37,7 +77,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-17T05:43:06.399Z",
-      "lastSeenAt": "2026-12-17T05:43:06.399Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-12-17T05:43:06.399Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2067,7 +2107,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/DesignRevision/shards-dashboard-vue/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-08T10:52:03.179Z",
+        "checkedAt": "2026-12-18T05:10:32.088Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2078,7 +2118,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-01T15:59:14.096Z",
-      "lastSeenAt": "2026-12-08T10:52:03.754Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-12-01T15:59:14.096Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2706,7 +2746,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/cardenluo/ComfyUI-Apt_Preset/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-27T08:17:48.770Z",
+        "checkedAt": "2026-12-18T05:10:32.399Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2717,7 +2757,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-24T09:47:07.750Z",
-      "lastSeenAt": "2026-11-27T08:17:49.011Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-24T09:47:07.750Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2821,7 +2861,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/thelumiereguy/CreativeCodingExamples/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-12T14:43:14.742Z",
+        "checkedAt": "2026-12-18T05:10:32.738Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -2832,7 +2872,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-21T06:58:35.139Z",
-      "lastSeenAt": "2026-12-12T14:43:15.052Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-21T06:58:35.139Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3260,7 +3300,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/davidcarayon/InraeThemes/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-11-30T08:05:19.101Z",
+        "checkedAt": "2026-12-18T05:10:33.064Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -3271,7 +3311,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-18T07:18:42.279Z",
-      "lastSeenAt": "2026-11-30T08:05:20.811Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-18T07:18:42.279Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3380,7 +3420,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/HrudayVikas0203/Symposium_v2.0/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-07T07:57:38.926Z",
+        "checkedAt": "2026-12-18T05:10:33.773Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3391,7 +3431,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-15T06:20:33.387Z",
-      "lastSeenAt": "2026-12-07T07:57:39.207Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-15T06:20:33.387Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3779,7 +3819,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/RenderComp/free-remotion-templates/tree/main",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-09T11:10:25.055Z",
+        "checkedAt": "2026-12-18T05:10:33.993Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3789,7 +3829,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T10:23:52.722Z",
-      "lastSeenAt": "2026-12-09T11:10:26.793Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-14T10:23:52.722Z",
       "usageKo": "강의 영상의 인트로와 이름 자막, 제품 소개 영상의 전환, 성과 발표용 움직이는 차트를 만들 때 필요한 템플릿을 이 모음에서 골라 쓰세요.",
       "stepsKo": [
@@ -3958,7 +3998,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/haunted-subway",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-14T13:56:01.662Z",
+        "checkedAt": "2026-12-18T05:10:33.380Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -3968,7 +4008,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-14T13:56:02.371Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -4366,7 +4406,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/car-transition",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-14T13:56:01.662Z",
+        "checkedAt": "2026-12-18T05:10:33.380Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -4376,7 +4416,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-14T13:56:02.371Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -4403,7 +4443,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/halloween-sd",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-14T13:56:01.662Z",
+        "checkedAt": "2026-12-18T05:10:33.380Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -4413,7 +4453,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-14T13:56:02.371Z",
+      "lastSeenAt": "2026-12-18T05:10:33.997Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -38233,10 +38273,10 @@
       "id": "comfy-workflows",
       "name": "Comfy 공식 워크플로",
       "url": "https://github.com/Comfy-Org/workflows",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
-      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 3,
       "newCount": 0,
       "changedCount": 0,
@@ -38259,10 +38299,10 @@
       "id": "rendercomp",
       "name": "RenderComp 무료 Remotion 템플릿",
       "url": "https://github.com/RenderComp/free-remotion-templates",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-09T11:10:26.793Z",
-      "lastSuccessAt": "2026-12-09T11:10:26.793Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38376,8 +38416,8 @@
       "id": "discovered-aemotionstudio-comfyui-cdn-link-examples",
       "name": "ComfyUI 워크플로 · AEmotionStudio",
       "url": "https://github.com/AEmotionStudio/ComfyUI-CDN-Link-Examples",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-17T05:43:06.399Z",
       "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
@@ -38402,8 +38442,8 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-17T05:43:06.399Z",
       "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
@@ -38415,8 +38455,8 @@
       "id": "discovered-ltdrdata-comfyui-workflow-component",
       "name": "ComfyUI 워크플로 · ltdrdata",
       "url": "https://github.com/ltdrdata/ComfyUI-Workflow-Component",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-17T05:43:06.399Z",
       "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
@@ -38441,10 +38481,10 @@
       "id": "discovered-hrudayvikas0203-symposium-v2-0",
       "name": "AI 영상 제작 · HrudayVikas0203",
       "url": "https://github.com/HrudayVikas0203/Symposium_v2.0",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-07T07:57:39.207Z",
-      "lastSuccessAt": "2026-12-07T07:57:39.207Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38506,10 +38546,10 @@
       "id": "discovered-davidcarayon-inraethemes",
       "name": "디자인·웹 제작 · davidcarayon",
       "url": "https://github.com/davidcarayon/InraeThemes",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-30T08:05:20.811Z",
-      "lastSuccessAt": "2026-11-30T08:05:20.811Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38558,10 +38598,10 @@
       "id": "discovered-thelumiereguy-creativecodingexamples",
       "name": "디자인·웹 제작 · thelumiereguy",
       "url": "https://github.com/thelumiereguy/CreativeCodingExamples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
-      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38623,10 +38663,10 @@
       "id": "discovered-cardenluo-comfyui-apt-preset",
       "name": "ComfyUI 워크플로 · cardenluo",
       "url": "https://github.com/cardenluo/ComfyUI-Apt_Preset",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-27T08:17:49.011Z",
-      "lastSuccessAt": "2026-11-27T08:17:49.011Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38727,10 +38767,10 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-08T10:52:03.754Z",
-      "lastSuccessAt": "2026-12-08T10:52:03.754Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38883,8 +38923,8 @@
       "id": "discovered-vibhugupta10616-hand-gesture-presentation-system",
       "name": "크리에이터·강사 생산성 · Vibhugupta10616",
       "url": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-17T05:43:06.399Z",
       "lastSuccessAt": "2026-12-17T05:43:06.399Z",
       "itemCount": 1,
@@ -39028,8 +39068,34 @@
       "url": "https://github.com/alwaysmavs/agent-skills",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
-      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-jack-reson8-pro-motion",
+      "name": "모션·Remotion · jack-reson8",
+      "url": "https://github.com/jack-reson8/pro-motion",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
+    },
+    {
+      "id": "discovered-tecnodev-studio-monstr-ai-editor",
+      "name": "모션·Remotion · Tecnodev-Studio",
+      "url": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
+      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -39063,6 +39129,52 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-18T05:10:33.997Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 9,
+      "totalSources": 68,
+      "selectedSourceIds": [
+        "discovered-alwaysmavs-agent-skills",
+        "discovered-tecnodev-studio-monstr-ai-editor",
+        "discovered-designrevision-shards-dashboard-vue",
+        "discovered-cardenluo-comfyui-apt-preset",
+        "discovered-thelumiereguy-creativecodingexamples",
+        "discovered-davidcarayon-inraethemes",
+        "comfy-workflows",
+        "discovered-hrudayvikas0203-symposium-v2-0",
+        "rendercomp"
+      ],
+      "selectedCount": 9,
+      "sampledItemIds": [
+        "7ac9232398db131202a2",
+        "28bf5337062ac23071b7",
+        "84c14f03c0c1d4b4ece0",
+        "3a96fd4e3004de70e58e",
+        "e6bef2c6feb4ea2976a5",
+        "7a11611d78bd7f32b9e6",
+        "32de5c9a7f5d15530bef",
+        "0e9233bd09f0785d6d0c",
+        "0278dd5ab85e1f9e911e",
+        "e179b86bccc1cb616bf5",
+        "a80891c425d8c8c7a2b8"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "motion graphics examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "AI coding workflow fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=AI%20coding%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-17T05:43:06.399Z",
       "newCount": 1,
@@ -40868,49 +40980,60 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 76,
+    "pending": 77,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-17T05:43:02.462Z",
+    "at": "2026-12-18T05:10:27.978Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "image generation workflow fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "motion graphics examples fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       },
       {
-        "query": "ComfyUI video examples fork:false archived:false",
+        "query": "AI coding workflow fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=AI%20coding%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-alwaysmavs-agent-skills"
+      "discovered-jack-reson8-pro-motion",
+      "discovered-tecnodev-studio-monstr-ai-editor"
     ],
     "errors": [],
-    "poolCount": 56,
+    "poolCount": 58,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 64,
+    "totalSourceCount": 66,
     "selectedSourceIds": [
-      "discovered-ltdrdata-comfyui-workflow-component",
-      "discovered-a719689614-comfyui-workflow",
-      "discovered-vibhugupta10616-hand-gesture-presentation-system",
-      "discovered-aemotionstudio-comfyui-cdn-link-examples",
-      "discovered-alwaysmavs-agent-skills"
+      "discovered-alwaysmavs-agent-skills",
+      "discovered-tecnodev-studio-monstr-ai-editor",
+      "discovered-designrevision-shards-dashboard-vue",
+      "discovered-cardenluo-comfyui-apt-preset",
+      "discovered-thelumiereguy-creativecodingexamples",
+      "discovered-davidcarayon-inraethemes",
+      "comfy-workflows",
+      "discovered-hrudayvikas0203-symposium-v2-0",
+      "rendercomp"
     ],
-    "selectedCount": 5,
+    "selectedCount": 9,
     "sampledItemIds": [
-      "e8bfd06512ca64cd733d",
-      "541fc75ac5bea3a3b047",
-      "b578e0d115571d429b95",
-      "0c66116734e3ed0c1770",
-      "3a96fd4e3004de70e58e"
+      "7ac9232398db131202a2",
+      "28bf5337062ac23071b7",
+      "84c14f03c0c1d4b4ece0",
+      "3a96fd4e3004de70e58e",
+      "e6bef2c6feb4ea2976a5",
+      "7a11611d78bd7f32b9e6",
+      "32de5c9a7f5d15530bef",
+      "0e9233bd09f0785d6d0c",
+      "0278dd5ab85e1f9e911e",
+      "e179b86bccc1cb616bf5",
+      "a80891c425d8c8c7a2b8"
     ],
-    "sampledCount": 5,
-    "selectedAt": "2026-12-17T05:43:06.425Z"
+    "sampledCount": 11,
+    "selectedAt": "2026-12-18T05:10:34.015Z"
   }
 }
