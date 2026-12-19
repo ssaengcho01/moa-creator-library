@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:10:33.997Z",
+  "updatedAt": "2026-12-19T05:00:07.643Z",
   "items": [
     {
       "id": "82664bb8abddfdd19c3d",
@@ -249,7 +249,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/ui/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-13T13:17:17.684Z",
+        "checkedAt": "2026-12-19T05:00:05.807Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -259,7 +259,7 @@
       "thumbnailType": "page-screenshot",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-13T13:17:21.026Z",
+      "lastSeenAt": "2026-12-19T05:00:07.643Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -460,7 +460,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/lp/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-13T13:17:17.684Z",
+        "checkedAt": "2026-12-19T05:00:05.807Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -470,7 +470,7 @@
       "thumbnailType": "page-screenshot",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-13T13:17:21.026Z",
+      "lastSeenAt": "2026-12-19T05:00:07.643Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -503,7 +503,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/motion/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-13T13:17:17.684Z",
+        "checkedAt": "2026-12-19T05:00:05.807Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -513,7 +513,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-13T13:17:21.026Z",
+      "lastSeenAt": "2026-12-19T05:00:07.643Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -675,7 +675,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/photo/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-13T13:17:17.684Z",
+        "checkedAt": "2026-12-19T05:00:05.807Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -685,7 +685,7 @@
       "thumbnailType": "page-screenshot",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-13T13:17:21.026Z",
+      "lastSeenAt": "2026-12-19T05:00:07.643Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -928,7 +928,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/camera/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-13T13:17:17.684Z",
+        "checkedAt": "2026-12-19T05:00:05.807Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -938,7 +938,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-13T13:17:21.026Z",
+      "lastSeenAt": "2026-12-19T05:00:07.643Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -11239,8 +11239,8 @@
       "id": "comfy-workflows",
       "name": "Comfy 공식 워크플로",
       "url": "https://github.com/Comfy-Org/workflows",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 3,
@@ -11271,8 +11271,8 @@
       "id": "rendercomp",
       "name": "RenderComp 무료 Remotion 템플릿",
       "url": "https://github.com/RenderComp/free-remotion-templates",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
@@ -11287,10 +11287,10 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-13T13:17:21.026Z",
-      "lastSuccessAt": "2026-12-13T13:17:21.026Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
+      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 5,
       "newCount": 0,
       "changedCount": 0,
@@ -11495,8 +11495,8 @@
       "id": "discovered-hrudayvikas0203-symposium-v2-0",
       "name": "AI 영상 제작 · HrudayVikas0203",
       "url": "https://github.com/HrudayVikas0203/Symposium_v2.0",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
@@ -11511,10 +11511,10 @@
       "id": "discovered-cydiz-freevideoai-h3-tools",
       "name": "AI 영상 제작 · cydiz",
       "url": "https://github.com/cydiz/freevideoai-h3-tools",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-04T00:59:49.864Z",
-      "lastSuccessAt": "2026-12-04T00:59:49.864Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
+      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11575,8 +11575,8 @@
       "id": "discovered-davidcarayon-inraethemes",
       "name": "디자인·웹 제작 · davidcarayon",
       "url": "https://github.com/davidcarayon/InraeThemes",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
@@ -11639,8 +11639,8 @@
       "id": "discovered-thelumiereguy-creativecodingexamples",
       "name": "디자인·웹 제작 · thelumiereguy",
       "url": "https://github.com/thelumiereguy/CreativeCodingExamples",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
@@ -11719,8 +11719,8 @@
       "id": "discovered-cardenluo-comfyui-apt-preset",
       "name": "ComfyUI 워크플로 · cardenluo",
       "url": "https://github.com/cardenluo/ComfyUI-Apt_Preset",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
@@ -11847,8 +11847,8 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
       "itemCount": 1,
@@ -11943,10 +11943,10 @@
       "id": "discovered-debanga-creative-ai-meetup",
       "name": "디자인·웹 제작 · debanga",
       "url": "https://github.com/debanga/Creative-AI-Meetup",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
-      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
+      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12023,10 +12023,10 @@
       "id": "discovered-ukeme02-kogg-motion",
       "name": "모션·Remotion · ukeme02",
       "url": "https://github.com/ukeme02/kogg-motion",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-16T11:42:53.740Z",
-      "lastSuccessAt": "2026-12-16T11:42:53.740Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
+      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12135,10 +12135,10 @@
       "id": "discovered-ludwigkienle-ai-video-production-editor",
       "name": "AI 이미지 제작 · LudwigKienle",
       "url": "https://github.com/LudwigKienle/ai-video-production-editor",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-13T13:17:21.026Z",
-      "lastSuccessAt": "2026-12-13T13:17:21.026Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
+      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12217,8 +12217,8 @@
       "url": "https://github.com/alwaysmavs/agent-skills",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
-      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
+      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
+      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12247,10 +12247,26 @@
       "id": "discovered-tecnodev-studio-monstr-ai-editor",
       "name": "모션·Remotion · Tecnodev-Studio",
       "url": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-18T05:10:33.997Z",
       "lastSuccessAt": "2026-12-18T05:10:33.997Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-madhavsomani-animation-skills",
+      "name": "모션·Remotion · madhavsomani",
+      "url": "https://github.com/madhavsomani/animation-skills",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
+      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -12293,6 +12309,50 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-19T05:00:07.643Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 7,
+      "totalSources": 69,
+      "selectedSourceIds": [
+        "motion-prompt",
+        "discovered-ukeme02-kogg-motion",
+        "discovered-cydiz-freevideoai-h3-tools",
+        "discovered-alwaysmavs-agent-skills",
+        "discovered-ludwigkienle-ai-video-production-editor",
+        "discovered-debanga-creative-ai-meetup",
+        "discovered-madhavsomani-animation-skills"
+      ],
+      "selectedCount": 7,
+      "sampledItemIds": [
+        "9ba032e209e9cd3ef0d7",
+        "55632c35b84be56bc785",
+        "6be264405c6d79072cec",
+        "6f783e014a36d68c0270",
+        "a1dd7c38d796daf01e8c",
+        "95b9c57630bd13ae7e2a",
+        "3a96fd4e3004de70e58e",
+        "20a6099e68a75b1942b0",
+        "05f6161d527c70faaeed",
+        "3dc16d546e8095e459ae",
+        "0c1364938e36d8b560fa"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "diffusion image tutorial fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "remotion templates fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-18T05:10:33.997Z",
       "newCount": 1,
@@ -14148,57 +14208,54 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-18T05:10:27.978Z",
+    "at": "2026-12-19T05:00:03.504Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "motion graphics examples fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=motion%20graphics%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "diffusion image tutorial fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "AI coding workflow fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=AI%20coding%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "remotion templates fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-jack-reson8-pro-motion",
-      "discovered-tecnodev-studio-monstr-ai-editor"
+      "discovered-madhavsomani-animation-skills"
     ],
     "errors": [],
-    "poolCount": 58,
+    "poolCount": 59,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 66,
+    "totalSourceCount": 67,
     "selectedSourceIds": [
+      "motion-prompt",
+      "discovered-ukeme02-kogg-motion",
+      "discovered-cydiz-freevideoai-h3-tools",
       "discovered-alwaysmavs-agent-skills",
-      "discovered-tecnodev-studio-monstr-ai-editor",
-      "discovered-designrevision-shards-dashboard-vue",
-      "discovered-cardenluo-comfyui-apt-preset",
-      "discovered-thelumiereguy-creativecodingexamples",
-      "discovered-davidcarayon-inraethemes",
-      "comfy-workflows",
-      "discovered-hrudayvikas0203-symposium-v2-0",
-      "rendercomp"
+      "discovered-ludwigkienle-ai-video-production-editor",
+      "discovered-debanga-creative-ai-meetup",
+      "discovered-madhavsomani-animation-skills"
     ],
-    "selectedCount": 9,
+    "selectedCount": 7,
     "sampledItemIds": [
-      "7ac9232398db131202a2",
-      "28bf5337062ac23071b7",
-      "84c14f03c0c1d4b4ece0",
+      "9ba032e209e9cd3ef0d7",
+      "55632c35b84be56bc785",
+      "6be264405c6d79072cec",
+      "6f783e014a36d68c0270",
+      "a1dd7c38d796daf01e8c",
+      "95b9c57630bd13ae7e2a",
       "3a96fd4e3004de70e58e",
-      "e6bef2c6feb4ea2976a5",
-      "7a11611d78bd7f32b9e6",
-      "32de5c9a7f5d15530bef",
-      "0e9233bd09f0785d6d0c",
-      "0278dd5ab85e1f9e911e",
-      "e179b86bccc1cb616bf5",
-      "a80891c425d8c8c7a2b8"
+      "20a6099e68a75b1942b0",
+      "05f6161d527c70faaeed",
+      "3dc16d546e8095e459ae",
+      "0c1364938e36d8b560fa"
     ],
     "sampledCount": 11,
-    "selectedAt": "2026-12-18T05:10:34.015Z"
+    "selectedAt": "2026-12-19T05:00:07.661Z"
   },
   "policy": {
     "freeOnly": true,
@@ -14210,14 +14267,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-12-18T05:10:34.032Z",
-    "originalItemCount": 1189,
+    "checkedAt": "2026-12-19T05:00:07.756Z",
+    "originalItemCount": 1190,
     "visibleItemCount": 277,
     "excludedCounts": {
       "paid": 620,
       "unverified": 237,
       "outOfScope": 2,
-      "translationPending": 53
+      "translationPending": 54
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -14229,6 +14286,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-12-18T05:10:34.033Z"
+    "updatedAt": "2026-12-19T05:00:07.756Z"
   }
 }

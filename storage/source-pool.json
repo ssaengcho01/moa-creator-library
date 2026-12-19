@@ -1158,5 +1158,25 @@
     "readmeUrl": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor/blob/main/README.md",
     "readmeSha": "d55568845884f71d3286d6efdfc3ec69419a2b3a",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-madhavsomani-animation-skills",
+    "name": "모션·Remotion · madhavsomani",
+    "owner": "madhavsomani",
+    "repo": "madhavsomani/animation-skills",
+    "branch": "main",
+    "url": "https://github.com/madhavsomani/animation-skills",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/madhavsomani/animation-skills",
+    "seed": false,
+    "discoveredAt": "2026-12-19T05:00:03.504Z",
+    "discoveryQuery": "remotion templates fork:false archived:false",
+    "topicLabel": "모션·Remotion",
+    "displayTitle": "모션·Remotion · animation-skills",
+    "displayDescription": "모션·Remotion 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Animation and video-style skills for Claude Code / Codex, built during Madhav Somani's content-creation journey: storyboards, styles and working Remotion/HyperFrames templates.",
+    "readmeUrl": "https://github.com/madhavsomani/animation-skills/blob/main/README.md",
+    "readmeSha": "b754c4cc56c9c0615261e411d56fa03c543c4af3",
+    "thumbnailUrl": null
   }
 ]
