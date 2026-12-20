@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:00:07.643Z",
+  "updatedAt": "2026-12-20T04:51:18.714Z",
   "items": [
+    {
+      "id": "98372368288d3b1575bd",
+      "url": "https://github.com/jpke/cursor-vibe-coding-template/blob/main/README.md",
+      "title": "바이브 코딩 · cursor-vibe-coding-template",
+      "description": "바이브 코딩 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "cursor-vibe-coding-template",
+      "originalDescription": "A comprehensive project template for vibe coding in Cursor with pre-configured AI tooling, MCP servers, and intelligent development workflows",
+      "sourceId": "discovered-jpke-cursor-vibe-coding-template",
+      "sourceName": "바이브 코딩 · jpke",
+      "sourceUrl": "https://github.com/jpke/cursor-vibe-coding-template",
+      "sourceEntryUrl": "https://github.com/jpke/cursor-vibe-coding-template",
+      "sourceRevision": "e52979dbd142d70795bdd45250f34f356face6ad",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "바이브 코딩",
+      "tags": [
+        "바이브 코딩",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/jpke/cursor-vibe-coding-template/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-20T04:51:17.640Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "바이브 코딩 · cursor-vibe-coding-template 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-20T04:51:18.714Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
+      "updatedAt": "2026-12-20T04:51:18.714Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "95b9c57630bd13ae7e2a",
       "url": "https://github.com/madhavsomani/animation-skills/blob/main/README.md",
@@ -66,7 +106,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-18T05:10:31.789Z",
+        "checkedAt": "2026-12-20T04:51:18.215Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -77,7 +117,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-18T05:10:33.997Z",
-      "lastSeenAt": "2026-12-18T05:10:33.997Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-12-18T05:10:33.997Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2107,7 +2147,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/maomaochong-ai/astravia-design-system-templates/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-10T14:21:42.075Z",
+        "checkedAt": "2026-12-20T04:51:18.710Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2118,7 +2158,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-01T15:59:14.096Z",
-      "lastSeenAt": "2026-12-10T14:21:42.981Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-12-01T15:59:14.096Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2147,7 +2187,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/DesignRevision/shards-dashboard-vue/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-18T05:10:32.088Z",
+        "checkedAt": "2026-12-20T04:51:17.971Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2158,7 +2198,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-01T15:59:14.096Z",
-      "lastSeenAt": "2026-12-18T05:10:33.997Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-12-01T15:59:14.096Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4075,7 +4115,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-21T06:58:34.344Z",
+        "checkedAt": "2026-12-20T04:51:18.443Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4085,7 +4125,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-21T06:58:35.139Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -4185,7 +4225,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-21T06:58:34.344Z",
+        "checkedAt": "2026-12-20T04:51:18.443Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4195,7 +4235,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-21T06:58:35.139Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-11-18T07:18:42.279Z",
       "translationStatus": "native"
     },
@@ -4409,7 +4449,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-21T06:58:34.344Z",
+        "checkedAt": "2026-12-20T04:51:18.443Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4419,7 +4459,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-21T06:58:35.139Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -4700,7 +4740,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-21T06:58:34.344Z",
+        "checkedAt": "2026-12-20T04:51:18.443Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4710,7 +4750,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-21T06:58:35.139Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -4774,7 +4814,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-11-21T06:58:34.344Z",
+        "checkedAt": "2026-12-20T04:51:18.443Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4784,7 +4824,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-11-21T06:58:35.139Z",
+      "lastSeenAt": "2026-12-20T04:51:18.714Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -38352,8 +38392,8 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-19T05:00:07.643Z",
       "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 5,
@@ -38365,10 +38405,10 @@
       "id": "anthropic-skills",
       "name": "Anthropic 디자인·교육 생산성 스킬",
       "url": "https://github.com/anthropics/skills",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-11-21T06:58:35.139Z",
-      "lastSuccessAt": "2026-11-21T06:58:35.139Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-20T04:51:18.714Z",
+      "lastSuccessAt": "2026-12-20T04:51:18.714Z",
       "itemCount": 5,
       "newCount": 0,
       "changedCount": 0,
@@ -38534,8 +38574,8 @@
       "id": "discovered-cydiz-freevideoai-h3-tools",
       "name": "AI 영상 제작 · cydiz",
       "url": "https://github.com/cydiz/freevideoai-h3-tools",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-19T05:00:07.643Z",
       "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
@@ -38807,10 +38847,10 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
-      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-20T04:51:18.714Z",
+      "lastSuccessAt": "2026-12-20T04:51:18.714Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38859,10 +38899,10 @@
       "id": "discovered-maomaochong-ai-astravia-design-system-templates",
       "name": "디자인·웹 제작 · maomaochong-ai",
       "url": "https://github.com/maomaochong-ai/astravia-design-system-templates",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
-      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-20T04:51:18.714Z",
+      "lastSuccessAt": "2026-12-20T04:51:18.714Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38885,8 +38925,8 @@
       "id": "discovered-debanga-creative-ai-meetup",
       "name": "디자인·웹 제작 · debanga",
       "url": "https://github.com/debanga/Creative-AI-Meetup",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-19T05:00:07.643Z",
       "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
@@ -38950,8 +38990,8 @@
       "id": "discovered-ukeme02-kogg-motion",
       "name": "모션·Remotion · ukeme02",
       "url": "https://github.com/ukeme02/kogg-motion",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-19T05:00:07.643Z",
       "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
@@ -39041,8 +39081,8 @@
       "id": "discovered-ludwigkienle-ai-video-production-editor",
       "name": "AI 이미지 제작 · LudwigKienle",
       "url": "https://github.com/LudwigKienle/ai-video-production-editor",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-19T05:00:07.643Z",
       "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
@@ -39106,8 +39146,8 @@
       "id": "discovered-alwaysmavs-agent-skills",
       "name": "AI 이미지 제작 · alwaysmavs",
       "url": "https://github.com/alwaysmavs/agent-skills",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-19T05:00:07.643Z",
       "lastSuccessAt": "2026-12-19T05:00:07.643Z",
       "itemCount": 1,
@@ -39132,10 +39172,10 @@
       "id": "discovered-tecnodev-studio-monstr-ai-editor",
       "name": "모션·Remotion · Tecnodev-Studio",
       "url": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
-      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-20T04:51:18.714Z",
+      "lastSuccessAt": "2026-12-20T04:51:18.714Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39145,10 +39185,36 @@
       "id": "discovered-madhavsomani-animation-skills",
       "name": "모션·Remotion · madhavsomani",
       "url": "https://github.com/madhavsomani/animation-skills",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-19T05:00:07.643Z",
       "lastSuccessAt": "2026-12-19T05:00:07.643Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-botingw-rulebook-ai",
+      "name": "바이브 코딩 · botingw",
+      "url": "https://github.com/botingw/rulebook-ai",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
+    },
+    {
+      "id": "discovered-jpke-cursor-vibe-coding-template",
+      "name": "바이브 코딩 · jpke",
+      "url": "https://github.com/jpke/cursor-vibe-coding-template",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-20T04:51:18.714Z",
+      "lastSuccessAt": "2026-12-20T04:51:18.714Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -39182,6 +39248,46 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-20T04:51:18.714Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 5,
+      "totalSources": 71,
+      "selectedSourceIds": [
+        "discovered-jpke-cursor-vibe-coding-template",
+        "discovered-designrevision-shards-dashboard-vue",
+        "discovered-tecnodev-studio-monstr-ai-editor",
+        "anthropic-skills",
+        "discovered-maomaochong-ai-astravia-design-system-templates"
+      ],
+      "selectedCount": 5,
+      "sampledItemIds": [
+        "6e62cbde5f14a01e36da",
+        "5815c69699958fcb003a",
+        "d1765fb058859072454f",
+        "7ac9232398db131202a2",
+        "cde355e21dfe5726becf",
+        "98372368288d3b1575bd",
+        "59d2f8309325f5dc2c49",
+        "9f5148fb71ffb5836aae",
+        "a80891c425d8c8c7a2b8"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "vibe coding templates fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "image generation workflow fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-19T05:00:07.643Z",
       "newCount": 1,
@@ -41077,57 +41183,54 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 78,
+    "pending": 79,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-19T05:00:03.504Z",
+    "at": "2026-12-20T04:51:14.975Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "diffusion image tutorial fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "vibe coding templates fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       },
       {
-        "query": "remotion templates fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "image generation workflow fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-madhavsomani-animation-skills"
+      "discovered-botingw-rulebook-ai",
+      "discovered-jpke-cursor-vibe-coding-template"
     ],
     "errors": [],
-    "poolCount": 59,
+    "poolCount": 61,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 67,
+    "totalSourceCount": 69,
     "selectedSourceIds": [
-      "motion-prompt",
-      "discovered-ukeme02-kogg-motion",
-      "discovered-cydiz-freevideoai-h3-tools",
-      "discovered-alwaysmavs-agent-skills",
-      "discovered-ludwigkienle-ai-video-production-editor",
-      "discovered-debanga-creative-ai-meetup",
-      "discovered-madhavsomani-animation-skills"
+      "discovered-jpke-cursor-vibe-coding-template",
+      "discovered-designrevision-shards-dashboard-vue",
+      "discovered-tecnodev-studio-monstr-ai-editor",
+      "anthropic-skills",
+      "discovered-maomaochong-ai-astravia-design-system-templates"
     ],
-    "selectedCount": 7,
+    "selectedCount": 5,
     "sampledItemIds": [
-      "9ba032e209e9cd3ef0d7",
-      "55632c35b84be56bc785",
-      "6be264405c6d79072cec",
-      "6f783e014a36d68c0270",
-      "a1dd7c38d796daf01e8c",
-      "95b9c57630bd13ae7e2a",
-      "3a96fd4e3004de70e58e",
-      "20a6099e68a75b1942b0",
-      "05f6161d527c70faaeed",
-      "3dc16d546e8095e459ae",
-      "0c1364938e36d8b560fa"
+      "6e62cbde5f14a01e36da",
+      "5815c69699958fcb003a",
+      "d1765fb058859072454f",
+      "7ac9232398db131202a2",
+      "cde355e21dfe5726becf",
+      "98372368288d3b1575bd",
+      "59d2f8309325f5dc2c49",
+      "9f5148fb71ffb5836aae",
+      "a80891c425d8c8c7a2b8"
     ],
-    "sampledCount": 11,
-    "selectedAt": "2026-12-19T05:00:07.661Z"
+    "sampledCount": 9,
+    "selectedAt": "2026-12-20T04:51:18.737Z"
   }
 }
