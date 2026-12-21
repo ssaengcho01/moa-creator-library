@@ -1218,5 +1218,25 @@
     "readmeUrl": "https://github.com/jpke/cursor-vibe-coding-template/blob/main/README.md",
     "readmeSha": "e52979dbd142d70795bdd45250f34f356face6ad",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-toki-plus-ai-video-workflow",
+    "name": "AI 영상 제작 · toki-plus",
+    "owner": "toki-plus",
+    "repo": "toki-plus/ai-video-workflow",
+    "branch": "main",
+    "url": "https://github.com/toki-plus/ai-video-workflow",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/toki-plus/ai-video-workflow",
+    "seed": false,
+    "discoveredAt": "2026-12-21T05:26:20.291Z",
+    "discoveryQuery": "video generation workflow fork:false archived:false",
+    "topicLabel": "AI 영상 제작",
+    "displayTitle": "AI 영상 제작 · ai-video-workflow",
+    "displayDescription": "AI 영상 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "AI Video Workflow combines prompts, image generation, image-to-video, music generation, and final editing in a desktop prototype. 集提示词、文生图、图生视频、文生音乐和合成为一体的桌面原型。",
+    "readmeUrl": "https://github.com/toki-plus/ai-video-workflow/blob/main/README.md",
+    "readmeSha": "a468ec990bff6d9649a91a6228c110fe65cfe24a",
+    "thumbnailUrl": null
   }
 ]
