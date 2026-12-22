@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:26:24.616Z",
+  "updatedAt": "2026-12-22T06:37:38.481Z",
   "items": [
     {
       "id": "cb60f07c50d9a23e6537",
@@ -25,15 +25,15 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-21T05:26:24.332Z"
+        "checkedAt": "2026-12-22T06:37:37.248Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
-      "thumbnailSourceUrl": "https://filatov.design/sites/tack",
+      "thumbnailSourceUrl": null,
       "thumbnailAlt": "TACK 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-12-21T05:26:24.616Z",
-      "lastSeenAt": "2026-12-21T05:26:24.616Z",
+      "lastSeenAt": "2026-12-22T06:37:38.481Z",
       "updatedAt": "2026-12-21T05:26:24.616Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -66,7 +66,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-21T05:26:24.332Z"
+        "checkedAt": "2026-12-22T06:37:37.248Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
@@ -74,7 +74,7 @@
       "thumbnailAlt": "RELAY 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-12-09T11:10:26.793Z",
-      "lastSeenAt": "2026-12-21T05:26:24.616Z",
+      "lastSeenAt": "2026-12-22T06:37:38.481Z",
       "updatedAt": "2026-12-09T11:10:26.793Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -162,7 +162,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/haunted-subway",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-21T05:26:24.612Z",
+        "checkedAt": "2026-12-22T06:37:37.568Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -172,7 +172,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-21T05:26:24.616Z",
+      "lastSeenAt": "2026-12-22T06:37:38.481Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -630,7 +630,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/car-transition",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-21T05:26:24.612Z",
+        "checkedAt": "2026-12-22T06:37:37.568Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -640,7 +640,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-21T05:26:24.616Z",
+      "lastSeenAt": "2026-12-22T06:37:38.481Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -673,7 +673,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Comfy-Org/workflows/tree/main/shared/halloween-sd",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-21T05:26:24.612Z",
+        "checkedAt": "2026-12-22T06:37:37.568Z",
         "license": "원문 확인"
       },
       "toolCost": "unverified",
@@ -683,7 +683,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-21T05:26:24.616Z",
+      "lastSeenAt": "2026-12-22T06:37:38.481Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -801,7 +801,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-21T05:26:24.332Z"
+        "checkedAt": "2026-12-22T06:37:37.248Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
@@ -809,7 +809,7 @@
       "thumbnailAlt": "THEN 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-21T05:26:24.616Z",
+      "lastSeenAt": "2026-12-22T06:37:38.481Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -11282,8 +11282,8 @@
       "url": "https://github.com/Comfy-Org/workflows",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-21T05:26:24.616Z",
-      "lastSuccessAt": "2026-12-21T05:26:24.616Z",
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 3,
       "newCount": 0,
       "changedCount": 0,
@@ -11362,10 +11362,10 @@
       "url": "https://filatov.design/sites",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-21T05:26:24.616Z",
-      "lastSuccessAt": "2026-12-21T05:26:24.616Z",
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 3,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null,
       "eligibleCount": 3,
@@ -11552,10 +11552,10 @@
       "id": "discovered-cydiz-freevideoai-h3-tools",
       "name": "AI 영상 제작 · cydiz",
       "url": "https://github.com/cydiz/freevideoai-h3-tools",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
-      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11568,10 +11568,10 @@
       "id": "discovered-zz41354899-swiftclip",
       "name": "모션·Remotion · zz41354899",
       "url": "https://github.com/zz41354899/SwiftClip",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-10T14:21:42.981Z",
-      "lastSuccessAt": "2026-12-10T14:21:42.981Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11680,10 +11680,10 @@
       "id": "discovered-thelumiereguy-creativecodingexamples",
       "name": "디자인·웹 제작 · thelumiereguy",
       "url": "https://github.com/thelumiereguy/CreativeCodingExamples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
-      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11696,8 +11696,8 @@
       "id": "discovered-conorbronsdon-ai-tools-for-creators",
       "name": "크리에이터·강사 생산성 · conorbronsdon",
       "url": "https://github.com/conorbronsdon/ai-tools-for-creators",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-21T05:26:24.616Z",
       "lastSuccessAt": "2026-12-21T05:26:24.616Z",
       "itemCount": 1,
@@ -11936,10 +11936,10 @@
       "id": "discovered-maxidonkey-delphigemini",
       "name": "AI 영상 제작 · MaxiDonkey",
       "url": "https://github.com/MaxiDonkey/DelphiGemini",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
-      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12096,14 +12096,14 @@
       "id": "discovered-elyezer-test-automation-examples",
       "name": "크리에이터·강사 생산성 · elyezer",
       "url": "https://github.com/elyezer/test-automation-examples",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
       "error": null,
-      "selectedThisRun": false,
       "eligibleCount": 0,
       "paidCount": 0,
       "unverifiedCount": 0
@@ -12112,10 +12112,10 @@
       "id": "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
       "name": "디자인·웹 제작 · lh728",
       "url": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-13T13:17:21.026Z",
-      "lastSuccessAt": "2026-12-13T13:17:21.026Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12336,10 +12336,10 @@
       "id": "discovered-jpke-cursor-vibe-coding-template",
       "name": "바이브 코딩 · jpke",
       "url": "https://github.com/jpke/cursor-vibe-coding-template",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-20T04:51:18.714Z",
-      "lastSuccessAt": "2026-12-20T04:51:18.714Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12352,10 +12352,42 @@
       "id": "discovered-toki-plus-ai-video-workflow",
       "name": "AI 영상 제작 · toki-plus",
       "url": "https://github.com/toki-plus/ai-video-workflow",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-21T05:26:24.616Z",
       "lastSuccessAt": "2026-12-21T05:26:24.616Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-mitevpi-vuetify-component-lib-template",
+      "name": "디자인·웹 제작 · mitevpi",
+      "url": "https://github.com/mitevpi/vuetify-component-lib-template",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-cezarypiatek-csharpmacros",
+      "name": "디자인·웹 제작 · cezarypiatek",
+      "url": "https://github.com/cezarypiatek/CsharpMacros",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
+      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -12398,6 +12430,54 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-22T06:37:38.481Z",
+      "newCount": 2,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 10,
+      "totalSources": 74,
+      "selectedSourceIds": [
+        "discovered-zz41354899-swiftclip",
+        "discovered-cezarypiatek-csharpmacros",
+        "discovered-thelumiereguy-creativecodingexamples",
+        "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+        "discovered-jpke-cursor-vibe-coding-template",
+        "filatov",
+        "comfy-workflows",
+        "discovered-maxidonkey-delphigemini",
+        "discovered-elyezer-test-automation-examples",
+        "discovered-cydiz-freevideoai-h3-tools"
+      ],
+      "selectedCount": 10,
+      "sampledItemIds": [
+        "d964b4720319c09cf2af",
+        "4ff5bab124776409f27f",
+        "e179b86bccc1cb616bf5",
+        "0ec7f1e280c9e5c41968",
+        "82664bb8abddfdd19c3d",
+        "7a11611d78bd7f32b9e6",
+        "e4404dc619a4a441681d",
+        "32de5c9a7f5d15530bef",
+        "98372368288d3b1575bd",
+        "b511b038241ef20e4a56",
+        "0e9233bd09f0785d6d0c",
+        "6897e6ef626d6276cc8c"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "design system templates fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "presentation automation fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-21T05:26:24.616Z",
       "newCount": 2,
@@ -14375,48 +14455,59 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-21T05:26:20.291Z",
+    "at": "2026-12-22T06:37:31.842Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "video generation workflow fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=video%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "design system templates fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "creative coding examples fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "presentation automation fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-toki-plus-ai-video-workflow"
+      "discovered-mitevpi-vuetify-component-lib-template",
+      "discovered-cezarypiatek-csharpmacros"
     ],
     "errors": [],
-    "poolCount": 62,
+    "poolCount": 64,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 70,
+    "totalSourceCount": 72,
     "selectedSourceIds": [
-      "discovered-toki-plus-ai-video-workflow",
-      "discovered-conorbronsdon-ai-tools-for-creators",
+      "discovered-zz41354899-swiftclip",
+      "discovered-cezarypiatek-csharpmacros",
+      "discovered-thelumiereguy-creativecodingexamples",
+      "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+      "discovered-jpke-cursor-vibe-coding-template",
       "filatov",
-      "comfy-workflows"
+      "comfy-workflows",
+      "discovered-maxidonkey-delphigemini",
+      "discovered-elyezer-test-automation-examples",
+      "discovered-cydiz-freevideoai-h3-tools"
     ],
-    "selectedCount": 4,
+    "selectedCount": 10,
     "sampledItemIds": [
-      "82664bb8abddfdd19c3d",
-      "0ec7f1e280c9e5c41968",
-      "7a11611d78bd7f32b9e6",
-      "9833b2dbed5f2275ea4f",
-      "32de5c9a7f5d15530bef",
-      "cb60f07c50d9a23e6537",
+      "d964b4720319c09cf2af",
+      "4ff5bab124776409f27f",
       "e179b86bccc1cb616bf5",
-      "7a3da52dc55e049bc279"
+      "0ec7f1e280c9e5c41968",
+      "82664bb8abddfdd19c3d",
+      "7a11611d78bd7f32b9e6",
+      "e4404dc619a4a441681d",
+      "32de5c9a7f5d15530bef",
+      "98372368288d3b1575bd",
+      "b511b038241ef20e4a56",
+      "0e9233bd09f0785d6d0c",
+      "6897e6ef626d6276cc8c"
     ],
-    "sampledCount": 8,
-    "selectedAt": "2026-12-21T05:26:24.647Z"
+    "sampledCount": 12,
+    "selectedAt": "2026-12-22T06:37:38.497Z"
   },
   "policy": {
     "freeOnly": true,
@@ -14428,14 +14519,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-12-21T05:26:24.667Z",
-    "originalItemCount": 1193,
+    "checkedAt": "2026-12-22T06:37:38.515Z",
+    "originalItemCount": 1195,
     "visibleItemCount": 278,
     "excludedCounts": {
       "paid": 620,
       "unverified": 237,
       "outOfScope": 2,
-      "translationPending": 56
+      "translationPending": 58
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -14447,6 +14538,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-12-21T05:26:52.647Z"
+    "updatedAt": "2026-12-22T06:37:38.516Z"
   }
 }
