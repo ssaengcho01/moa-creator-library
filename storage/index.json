@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T05:52:37.799Z",
+  "updatedAt": "2026-12-24T05:56:46.177Z",
   "items": [
+    {
+      "id": "5b9ca3d910c7d8ee79b4",
+      "url": "https://github.com/easychen/keynote-mcp/blob/master/README.md",
+      "title": "크리에이터·강사 생산성 · keynote-mcp",
+      "description": "크리에이터·강사 생산성 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "keynote-mcp",
+      "originalDescription": "A Model Context Protocol (MCP) server that enables AI assistants to control Keynote presentations through AppleScript automation.",
+      "sourceId": "discovered-easychen-keynote-mcp",
+      "sourceName": "크리에이터·강사 생산성 · easychen",
+      "sourceUrl": "https://github.com/easychen/keynote-mcp",
+      "sourceEntryUrl": "https://github.com/easychen/keynote-mcp",
+      "sourceRevision": "525fe01cde1bc11aec4f00330f4b35568c4a5c47",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "크리에이터·강사 생산성",
+      "tags": [
+        "크리에이터·강사 생산성",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/easychen/keynote-mcp/blob/master/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-24T05:56:43.863Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "크리에이터·강사 생산성 · keynote-mcp 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-24T05:56:46.177Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
+      "updatedAt": "2026-12-24T05:56:46.177Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "cba578df9d1a63a9cc9c",
       "url": "https://github.com/bradsec/ComfyUI_ResolutionSelectorPlus/blob/main/README.md",
@@ -265,7 +305,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-22T06:37:37.248Z"
+        "checkedAt": "2026-12-24T05:56:43.550Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
@@ -273,7 +313,7 @@
       "thumbnailAlt": "TACK 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-12-21T05:26:24.616Z",
-      "lastSeenAt": "2026-12-22T06:37:38.481Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-12-21T05:26:24.616Z",
       "translationStatus": "native"
     },
@@ -899,7 +939,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/andreszs/ComfyUI-OpenPose-Studio/blob/main/docs/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-14T13:56:00.714Z",
+        "checkedAt": "2026-12-24T05:56:46.174Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -910,7 +950,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-14T13:56:02.371Z",
-      "lastSeenAt": "2026-12-14T13:56:02.371Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-12-14T13:56:02.371Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1271,7 +1311,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-22T06:37:37.248Z"
+        "checkedAt": "2026-12-24T05:56:43.550Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
@@ -1279,7 +1319,7 @@
       "thumbnailAlt": "RELAY 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-12-09T11:10:26.793Z",
-      "lastSeenAt": "2026-12-22T06:37:38.481Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-12-09T11:10:26.793Z",
       "translationStatus": "native"
     },
@@ -1890,7 +1930,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/dseditor/ComfyuiWorkflows/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-06T07:23:45.465Z",
+        "checkedAt": "2026-12-24T05:56:45.365Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -1901,7 +1941,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-04T00:59:49.864Z",
-      "lastSeenAt": "2026-12-06T07:23:46.597Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-12-04T00:59:49.864Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1970,7 +2010,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/eddyrexton-a11y/creatorops/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-12T14:43:15.050Z",
+        "checkedAt": "2026-12-24T05:56:44.124Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1981,7 +2021,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-04T00:59:49.864Z",
-      "lastSeenAt": "2026-12-12T14:43:15.052Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-12-04T00:59:49.864Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2981,7 +3021,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/treza-labs/treza-examples/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-09T11:10:25.352Z",
+        "checkedAt": "2026-12-24T05:56:45.897Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2992,7 +3032,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-27T08:17:49.011Z",
-      "lastSeenAt": "2026-12-09T11:10:26.793Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-11-27T08:17:49.011Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3735,7 +3775,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/sandbase-lab/awesome-gemini-4-carbon/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-16T11:42:52.325Z",
+        "checkedAt": "2026-12-24T05:56:44.781Z",
         "license": "NOASSERTION"
       },
       "toolCost": "unverified",
@@ -3746,7 +3786,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-16T06:18:48.266Z",
-      "lastSeenAt": "2026-12-16T11:42:53.740Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-11-16T06:18:48.266Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3775,7 +3815,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/HrudayVikas0203/Symposium_v2.0/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-18T05:10:33.773Z",
+        "checkedAt": "2026-12-24T05:56:44.501Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3786,7 +3826,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-15T06:20:33.387Z",
-      "lastSeenAt": "2026-12-18T05:10:33.997Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-11-15T06:20:33.387Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3815,7 +3855,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/zz41354899/SwiftClip/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-22T06:37:35.300Z",
+        "checkedAt": "2026-12-24T05:56:45.068Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -3826,7 +3866,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-15T06:20:33.387Z",
-      "lastSeenAt": "2026-12-22T06:37:38.481Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-11-15T06:20:33.387Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4015,7 +4055,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/AEmotionStudio/ComfyUI-CDN-Link-Examples/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-17T05:43:06.014Z",
+        "checkedAt": "2026-12-24T05:56:45.613Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -4026,7 +4066,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:48:13.574Z",
-      "lastSeenAt": "2026-12-17T05:43:06.399Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-11-14T10:48:13.574Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4908,7 +4948,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://filatov.design/sites",
         "method": "제작자 자료 목록의 해당 카드 Free 표시 확인",
-        "checkedAt": "2026-12-22T06:37:37.248Z"
+        "checkedAt": "2026-12-24T05:56:43.550Z"
       },
       "toolCost": "unverified",
       "toolCostNote": "무료 표시가 있는 시스템만 수집합니다. 유료 전체 구독과 AI 코딩 도구의 이용료는 별도입니다.",
@@ -4916,7 +4956,7 @@
       "thumbnailAlt": "THEN 실제 데모 페이지 캡처",
       "thumbnailType": "page-screenshot",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-22T06:37:38.481Z",
+      "lastSeenAt": "2026-12-24T05:56:46.177Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -38615,8 +38655,8 @@
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-23T05:52:37.799Z",
       "lastSuccessAt": "2026-12-23T05:52:37.799Z",
       "itemCount": 871,
@@ -38693,10 +38733,10 @@
       "id": "filatov",
       "name": "다닐 필라토프 웹디자인",
       "url": "https://filatov.design/sites",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
-      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 3,
       "newCount": 0,
       "changedCount": 0,
@@ -38771,10 +38811,10 @@
       "id": "discovered-aemotionstudio-comfyui-cdn-link-examples",
       "name": "ComfyUI 워크플로 · AEmotionStudio",
       "url": "https://github.com/AEmotionStudio/ComfyUI-CDN-Link-Examples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
-      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38836,10 +38876,10 @@
       "id": "discovered-hrudayvikas0203-symposium-v2-0",
       "name": "AI 영상 제작 · HrudayVikas0203",
       "url": "https://github.com/HrudayVikas0203/Symposium_v2.0",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-18T05:10:33.997Z",
-      "lastSuccessAt": "2026-12-18T05:10:33.997Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38849,8 +38889,8 @@
       "id": "discovered-cydiz-freevideoai-h3-tools",
       "name": "AI 영상 제작 · cydiz",
       "url": "https://github.com/cydiz/freevideoai-h3-tools",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-23T05:52:37.799Z",
       "lastSuccessAt": "2026-12-23T05:52:37.799Z",
       "itemCount": 1,
@@ -38862,10 +38902,10 @@
       "id": "discovered-zz41354899-swiftclip",
       "name": "모션·Remotion · zz41354899",
       "url": "https://github.com/zz41354899/SwiftClip",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
-      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38888,10 +38928,10 @@
       "id": "discovered-sandbase-lab-awesome-gemini-4-carbon",
       "name": "모션·Remotion · sandbase-lab",
       "url": "https://github.com/sandbase-lab/awesome-gemini-4-carbon",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-16T11:42:53.740Z",
-      "lastSuccessAt": "2026-12-16T11:42:53.740Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -38901,8 +38941,8 @@
       "id": "discovered-davidcarayon-inraethemes",
       "name": "디자인·웹 제작 · davidcarayon",
       "url": "https://github.com/davidcarayon/InraeThemes",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-23T05:52:37.799Z",
       "lastSuccessAt": "2026-12-23T05:52:37.799Z",
       "itemCount": 1,
@@ -38979,10 +39019,10 @@
       "id": "discovered-eddyrexton-a11y-creatorops",
       "name": "크리에이터·강사 생산성 · eddyrexton-a11y",
       "url": "https://github.com/eddyrexton-a11y/creatorops",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
-      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39083,10 +39123,10 @@
       "id": "discovered-treza-labs-treza-examples",
       "name": "ComfyUI 워크플로 · treza-labs",
       "url": "https://github.com/treza-labs/treza-examples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-09T11:10:26.793Z",
-      "lastSuccessAt": "2026-12-09T11:10:26.793Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39239,10 +39279,10 @@
       "id": "discovered-dseditor-comfyuiworkflows",
       "name": "ComfyUI 워크플로 · dseditor",
       "url": "https://github.com/dseditor/ComfyuiWorkflows",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-06T07:23:46.597Z",
-      "lastSuccessAt": "2026-12-06T07:23:46.597Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39265,8 +39305,8 @@
       "id": "discovered-ukeme02-kogg-motion",
       "name": "모션·Remotion · ukeme02",
       "url": "https://github.com/ukeme02/kogg-motion",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-23T05:52:37.799Z",
       "lastSuccessAt": "2026-12-23T05:52:37.799Z",
       "itemCount": 1,
@@ -39330,10 +39370,10 @@
       "id": "discovered-andreszs-comfyui-openpose-studio",
       "name": "ComfyUI 워크플로 · andreszs",
       "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
-      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39473,12 +39513,12 @@
       "id": "discovered-botingw-rulebook-ai",
       "name": "바이브 코딩 · botingw",
       "url": "https://github.com/botingw/rulebook-ai",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-23T05:52:37.799Z",
       "lastSuccessAt": "2026-12-23T05:52:37.799Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -39538,12 +39578,12 @@
       "id": "discovered-bradsec-comfyui-resolutionselectorplus",
       "name": "AI 이미지 제작 · bradsec",
       "url": "https://github.com/bradsec/ComfyUI_ResolutionSelectorPlus",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-23T05:52:37.799Z",
       "lastSuccessAt": "2026-12-23T05:52:37.799Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -39551,10 +39591,36 @@
       "id": "discovered-robertvoy-comfyui-flux-continuum",
       "name": "AI 이미지 제작 · robertvoy",
       "url": "https://github.com/robertvoy/ComfyUI-Flux-Continuum",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-23T05:52:37.799Z",
       "lastSuccessAt": "2026-12-23T05:52:37.799Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-gpenessot-automate-presentation-creation-with-python",
+      "name": "크리에이터·강사 생산성 · gpenessot",
+      "url": "https://github.com/gpenessot/Automate-Presentation-Creation-with-Python",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
+    },
+    {
+      "id": "discovered-easychen-keynote-mcp",
+      "name": "크리에이터·강사 생산성 · easychen",
+      "url": "https://github.com/easychen/keynote-mcp",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
+      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -39588,6 +39654,54 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-24T05:56:46.177Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 10,
+      "totalSources": 78,
+      "selectedSourceIds": [
+        "filatov",
+        "discovered-easychen-keynote-mcp",
+        "discovered-eddyrexton-a11y-creatorops",
+        "discovered-hrudayvikas0203-symposium-v2-0",
+        "discovered-sandbase-lab-awesome-gemini-4-carbon",
+        "discovered-zz41354899-swiftclip",
+        "discovered-dseditor-comfyuiworkflows",
+        "discovered-aemotionstudio-comfyui-cdn-link-examples",
+        "discovered-treza-labs-treza-examples",
+        "discovered-andreszs-comfyui-openpose-studio"
+      ],
+      "selectedCount": 10,
+      "sampledItemIds": [
+        "5b9ca3d910c7d8ee79b4",
+        "b578e0d115571d429b95",
+        "cb60f07c50d9a23e6537",
+        "82664bb8abddfdd19c3d",
+        "0ec7f1e280c9e5c41968",
+        "68ee4175e7690412c8ed",
+        "e1f5a1681674dc384106",
+        "3e8e3535e5018a7b6a70",
+        "b511b038241ef20e4a56",
+        "1a6e655f3aef36b13c33",
+        "52e68311f3e05882434b",
+        "84c14f03c0c1d4b4ece0"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "presentation automation fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "ComfyUI workflow fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-23T05:52:37.799Z",
       "newCount": 3,
@@ -41654,59 +41768,62 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 85,
+    "pending": 86,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-23T05:52:32.734Z",
+    "at": "2026-12-24T05:56:40.629Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "image generation workflow fork:false archived:false",
+        "query": "presentation automation fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       },
       {
-        "query": "video generation workflow fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=video%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "ComfyUI workflow fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-bradsec-comfyui-resolutionselectorplus",
-      "discovered-robertvoy-comfyui-flux-continuum"
+      "discovered-gpenessot-automate-presentation-creation-with-python",
+      "discovered-easychen-keynote-mcp"
     ],
     "errors": [],
-    "poolCount": 66,
+    "poolCount": 68,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 74,
+    "totalSourceCount": 76,
     "selectedSourceIds": [
-      "discovered-ukeme02-kogg-motion",
-      "threeui",
-      "discovered-cydiz-freevideoai-h3-tools",
-      "discovered-robertvoy-comfyui-flux-continuum",
-      "discovered-davidcarayon-inraethemes",
-      "discovered-bradsec-comfyui-resolutionselectorplus",
-      "discovered-botingw-rulebook-ai"
+      "filatov",
+      "discovered-easychen-keynote-mcp",
+      "discovered-eddyrexton-a11y-creatorops",
+      "discovered-hrudayvikas0203-symposium-v2-0",
+      "discovered-sandbase-lab-awesome-gemini-4-carbon",
+      "discovered-zz41354899-swiftclip",
+      "discovered-dseditor-comfyuiworkflows",
+      "discovered-aemotionstudio-comfyui-cdn-link-examples",
+      "discovered-treza-labs-treza-examples",
+      "discovered-andreszs-comfyui-openpose-studio"
     ],
-    "selectedCount": 7,
+    "selectedCount": 10,
     "sampledItemIds": [
-      "eac7bb2ba1d6c87d1dfa",
-      "6de0948b830abd6d31e3",
-      "348ab4fcc50237948818",
-      "2cc8fef19f37d6bb9b98",
-      "4e2e27181e9744be7907",
-      "a60752c33865af32f912",
-      "c0b5917a0b415d6aff3d",
-      "70038bfe37a3bbf0d42e",
-      "9d6499f3bbf24dddc050",
-      "647c4468ee6c64a39afa",
-      "0b86291803ea690ccf48",
-      "afbb61d4deee953552e2"
+      "5b9ca3d910c7d8ee79b4",
+      "b578e0d115571d429b95",
+      "cb60f07c50d9a23e6537",
+      "82664bb8abddfdd19c3d",
+      "0ec7f1e280c9e5c41968",
+      "68ee4175e7690412c8ed",
+      "e1f5a1681674dc384106",
+      "3e8e3535e5018a7b6a70",
+      "b511b038241ef20e4a56",
+      "1a6e655f3aef36b13c33",
+      "52e68311f3e05882434b",
+      "84c14f03c0c1d4b4ece0"
     ],
     "sampledCount": 12,
-    "selectedAt": "2026-12-23T05:52:37.838Z"
+    "selectedAt": "2026-12-24T05:56:46.192Z"
   }
 }
