@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T05:56:46.177Z",
+  "updatedAt": "2026-12-25T05:51:12.876Z",
   "items": [
+    {
+      "id": "b6def205dc1e45164984",
+      "url": "https://github.com/yuxuant2025/vision-video-in-a-weekend/blob/main/README.md",
+      "title": "모션·Remotion · vision-video-in-a-weekend",
+      "description": "모션·Remotion 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "vision-video-in-a-weekend",
+      "originalDescription": "Ship a 2-3 min product vision video in a weekend — using only AI tools. No filming, no editing suite, no design chops needed. PASTOR framework + ElevenLabs + HeyGen + Remotion template + prompt libraries + worked example.",
+      "sourceId": "discovered-yuxuant2025-vision-video-in-a-weekend",
+      "sourceName": "모션·Remotion · yuxuant2025",
+      "sourceUrl": "https://github.com/yuxuant2025/vision-video-in-a-weekend",
+      "sourceEntryUrl": "https://github.com/yuxuant2025/vision-video-in-a-weekend",
+      "sourceRevision": "0cb0d6901531bdd1fd1ddf1b3a1b4dd741ed9039",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "모션·Remotion",
+      "tags": [
+        "모션·Remotion",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/yuxuant2025/vision-video-in-a-weekend/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-25T05:51:12.257Z",
+        "license": "NOASSERTION"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "모션·Remotion · vision-video-in-a-weekend 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-25T05:51:12.876Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
+      "updatedAt": "2026-12-25T05:51:12.876Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "a53d1075760c374ce8c3",
+      "url": "https://github.com/rcmoutinho/public-speaking/blob/master/README.md",
+      "title": "크리에이터·강사 생산성 · public-speaking",
+      "description": "크리에이터·강사 생산성 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "public-speaking",
+      "originalDescription": "Projects, Books, Presentation, Videos, Open Source contributions, Initiatives, etc.",
+      "sourceId": "discovered-rcmoutinho-public-speaking",
+      "sourceName": "크리에이터·강사 생산성 · rcmoutinho",
+      "sourceUrl": "https://github.com/rcmoutinho/public-speaking",
+      "sourceEntryUrl": "https://github.com/rcmoutinho/public-speaking",
+      "sourceRevision": "49d25b433a9ccc6fcaf7a6d021fc19d24cba44dd",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "크리에이터·강사 생산성",
+      "tags": [
+        "크리에이터·강사 생산성",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/rcmoutinho/public-speaking/blob/master/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-25T05:51:11.472Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "크리에이터·강사 생산성 · public-speaking 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-25T05:51:12.876Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
+      "updatedAt": "2026-12-25T05:51:12.876Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "5b9ca3d910c7d8ee79b4",
       "url": "https://github.com/easychen/keynote-mcp/blob/master/README.md",
@@ -1930,7 +2010,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/dseditor/ComfyuiWorkflows/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-24T05:56:45.365Z",
+        "checkedAt": "2026-12-25T05:51:12.572Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -1941,7 +2021,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-04T00:59:49.864Z",
-      "lastSeenAt": "2026-12-24T05:56:46.177Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-12-04T00:59:49.864Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1970,7 +2050,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/marcduiker/collab-creative-coding/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-08T10:52:01.233Z",
+        "checkedAt": "2026-12-25T05:51:11.741Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1981,7 +2061,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-04T00:59:49.864Z",
-      "lastSeenAt": "2026-12-08T10:52:03.754Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-12-04T00:59:49.864Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3376,7 +3456,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/rudy2steiner/open-prompts/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-08T10:52:02.114Z",
+        "checkedAt": "2026-12-25T05:51:12.871Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -3387,7 +3467,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-19T07:16:37.887Z",
-      "lastSeenAt": "2026-12-08T10:52:03.754Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-11-19T07:16:37.887Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4430,7 +4510,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-20T04:51:18.443Z",
+        "checkedAt": "2026-12-25T05:51:11.968Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4440,7 +4520,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-20T04:51:18.714Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -4540,7 +4620,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-20T04:51:18.443Z",
+        "checkedAt": "2026-12-25T05:51:11.968Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4550,7 +4630,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-20T04:51:18.714Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-11-18T07:18:42.279Z",
       "translationStatus": "native"
     },
@@ -4764,7 +4844,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-20T04:51:18.443Z",
+        "checkedAt": "2026-12-25T05:51:11.968Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -4774,7 +4854,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-20T04:51:18.714Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -5055,7 +5135,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-20T04:51:18.443Z",
+        "checkedAt": "2026-12-25T05:51:11.968Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -5065,7 +5145,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-20T04:51:18.714Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -5129,7 +5209,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-20T04:51:18.443Z",
+        "checkedAt": "2026-12-25T05:51:11.968Z",
         "license": "선정한 5개 스킬의 LICENSE.txt에서 Apache-2.0 확인"
       },
       "toolCost": "unverified",
@@ -5139,7 +5219,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-20T04:51:18.714Z",
+      "lastSeenAt": "2026-12-25T05:51:12.876Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -38720,10 +38800,10 @@
       "id": "anthropic-skills",
       "name": "Anthropic 디자인·교육 생산성 스킬",
       "url": "https://github.com/anthropics/skills",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-20T04:51:18.714Z",
-      "lastSuccessAt": "2026-12-20T04:51:18.714Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-25T05:51:12.876Z",
+      "lastSuccessAt": "2026-12-25T05:51:12.876Z",
       "itemCount": 5,
       "newCount": 0,
       "changedCount": 0,
@@ -38733,8 +38813,8 @@
       "id": "filatov",
       "name": "다닐 필라토프 웹디자인",
       "url": "https://filatov.design/sites",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 3,
@@ -38811,8 +38891,8 @@
       "id": "discovered-aemotionstudio-comfyui-cdn-link-examples",
       "name": "ComfyUI 워크플로 · AEmotionStudio",
       "url": "https://github.com/AEmotionStudio/ComfyUI-CDN-Link-Examples",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
@@ -38876,8 +38956,8 @@
       "id": "discovered-hrudayvikas0203-symposium-v2-0",
       "name": "AI 영상 제작 · HrudayVikas0203",
       "url": "https://github.com/HrudayVikas0203/Symposium_v2.0",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
@@ -38902,8 +38982,8 @@
       "id": "discovered-zz41354899-swiftclip",
       "name": "모션·Remotion · zz41354899",
       "url": "https://github.com/zz41354899/SwiftClip",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
@@ -38928,8 +39008,8 @@
       "id": "discovered-sandbase-lab-awesome-gemini-4-carbon",
       "name": "모션·Remotion · sandbase-lab",
       "url": "https://github.com/sandbase-lab/awesome-gemini-4-carbon",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
@@ -38954,10 +39034,10 @@
       "id": "discovered-rudy2steiner-open-prompts",
       "name": "AI 이미지 제작 · rudy2steiner",
       "url": "https://github.com/rudy2steiner/open-prompts",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-08T10:52:03.754Z",
-      "lastSuccessAt": "2026-12-08T10:52:03.754Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-25T05:51:12.876Z",
+      "lastSuccessAt": "2026-12-25T05:51:12.876Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39019,8 +39099,8 @@
       "id": "discovered-eddyrexton-a11y-creatorops",
       "name": "크리에이터·강사 생산성 · eddyrexton-a11y",
       "url": "https://github.com/eddyrexton-a11y/creatorops",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
@@ -39110,10 +39190,10 @@
       "id": "discovered-marcduiker-collab-creative-coding",
       "name": "디자인·웹 제작 · marcduiker",
       "url": "https://github.com/marcduiker/collab-creative-coding",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-08T10:52:03.754Z",
-      "lastSuccessAt": "2026-12-08T10:52:03.754Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-25T05:51:12.876Z",
+      "lastSuccessAt": "2026-12-25T05:51:12.876Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39123,8 +39203,8 @@
       "id": "discovered-treza-labs-treza-examples",
       "name": "ComfyUI 워크플로 · treza-labs",
       "url": "https://github.com/treza-labs/treza-examples",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
@@ -39281,8 +39361,8 @@
       "url": "https://github.com/dseditor/ComfyuiWorkflows",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
-      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
+      "lastAttemptAt": "2026-12-25T05:51:12.876Z",
+      "lastSuccessAt": "2026-12-25T05:51:12.876Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39370,8 +39450,8 @@
       "id": "discovered-andreszs-comfyui-openpose-studio",
       "name": "ComfyUI 워크플로 · andreszs",
       "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
       "itemCount": 1,
@@ -39448,14 +39528,14 @@
       "id": "discovered-yuxuant2025-vision-video-in-a-weekend",
       "name": "모션·Remotion · yuxuant2025",
       "url": "https://github.com/yuxuant2025/vision-video-in-a-weekend",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-25T05:51:12.876Z",
+      "lastSuccessAt": "2026-12-25T05:51:12.876Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
-      "error": null,
-      "selectedThisRun": false
+      "error": null
     },
     {
       "id": "discovered-alwaysmavs-agent-skills",
@@ -39617,10 +39697,23 @@
       "id": "discovered-easychen-keynote-mcp",
       "name": "크리에이터·강사 생산성 · easychen",
       "url": "https://github.com/easychen/keynote-mcp",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-24T05:56:46.177Z",
       "lastSuccessAt": "2026-12-24T05:56:46.177Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-rcmoutinho-public-speaking",
+      "name": "크리에이터·강사 생산성 · rcmoutinho",
+      "url": "https://github.com/rcmoutinho/public-speaking",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-25T05:51:12.876Z",
+      "lastSuccessAt": "2026-12-25T05:51:12.876Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -39654,6 +39747,48 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-25T05:51:12.876Z",
+      "newCount": 2,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 6,
+      "totalSources": 79,
+      "selectedSourceIds": [
+        "discovered-rcmoutinho-public-speaking",
+        "discovered-marcduiker-collab-creative-coding",
+        "anthropic-skills",
+        "discovered-yuxuant2025-vision-video-in-a-weekend",
+        "discovered-dseditor-comfyuiworkflows",
+        "discovered-rudy2steiner-open-prompts"
+      ],
+      "selectedCount": 6,
+      "sampledItemIds": [
+        "59d2f8309325f5dc2c49",
+        "9f5148fb71ffb5836aae",
+        "a53d1075760c374ce8c3",
+        "5815c69699958fcb003a",
+        "f3b102f922103e0df421",
+        "6e62cbde5f14a01e36da",
+        "3e8e3535e5018a7b6a70",
+        "ab498e30294187157354",
+        "d1765fb058859072454f",
+        "b6def205dc1e45164984"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "presentation automation fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "ComfyUI workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-24T05:56:46.177Z",
       "newCount": 1,
@@ -41768,11 +41903,11 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 86,
+    "pending": 88,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-24T05:56:40.629Z",
+    "at": "2026-12-25T05:51:08.630Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
@@ -41783,47 +41918,40 @@
       },
       {
         "query": "ComfyUI workflow fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-gpenessot-automate-presentation-creation-with-python",
-      "discovered-easychen-keynote-mcp"
+      "discovered-rcmoutinho-public-speaking"
     ],
     "errors": [],
-    "poolCount": 68,
+    "poolCount": 69,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 76,
+    "totalSourceCount": 77,
     "selectedSourceIds": [
-      "filatov",
-      "discovered-easychen-keynote-mcp",
-      "discovered-eddyrexton-a11y-creatorops",
-      "discovered-hrudayvikas0203-symposium-v2-0",
-      "discovered-sandbase-lab-awesome-gemini-4-carbon",
-      "discovered-zz41354899-swiftclip",
+      "discovered-rcmoutinho-public-speaking",
+      "discovered-marcduiker-collab-creative-coding",
+      "anthropic-skills",
+      "discovered-yuxuant2025-vision-video-in-a-weekend",
       "discovered-dseditor-comfyuiworkflows",
-      "discovered-aemotionstudio-comfyui-cdn-link-examples",
-      "discovered-treza-labs-treza-examples",
-      "discovered-andreszs-comfyui-openpose-studio"
+      "discovered-rudy2steiner-open-prompts"
     ],
-    "selectedCount": 10,
+    "selectedCount": 6,
     "sampledItemIds": [
-      "5b9ca3d910c7d8ee79b4",
-      "b578e0d115571d429b95",
-      "cb60f07c50d9a23e6537",
-      "82664bb8abddfdd19c3d",
-      "0ec7f1e280c9e5c41968",
-      "68ee4175e7690412c8ed",
-      "e1f5a1681674dc384106",
+      "59d2f8309325f5dc2c49",
+      "9f5148fb71ffb5836aae",
+      "a53d1075760c374ce8c3",
+      "5815c69699958fcb003a",
+      "f3b102f922103e0df421",
+      "6e62cbde5f14a01e36da",
       "3e8e3535e5018a7b6a70",
-      "b511b038241ef20e4a56",
-      "1a6e655f3aef36b13c33",
-      "52e68311f3e05882434b",
-      "84c14f03c0c1d4b4ece0"
+      "ab498e30294187157354",
+      "d1765fb058859072454f",
+      "b6def205dc1e45164984"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-24T05:56:46.192Z"
+    "sampledCount": 10,
+    "selectedAt": "2026-12-25T05:51:12.899Z"
   }
 }

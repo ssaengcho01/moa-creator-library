@@ -1358,5 +1358,25 @@
     "readmeUrl": "https://github.com/easychen/keynote-mcp/blob/master/README.md",
     "readmeSha": "525fe01cde1bc11aec4f00330f4b35568c4a5c47",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-rcmoutinho-public-speaking",
+    "name": "크리에이터·강사 생산성 · rcmoutinho",
+    "owner": "rcmoutinho",
+    "repo": "rcmoutinho/public-speaking",
+    "branch": "master",
+    "url": "https://github.com/rcmoutinho/public-speaking",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/rcmoutinho/public-speaking",
+    "seed": false,
+    "discoveredAt": "2026-12-25T05:51:08.630Z",
+    "discoveryQuery": "presentation automation fork:false archived:false",
+    "topicLabel": "크리에이터·강사 생산성",
+    "displayTitle": "크리에이터·강사 생산성 · public-speaking",
+    "displayDescription": "크리에이터·강사 생산성 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Projects, Books, Presentation, Videos, Open Source contributions, Initiatives, etc.",
+    "readmeUrl": "https://github.com/rcmoutinho/public-speaking/blob/master/README.md",
+    "readmeSha": "49d25b433a9ccc6fcaf7a6d021fc19d24cba44dd",
+    "thumbnailUrl": null
   }
 ]
