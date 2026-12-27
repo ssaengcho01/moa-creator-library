@@ -1,7 +1,127 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:44:08.742Z",
+  "updatedAt": "2026-12-27T05:35:08.722Z",
   "items": [
+    {
+      "id": "d053bd6c50f98dec39b8",
+      "url": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI/blob/main/README.md",
+      "title": "디자인·웹 제작 · CreativeCoding_X_GenerativeAI",
+      "description": "디자인·웹 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "CreativeCoding_X_GenerativeAI",
+      "originalDescription": "Code examples and ressources for the Nantes Digital Week 2023 workshop by @lecolededesign x @accenture",
+      "sourceId": "discovered-b2renger-creativecoding-x-generativeai",
+      "sourceName": "디자인·웹 제작 · b2renger",
+      "sourceUrl": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI",
+      "sourceEntryUrl": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI",
+      "sourceRevision": "c56928089505b1d600a885a17afe3ab78380e414",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "디자인·웹 제작",
+      "tags": [
+        "디자인·웹 제작",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-27T05:35:08.718Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "디자인·웹 제작 · CreativeCoding_X_GenerativeAI 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-27T05:35:08.722Z",
+      "lastSeenAt": "2026-12-27T05:35:08.722Z",
+      "updatedAt": "2026-12-27T05:35:08.722Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "b19fdf09f07ebd6aced6",
+      "url": "https://github.com/nexscope-ai/nexscope-ecommerce-api/blob/main/README.md",
+      "title": "디자인·웹 제작 · nexscope-ecommerce-api",
+      "description": "디자인·웹 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "nexscope-ecommerce-api",
+      "originalDescription": "Ecommerce data and creative AI APIs for marketplace research, product imagery, and video generation, with documentation and code examples.",
+      "sourceId": "discovered-nexscope-ai-nexscope-ecommerce-api",
+      "sourceName": "디자인·웹 제작 · nexscope-ai",
+      "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-api",
+      "sourceEntryUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-api",
+      "sourceRevision": "ec569fabe0cd2b3ff299c04ac171b5788874f510",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "디자인·웹 제작",
+      "tags": [
+        "디자인·웹 제작",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-api/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-27T05:35:08.108Z",
+        "license": "NOASSERTION"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "디자인·웹 제작 · nexscope-ecommerce-api 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-27T05:35:08.722Z",
+      "lastSeenAt": "2026-12-27T05:35:08.722Z",
+      "updatedAt": "2026-12-27T05:35:08.722Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "40a8e43ae5483d1e1263",
+      "url": "https://github.com/mitevpi/vuetify-component-lib-template/blob/master/README.md",
+      "title": "디자인·웹 제작 · vuetify-component-lib-template",
+      "description": "디자인·웹 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "vuetify-component-lib-template",
+      "originalDescription": "Template for creating a component library/design system using Vue.js and Vuetify.js.",
+      "sourceId": "discovered-mitevpi-vuetify-component-lib-template",
+      "sourceName": "디자인·웹 제작 · mitevpi",
+      "sourceUrl": "https://github.com/mitevpi/vuetify-component-lib-template",
+      "sourceEntryUrl": "https://github.com/mitevpi/vuetify-component-lib-template",
+      "sourceRevision": "498814e938cf1677064b3005971dcba4efa20987",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "디자인·웹 제작",
+      "tags": [
+        "디자인·웹 제작",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/mitevpi/vuetify-component-lib-template/blob/master/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-27T05:35:08.411Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "디자인·웹 제작 · vuetify-component-lib-template 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-27T05:35:08.722Z",
+      "lastSeenAt": "2026-12-27T05:35:08.722Z",
+      "updatedAt": "2026-12-27T05:35:08.722Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "c4252eb2cb2481ba5007",
       "url": "https://github.com/Moms-Organic-Agent-Lab/comfyclaw/blob/main/README.md",
@@ -4175,7 +4295,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/A719689614/ComfyUI-WorkFlow/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-17T05:43:05.380Z",
+        "checkedAt": "2026-12-27T05:35:07.796Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -4186,7 +4306,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:55:55.776Z",
-      "lastSeenAt": "2026-12-17T05:43:06.399Z",
+      "lastSeenAt": "2026-12-27T05:35:08.722Z",
       "updatedAt": "2026-11-14T10:55:55.776Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -38855,8 +38975,8 @@
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 871,
@@ -38933,8 +39053,8 @@
       "id": "filatov",
       "name": "다닐 필라토프 웹디자인",
       "url": "https://filatov.design/sites",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 3,
@@ -39037,10 +39157,10 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
-      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39297,8 +39417,8 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -39362,8 +39482,8 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -39401,8 +39521,8 @@
       "id": "discovered-maxidonkey-delphigemini",
       "name": "AI 영상 제작 · MaxiDonkey",
       "url": "https://github.com/MaxiDonkey/DelphiGemini",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -39453,14 +39573,14 @@
       "id": "discovered-nexscope-ai-nexscope-ecommerce-api",
       "name": "디자인·웹 제작 · nexscope-ai",
       "url": "https://github.com/nexscope-ai/nexscope-ecommerce-api",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
-      "error": null,
-      "selectedThisRun": false
+      "error": null
     },
     {
       "id": "discovered-zho-zho-zho-comfyui-workflows-zho",
@@ -39557,12 +39677,12 @@
       "id": "discovered-vaclavrut-docs-that-remember",
       "name": "디자인·웹 제작 · VaclavRut",
       "url": "https://github.com/VaclavRut/docs-that-remember",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -39674,12 +39794,12 @@
       "id": "discovered-jack-reson8-pro-motion",
       "name": "모션·Remotion · jack-reson8",
       "url": "https://github.com/jack-reson8/pro-motion",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -39752,14 +39872,14 @@
       "id": "discovered-mitevpi-vuetify-component-lib-template",
       "name": "디자인·웹 제작 · mitevpi",
       "url": "https://github.com/mitevpi/vuetify-component-lib-template",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
-      "error": null,
-      "selectedThisRun": false
+      "error": null
     },
     {
       "id": "discovered-cezarypiatek-csharpmacros",
@@ -39791,8 +39911,8 @@
       "id": "discovered-robertvoy-comfyui-flux-continuum",
       "name": "AI 이미지 제작 · robertvoy",
       "url": "https://github.com/robertvoy/ComfyUI-Flux-Continuum",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -39830,8 +39950,8 @@
       "id": "discovered-rcmoutinho-public-speaking",
       "name": "크리에이터·강사 생산성 · rcmoutinho",
       "url": "https://github.com/rcmoutinho/public-speaking",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -39843,12 +39963,12 @@
       "id": "discovered-moms-organic-agent-lab-comfyclaw",
       "name": "AI 이미지 제작 · Moms-Organic-Agent-Lab",
       "url": "https://github.com/Moms-Organic-Agent-Lab/comfyclaw",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -39864,6 +39984,19 @@
       "changedCount": 0,
       "error": null,
       "selectedThisRun": false
+    },
+    {
+      "id": "discovered-b2renger-creativecoding-x-generativeai",
+      "name": "디자인·웹 제작 · b2renger",
+      "url": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "itemCount": 1,
+      "newCount": 1,
+      "changedCount": 0,
+      "error": null
     },
     {
       "id": "discovered-jonhrafe-cexi-public",
@@ -39893,6 +40026,40 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-27T05:35:08.722Z",
+      "newCount": 3,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 4,
+      "totalSources": 82,
+      "selectedSourceIds": [
+        "discovered-a719689614-comfyui-workflow",
+        "discovered-nexscope-ai-nexscope-ecommerce-api",
+        "discovered-mitevpi-vuetify-component-lib-template",
+        "discovered-b2renger-creativecoding-x-generativeai"
+      ],
+      "selectedCount": 4,
+      "sampledItemIds": [
+        "d053bd6c50f98dec39b8",
+        "e8bfd06512ca64cd733d",
+        "b19fdf09f07ebd6aced6",
+        "40a8e43ae5483d1e1263"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "creative coding examples fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "ComfyUI workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-26T05:44:08.742Z",
       "newCount": 3,
@@ -42097,62 +42264,47 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 91,
+    "pending": 94,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-26T05:44:02.334Z",
+    "at": "2026-12-27T05:35:04.804Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "image generation workflow fork:false archived:false",
+        "query": "creative coding examples fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "remotion templates fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "ComfyUI workflow fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-moms-organic-agent-lab-comfyclaw",
-      "discovered-no8d-comfyui-no8d-controls"
+      "discovered-b2renger-creativecoding-x-generativeai"
     ],
     "errors": [],
-    "poolCount": 71,
+    "poolCount": 72,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 79,
+    "totalSourceCount": 80,
     "selectedSourceIds": [
-      "discovered-maxidonkey-delphigemini",
-      "discovered-create-with-swift-creative-coding-pragma-2025",
-      "threeui",
-      "discovered-robertvoy-comfyui-flux-continuum",
-      "discovered-designrevision-shards-dashboard-vue",
-      "filatov",
-      "discovered-rcmoutinho-public-speaking",
-      "discovered-moms-organic-agent-lab-comfyclaw",
-      "discovered-vaclavrut-docs-that-remember",
-      "discovered-jack-reson8-pro-motion"
+      "discovered-a719689614-comfyui-workflow",
+      "discovered-nexscope-ai-nexscope-ecommerce-api",
+      "discovered-mitevpi-vuetify-component-lib-template",
+      "discovered-b2renger-creativecoding-x-generativeai"
     ],
-    "selectedCount": 10,
+    "selectedCount": 4,
     "sampledItemIds": [
-      "3673fda0081720a95f71",
-      "5b001a92f9da7832cea3",
-      "d0b02a5a8f48fe2208d6",
-      "cb067b762bea8f899646",
-      "80d7b9bfd2bd28f0e0c9",
-      "9cb789a4849aada26ca0",
-      "4a552bcfbf17feaeaabd",
-      "4a1259c9b2098aea1670",
-      "9ec737273581e2508e05",
-      "80379fec997a7a1c37f0",
-      "7227fe4e8e2ac3e92733",
-      "f79bf7b281c5c96a4a1b"
+      "d053bd6c50f98dec39b8",
+      "e8bfd06512ca64cd733d",
+      "b19fdf09f07ebd6aced6",
+      "40a8e43ae5483d1e1263"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-26T05:44:08.775Z"
+    "sampledCount": 4,
+    "selectedAt": "2026-12-27T05:35:08.753Z"
   }
 }

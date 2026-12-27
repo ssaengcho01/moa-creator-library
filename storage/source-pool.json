@@ -1418,5 +1418,25 @@
     "readmeUrl": "https://github.com/no8d/ComfyUI-NO8D-controls/blob/main/README.md",
     "readmeSha": "9821d4810ecdad6b3cef56b762bf764e544e8c03",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-b2renger-creativecoding-x-generativeai",
+    "name": "디자인·웹 제작 · b2renger",
+    "owner": "b2renger",
+    "repo": "b2renger/CreativeCoding_X_GenerativeAI",
+    "branch": "main",
+    "url": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/b2renger/CreativeCoding_X_GenerativeAI",
+    "seed": false,
+    "discoveredAt": "2026-12-27T05:35:04.804Z",
+    "discoveryQuery": "creative coding examples fork:false archived:false",
+    "topicLabel": "디자인·웹 제작",
+    "displayTitle": "디자인·웹 제작 · CreativeCoding_X_GenerativeAI",
+    "displayDescription": "디자인·웹 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Code examples and ressources for the Nantes Digital Week 2023 workshop by @lecolededesign x @accenture",
+    "readmeUrl": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI/blob/main/README.md",
+    "readmeSha": "c56928089505b1d600a885a17afe3ab78380e414",
+    "thumbnailUrl": null
   }
 ]

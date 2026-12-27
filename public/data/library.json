@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:44:08.742Z",
+  "updatedAt": "2026-12-27T05:35:08.722Z",
   "items": [
     {
       "id": "cb60f07c50d9a23e6537",
@@ -11264,8 +11264,8 @@
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 871,
@@ -11360,8 +11360,8 @@
       "id": "filatov",
       "name": "다닐 필라토프 웹디자인",
       "url": "https://filatov.design/sites",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 3,
@@ -11488,10 +11488,10 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
-      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11808,8 +11808,8 @@
       "id": "discovered-create-with-swift-creative-coding-pragma-2025",
       "name": "디자인·웹 제작 · create-with-swift",
       "url": "https://github.com/create-with-swift/creative-coding-pragma-2025",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -11888,8 +11888,8 @@
       "id": "discovered-designrevision-shards-dashboard-vue",
       "name": "디자인·웹 제작 · DesignRevision",
       "url": "https://github.com/DesignRevision/shards-dashboard-vue",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -11936,8 +11936,8 @@
       "id": "discovered-maxidonkey-delphigemini",
       "name": "AI 영상 제작 · MaxiDonkey",
       "url": "https://github.com/MaxiDonkey/DelphiGemini",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -12000,14 +12000,14 @@
       "id": "discovered-nexscope-ai-nexscope-ecommerce-api",
       "name": "디자인·웹 제작 · nexscope-ai",
       "url": "https://github.com/nexscope-ai/nexscope-ecommerce-api",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
       "error": null,
-      "selectedThisRun": false,
       "eligibleCount": 0,
       "paidCount": 0,
       "unverifiedCount": 0
@@ -12128,12 +12128,12 @@
       "id": "discovered-vaclavrut-docs-that-remember",
       "name": "디자인·웹 제작 · VaclavRut",
       "url": "https://github.com/VaclavRut/docs-that-remember",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null,
       "eligibleCount": 0,
@@ -12272,12 +12272,12 @@
       "id": "discovered-jack-reson8-pro-motion",
       "name": "모션·Remotion · jack-reson8",
       "url": "https://github.com/jack-reson8/pro-motion",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null,
       "eligibleCount": 0,
@@ -12368,14 +12368,14 @@
       "id": "discovered-mitevpi-vuetify-component-lib-template",
       "name": "디자인·웹 제작 · mitevpi",
       "url": "https://github.com/mitevpi/vuetify-component-lib-template",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
       "error": null,
-      "selectedThisRun": false,
       "eligibleCount": 0,
       "paidCount": 0,
       "unverifiedCount": 0
@@ -12416,8 +12416,8 @@
       "id": "discovered-robertvoy-comfyui-flux-continuum",
       "name": "AI 이미지 제작 · robertvoy",
       "url": "https://github.com/robertvoy/ComfyUI-Flux-Continuum",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -12464,8 +12464,8 @@
       "id": "discovered-rcmoutinho-public-speaking",
       "name": "크리에이터·강사 생산성 · rcmoutinho",
       "url": "https://github.com/rcmoutinho/public-speaking",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
@@ -12480,12 +12480,12 @@
       "id": "discovered-moms-organic-agent-lab-comfyclaw",
       "name": "AI 이미지 제작 · Moms-Organic-Agent-Lab",
       "url": "https://github.com/Moms-Organic-Agent-Lab/comfyclaw",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-26T05:44:08.742Z",
       "lastSuccessAt": "2026-12-26T05:44:08.742Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null,
       "eligibleCount": 0,
@@ -12504,6 +12504,22 @@
       "changedCount": 0,
       "error": null,
       "selectedThisRun": false,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-b2renger-creativecoding-x-generativeai",
+      "name": "디자인·웹 제작 · b2renger",
+      "url": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
+      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "itemCount": 1,
+      "newCount": 1,
+      "changedCount": 0,
+      "error": null,
       "eligibleCount": 0,
       "paidCount": 0,
       "unverifiedCount": 0
@@ -12542,6 +12558,40 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-27T05:35:08.722Z",
+      "newCount": 3,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 4,
+      "totalSources": 82,
+      "selectedSourceIds": [
+        "discovered-a719689614-comfyui-workflow",
+        "discovered-nexscope-ai-nexscope-ecommerce-api",
+        "discovered-mitevpi-vuetify-component-lib-template",
+        "discovered-b2renger-creativecoding-x-generativeai"
+      ],
+      "selectedCount": 4,
+      "sampledItemIds": [
+        "d053bd6c50f98dec39b8",
+        "e8bfd06512ca64cd733d",
+        "b19fdf09f07ebd6aced6",
+        "40a8e43ae5483d1e1263"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "creative coding examples fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "ComfyUI workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-26T05:44:08.742Z",
       "newCount": 3,
@@ -14750,59 +14800,44 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-26T05:44:02.334Z",
+    "at": "2026-12-27T05:35:04.804Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "image generation workflow fork:false archived:false",
+        "query": "creative coding examples fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "remotion templates fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=remotion%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "query": "ComfyUI workflow fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-moms-organic-agent-lab-comfyclaw",
-      "discovered-no8d-comfyui-no8d-controls"
+      "discovered-b2renger-creativecoding-x-generativeai"
     ],
     "errors": [],
-    "poolCount": 71,
+    "poolCount": 72,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 79,
+    "totalSourceCount": 80,
     "selectedSourceIds": [
-      "discovered-maxidonkey-delphigemini",
-      "discovered-create-with-swift-creative-coding-pragma-2025",
-      "threeui",
-      "discovered-robertvoy-comfyui-flux-continuum",
-      "discovered-designrevision-shards-dashboard-vue",
-      "filatov",
-      "discovered-rcmoutinho-public-speaking",
-      "discovered-moms-organic-agent-lab-comfyclaw",
-      "discovered-vaclavrut-docs-that-remember",
-      "discovered-jack-reson8-pro-motion"
+      "discovered-a719689614-comfyui-workflow",
+      "discovered-nexscope-ai-nexscope-ecommerce-api",
+      "discovered-mitevpi-vuetify-component-lib-template",
+      "discovered-b2renger-creativecoding-x-generativeai"
     ],
-    "selectedCount": 10,
+    "selectedCount": 4,
     "sampledItemIds": [
-      "3673fda0081720a95f71",
-      "5b001a92f9da7832cea3",
-      "d0b02a5a8f48fe2208d6",
-      "cb067b762bea8f899646",
-      "80d7b9bfd2bd28f0e0c9",
-      "9cb789a4849aada26ca0",
-      "4a552bcfbf17feaeaabd",
-      "4a1259c9b2098aea1670",
-      "9ec737273581e2508e05",
-      "80379fec997a7a1c37f0",
-      "7227fe4e8e2ac3e92733",
-      "f79bf7b281c5c96a4a1b"
+      "d053bd6c50f98dec39b8",
+      "e8bfd06512ca64cd733d",
+      "b19fdf09f07ebd6aced6",
+      "40a8e43ae5483d1e1263"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-26T05:44:08.775Z"
+    "sampledCount": 4,
+    "selectedAt": "2026-12-27T05:35:08.753Z"
   },
   "policy": {
     "freeOnly": true,
@@ -14814,14 +14849,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-12-26T05:44:08.796Z",
-    "originalItemCount": 1204,
+    "checkedAt": "2026-12-27T05:35:08.770Z",
+    "originalItemCount": 1207,
     "visibleItemCount": 278,
     "excludedCounts": {
       "paid": 620,
       "unverified": 237,
       "outOfScope": 2,
-      "translationPending": 67
+      "translationPending": 70
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -14833,6 +14868,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-12-26T05:44:08.796Z"
+    "updatedAt": "2026-12-27T05:35:08.770Z"
   }
 }
