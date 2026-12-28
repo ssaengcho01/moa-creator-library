@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:35:08.722Z",
+  "updatedAt": "2026-12-28T06:11:19.345Z",
   "items": [
+    {
+      "id": "d9dd0aa825c4a28db9c0",
+      "url": "https://github.com/fujc683/seedance-2-5-flash-reference-video/blob/main/README.md",
+      "title": "AI 영상 제작 · seedance-2-5-flash-reference-video",
+      "description": "AI 영상 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "seedance-2-5-flash-reference-video",
+      "originalDescription": "Control Seedance 2.5 Flash motion with a first frame or reference clip.",
+      "sourceId": "discovered-fujc683-seedance-2-5-flash-reference-video",
+      "sourceName": "AI 영상 제작 · fujc683",
+      "sourceUrl": "https://github.com/fujc683/seedance-2-5-flash-reference-video",
+      "sourceEntryUrl": "https://github.com/fujc683/seedance-2-5-flash-reference-video",
+      "sourceRevision": "d94e5eeb2651f7e3c7fb7ee5444b3c21d46eb65a",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "AI 영상 제작",
+      "tags": [
+        "AI 영상 제작",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/fujc683/seedance-2-5-flash-reference-video/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-28T06:11:17.982Z",
+        "license": "NOASSERTION"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": "https://raw.githubusercontent.com/fujc683/awesome-seedance-2-5-flash-prompts/main/banner.jpg",
+      "thumbnailAlt": "AI 영상 제작 · seedance-2-5-flash-reference-video 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-28T06:11:19.345Z",
+      "lastSeenAt": "2026-12-28T06:11:19.345Z",
+      "updatedAt": "2026-12-28T06:11:19.345Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "d053bd6c50f98dec39b8",
       "url": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI/blob/main/README.md",
@@ -66,7 +106,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-api/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-27T05:35:08.108Z",
+        "checkedAt": "2026-12-28T06:11:17.274Z",
         "license": "NOASSERTION"
       },
       "toolCost": "unverified",
@@ -77,7 +117,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-27T05:35:08.722Z",
-      "lastSeenAt": "2026-12-27T05:35:08.722Z",
+      "lastSeenAt": "2026-12-28T06:11:19.345Z",
       "updatedAt": "2026-12-27T05:35:08.722Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1259,7 +1299,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/andreszs/ComfyUI-OpenPose-Studio/blob/main/docs/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-24T05:56:46.174Z",
+        "checkedAt": "2026-12-28T06:11:18.640Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1270,7 +1310,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-14T13:56:02.371Z",
-      "lastSeenAt": "2026-12-24T05:56:46.177Z",
+      "lastSeenAt": "2026-12-28T06:11:19.345Z",
       "updatedAt": "2026-12-14T13:56:02.371Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1707,7 +1747,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/AHEKOT/ComfyUI_VNCCS_Utils/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-13T13:17:19.918Z",
+        "checkedAt": "2026-12-28T06:11:18.915Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1718,7 +1758,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-08T10:52:03.754Z",
-      "lastSeenAt": "2026-12-13T13:17:21.026Z",
+      "lastSeenAt": "2026-12-28T06:11:19.345Z",
       "updatedAt": "2026-12-08T10:52:03.754Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1747,7 +1787,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-11T14:56:57.707Z",
+        "checkedAt": "2026-12-28T06:11:17.633Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -1758,7 +1798,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-07T07:57:39.207Z",
-      "lastSeenAt": "2026-12-11T14:56:58.053Z",
+      "lastSeenAt": "2026-12-28T06:11:19.345Z",
       "updatedAt": "2026-12-07T07:57:39.207Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -2862,7 +2902,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/MaxiDonkey/DelphiGemini/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-26T05:44:04.949Z",
+        "checkedAt": "2026-12-28T06:11:18.297Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -2873,7 +2913,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-30T08:05:20.811Z",
-      "lastSeenAt": "2026-12-26T05:44:08.742Z",
+      "lastSeenAt": "2026-12-28T06:11:19.345Z",
       "updatedAt": "2026-11-30T08:05:20.811Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4584,7 +4624,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Bruce1986/vibe-to-prod-lab/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-01T15:59:11.657Z",
+        "checkedAt": "2026-12-28T06:11:19.342Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -4595,7 +4635,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T09:10:20.111Z",
-      "lastSeenAt": "2026-12-01T15:59:14.096Z",
+      "lastSeenAt": "2026-12-28T06:11:19.345Z",
       "updatedAt": "2026-11-14T09:10:20.111Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -39092,10 +39132,10 @@
       "id": "discovered-bruce1986-vibe-to-prod-lab",
       "name": "바이브 코딩 · Bruce1986",
       "url": "https://github.com/Bruce1986/vibe-to-prod-lab",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-01T15:59:14.096Z",
-      "lastSuccessAt": "2026-12-01T15:59:14.096Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
+      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39157,8 +39197,8 @@
       "id": "discovered-a719689614-comfyui-workflow",
       "name": "ComfyUI 워크플로 · A719689614",
       "url": "https://github.com/A719689614/ComfyUI-WorkFlow",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-27T05:35:08.722Z",
       "lastSuccessAt": "2026-12-27T05:35:08.722Z",
       "itemCount": 1,
@@ -39365,10 +39405,10 @@
       "id": "discovered-ahekot-comfyui-vnccs-utils",
       "name": "ComfyUI 워크플로 · AHEKOT",
       "url": "https://github.com/AHEKOT/ComfyUI_VNCCS_Utils",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-13T13:17:21.026Z",
-      "lastSuccessAt": "2026-12-13T13:17:21.026Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
+      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39521,10 +39561,10 @@
       "id": "discovered-maxidonkey-delphigemini",
       "name": "AI 영상 제작 · MaxiDonkey",
       "url": "https://github.com/MaxiDonkey/DelphiGemini",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-26T05:44:08.742Z",
-      "lastSuccessAt": "2026-12-26T05:44:08.742Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
+      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39575,10 +39615,10 @@
       "url": "https://github.com/nexscope-ai/nexscope-ecommerce-api",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-27T05:35:08.722Z",
-      "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
+      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -39586,10 +39626,10 @@
       "id": "discovered-zho-zho-zho-comfyui-workflows-zho",
       "name": "ComfyUI 워크플로 · ZHO-ZHO-ZHO",
       "url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-11T14:56:58.053Z",
-      "lastSuccessAt": "2026-12-11T14:56:58.053Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
+      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39690,10 +39730,10 @@
       "id": "discovered-andreszs-comfyui-openpose-studio",
       "name": "ComfyUI 워크플로 · andreszs",
       "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
-      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
+      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39872,12 +39912,12 @@
       "id": "discovered-mitevpi-vuetify-component-lib-template",
       "name": "디자인·웹 제작 · mitevpi",
       "url": "https://github.com/mitevpi/vuetify-component-lib-template",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-27T05:35:08.722Z",
       "lastSuccessAt": "2026-12-27T05:35:08.722Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -39989,10 +40029,23 @@
       "id": "discovered-b2renger-creativecoding-x-generativeai",
       "name": "디자인·웹 제작 · b2renger",
       "url": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-27T05:35:08.722Z",
       "lastSuccessAt": "2026-12-27T05:35:08.722Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-fujc683-seedance-2-5-flash-reference-video",
+      "name": "AI 영상 제작 · fujc683",
+      "url": "https://github.com/fujc683/seedance-2-5-flash-reference-video",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
+      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -40026,6 +40079,46 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-28T06:11:19.345Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 7,
+      "totalSources": 83,
+      "selectedSourceIds": [
+        "discovered-nexscope-ai-nexscope-ecommerce-api",
+        "discovered-zho-zho-zho-comfyui-workflows-zho",
+        "discovered-fujc683-seedance-2-5-flash-reference-video",
+        "discovered-maxidonkey-delphigemini",
+        "discovered-andreszs-comfyui-openpose-studio",
+        "discovered-ahekot-comfyui-vnccs-utils",
+        "discovered-bruce1986-vibe-to-prod-lab"
+      ],
+      "selectedCount": 7,
+      "sampledItemIds": [
+        "72edb8bfcf65f187e881",
+        "6a6f8c51f6683e789959",
+        "d9dd0aa825c4a28db9c0",
+        "b19fdf09f07ebd6aced6",
+        "27df39823e6235fd36c8",
+        "e4404dc619a4a441681d",
+        "68ee4175e7690412c8ed"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "text-to-video tutorial fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=text-to-video%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "creative coding examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-27T05:35:08.722Z",
       "newCount": 3,
@@ -42264,47 +42357,59 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 94,
+    "pending": 95,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-27T05:35:04.804Z",
+    "at": "2026-12-28T06:11:14.318Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "creative coding examples fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "text-to-video tutorial fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=text-to-video%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       },
       {
-        "query": "ComfyUI workflow fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "query": "creative coding examples fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-b2renger-creativecoding-x-generativeai"
+      "discovered-fujc683-seedance-2-5-flash-reference-video"
     ],
-    "errors": [],
-    "poolCount": 72,
+    "errors": [
+      {
+        "phase": "readme",
+        "url": "https://api.github.com/repos/Evolink-AI/awesome-seedance-2.6-guides/readme",
+        "message": "Unreadable or oversized README"
+      }
+    ],
+    "poolCount": 73,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 80,
+    "totalSourceCount": 81,
     "selectedSourceIds": [
-      "discovered-a719689614-comfyui-workflow",
       "discovered-nexscope-ai-nexscope-ecommerce-api",
-      "discovered-mitevpi-vuetify-component-lib-template",
-      "discovered-b2renger-creativecoding-x-generativeai"
+      "discovered-zho-zho-zho-comfyui-workflows-zho",
+      "discovered-fujc683-seedance-2-5-flash-reference-video",
+      "discovered-maxidonkey-delphigemini",
+      "discovered-andreszs-comfyui-openpose-studio",
+      "discovered-ahekot-comfyui-vnccs-utils",
+      "discovered-bruce1986-vibe-to-prod-lab"
     ],
-    "selectedCount": 4,
+    "selectedCount": 7,
     "sampledItemIds": [
-      "d053bd6c50f98dec39b8",
-      "e8bfd06512ca64cd733d",
+      "72edb8bfcf65f187e881",
+      "6a6f8c51f6683e789959",
+      "d9dd0aa825c4a28db9c0",
       "b19fdf09f07ebd6aced6",
-      "40a8e43ae5483d1e1263"
+      "27df39823e6235fd36c8",
+      "e4404dc619a4a441681d",
+      "68ee4175e7690412c8ed"
     ],
-    "sampledCount": 4,
-    "selectedAt": "2026-12-27T05:35:08.753Z"
+    "sampledCount": 7,
+    "selectedAt": "2026-12-28T06:11:19.363Z"
   }
 }

@@ -1438,5 +1438,25 @@
     "readmeUrl": "https://github.com/b2renger/CreativeCoding_X_GenerativeAI/blob/main/README.md",
     "readmeSha": "c56928089505b1d600a885a17afe3ab78380e414",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-fujc683-seedance-2-5-flash-reference-video",
+    "name": "AI 영상 제작 · fujc683",
+    "owner": "fujc683",
+    "repo": "fujc683/seedance-2-5-flash-reference-video",
+    "branch": "main",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-reference-video",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/fujc683/seedance-2-5-flash-reference-video",
+    "seed": false,
+    "discoveredAt": "2026-12-28T06:11:14.318Z",
+    "discoveryQuery": "text-to-video tutorial fork:false archived:false",
+    "topicLabel": "AI 영상 제작",
+    "displayTitle": "AI 영상 제작 · seedance-2-5-flash-reference-video",
+    "displayDescription": "AI 영상 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Control Seedance 2.5 Flash motion with a first frame or reference clip.",
+    "readmeUrl": "https://github.com/fujc683/seedance-2-5-flash-reference-video/blob/main/README.md",
+    "readmeSha": "d94e5eeb2651f7e3c7fb7ee5444b3c21d46eb65a",
+    "thumbnailUrl": "https://raw.githubusercontent.com/fujc683/awesome-seedance-2-5-flash-prompts/main/banner.jpg"
   }
 ]
