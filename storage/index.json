@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:11:19.345Z",
+  "updatedAt": "2026-12-29T06:58:18.904Z",
   "items": [
+    {
+      "id": "8cb4225d8f25d1042c73",
+      "url": "https://github.com/sikuli/sikuli-slides/blob/master/README.markdown",
+      "title": "크리에이터·강사 생산성 · sikuli-slides",
+      "description": "크리에이터·강사 생산성 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "sikuli-slides",
+      "originalDescription": "Sikuli-Slides is a visual automation tool that enables users to automate and test Graphical User Interfaces (GUIs) using presentation slides.",
+      "sourceId": "discovered-sikuli-sikuli-slides",
+      "sourceName": "크리에이터·강사 생산성 · sikuli",
+      "sourceUrl": "https://github.com/sikuli/sikuli-slides",
+      "sourceEntryUrl": "https://github.com/sikuli/sikuli-slides",
+      "sourceRevision": "1d1e5bc110943168beb1ff37ffdf06d42a90cb6f",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "크리에이터·강사 생산성",
+      "tags": [
+        "크리에이터·강사 생산성",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/sikuli/sikuli-slides/blob/master/README.markdown",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2026-12-29T06:58:18.581Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "크리에이터·강사 생산성 · sikuli-slides 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2026-12-29T06:58:18.904Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
+      "updatedAt": "2026-12-29T06:58:18.904Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "d9dd0aa825c4a28db9c0",
       "url": "https://github.com/fujc683/seedance-2-5-flash-reference-video/blob/main/README.md",
@@ -546,7 +586,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/cezarypiatek/CsharpMacros/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-22T06:37:35.665Z",
+        "checkedAt": "2026-12-29T06:58:17.646Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -557,7 +597,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-22T06:37:38.481Z",
-      "lastSeenAt": "2026-12-22T06:37:38.481Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-12-22T06:37:38.481Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1179,7 +1219,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/halicotampa-crypto/motion-pack/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-16T11:42:53.392Z",
+        "checkedAt": "2026-12-29T06:58:17.952Z",
         "license": "NOASSERTION"
       },
       "toolCost": "unverified",
@@ -1190,7 +1230,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-16T11:42:53.740Z",
-      "lastSeenAt": "2026-12-16T11:42:53.740Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-12-16T11:42:53.740Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1561,7 +1601,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System/blob/master/Readme.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-17T05:43:05.719Z",
+        "checkedAt": "2026-12-29T06:58:17.173Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -1572,7 +1612,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-10T14:21:42.981Z",
-      "lastSeenAt": "2026-12-17T05:43:06.399Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-12-10T14:21:42.981Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1827,7 +1867,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ianwieds/awesome-vibe-coding/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-12T14:43:13.598Z",
+        "checkedAt": "2026-12-29T06:58:18.901Z",
         "license": "CC0-1.0"
       },
       "toolCost": "unverified",
@@ -1838,7 +1878,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-06T07:23:46.597Z",
-      "lastSeenAt": "2026-12-12T14:43:15.052Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-12-06T07:23:46.597Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4624,7 +4664,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/Bruce1986/vibe-to-prod-lab/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-28T06:11:19.342Z",
+        "checkedAt": "2026-12-29T06:58:18.267Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -4635,7 +4675,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T09:10:20.111Z",
-      "lastSeenAt": "2026-12-28T06:11:19.345Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-11-14T09:10:20.111Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4863,7 +4903,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/ui/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-19T05:00:05.807Z",
+        "checkedAt": "2026-12-29T06:58:17.395Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -4873,7 +4913,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-19T05:00:07.643Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -5050,7 +5090,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/lp/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-19T05:00:05.807Z",
+        "checkedAt": "2026-12-29T06:58:17.395Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -5060,7 +5100,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-19T05:00:07.643Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -5087,7 +5127,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/motion/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-19T05:00:05.807Z",
+        "checkedAt": "2026-12-29T06:58:17.395Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -5097,7 +5137,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-19T05:00:07.643Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -5235,7 +5275,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/photo/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-19T05:00:05.807Z",
+        "checkedAt": "2026-12-29T06:58:17.395Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -5245,7 +5285,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-19T05:00:07.643Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -5452,7 +5492,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/camera/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-19T05:00:05.807Z",
+        "checkedAt": "2026-12-29T06:58:17.395Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -5462,7 +5502,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-19T05:00:07.643Z",
+      "lastSeenAt": "2026-12-29T06:58:18.904Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native"
     },
@@ -39067,10 +39107,10 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-19T05:00:07.643Z",
-      "lastSuccessAt": "2026-12-19T05:00:07.643Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
+      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
       "itemCount": 5,
       "newCount": 0,
       "changedCount": 0,
@@ -39134,8 +39174,8 @@
       "url": "https://github.com/Bruce1986/vibe-to-prod-lab",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
-      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
+      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
+      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39405,8 +39445,8 @@
       "id": "discovered-ahekot-comfyui-vnccs-utils",
       "name": "ComfyUI 워크플로 · AHEKOT",
       "url": "https://github.com/AHEKOT/ComfyUI_VNCCS_Utils",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-28T06:11:19.345Z",
       "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
@@ -39431,10 +39471,10 @@
       "id": "discovered-ianwieds-awesome-vibe-coding",
       "name": "바이브 코딩 · ianwieds",
       "url": "https://github.com/ianwieds/awesome-vibe-coding",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-12T14:43:15.052Z",
-      "lastSuccessAt": "2026-12-12T14:43:15.052Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
+      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39561,8 +39601,8 @@
       "id": "discovered-maxidonkey-delphigemini",
       "name": "AI 영상 제작 · MaxiDonkey",
       "url": "https://github.com/MaxiDonkey/DelphiGemini",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-28T06:11:19.345Z",
       "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
@@ -39613,8 +39653,8 @@
       "id": "discovered-nexscope-ai-nexscope-ecommerce-api",
       "name": "디자인·웹 제작 · nexscope-ai",
       "url": "https://github.com/nexscope-ai/nexscope-ecommerce-api",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-28T06:11:19.345Z",
       "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
@@ -39626,8 +39666,8 @@
       "id": "discovered-zho-zho-zho-comfyui-workflows-zho",
       "name": "ComfyUI 워크플로 · ZHO-ZHO-ZHO",
       "url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-28T06:11:19.345Z",
       "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
@@ -39678,10 +39718,10 @@
       "id": "discovered-vibhugupta10616-hand-gesture-presentation-system",
       "name": "크리에이터·강사 생산성 · Vibhugupta10616",
       "url": "https://github.com/Vibhugupta10616/Hand-Gesture-Presentation-System",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
-      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
+      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39730,8 +39770,8 @@
       "id": "discovered-andreszs-comfyui-openpose-studio",
       "name": "ComfyUI 워크플로 · andreszs",
       "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-28T06:11:19.345Z",
       "lastSuccessAt": "2026-12-28T06:11:19.345Z",
       "itemCount": 1,
@@ -39795,10 +39835,10 @@
       "id": "discovered-halicotampa-crypto-motion-pack",
       "name": "모션·Remotion · halicotampa-crypto",
       "url": "https://github.com/halicotampa-crypto/motion-pack",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-16T11:42:53.740Z",
-      "lastSuccessAt": "2026-12-16T11:42:53.740Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
+      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39925,10 +39965,10 @@
       "id": "discovered-cezarypiatek-csharpmacros",
       "name": "디자인·웹 제작 · cezarypiatek",
       "url": "https://github.com/cezarypiatek/CsharpMacros",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
-      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
+      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -40042,14 +40082,40 @@
       "id": "discovered-fujc683-seedance-2-5-flash-reference-video",
       "name": "AI 영상 제작 · fujc683",
       "url": "https://github.com/fujc683/seedance-2-5-flash-reference-video",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-28T06:11:19.345Z",
       "lastSuccessAt": "2026-12-28T06:11:19.345Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-sikuli-sikuli-slides",
+      "name": "크리에이터·강사 생산성 · sikuli",
+      "url": "https://github.com/sikuli/sikuli-slides",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
+      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
       "error": null
+    },
+    {
+      "id": "discovered-ningzimu-awesome-ai-ppt",
+      "name": "크리에이터·강사 생산성 · ningzimu",
+      "url": "https://github.com/ningzimu/awesome-ai-ppt",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
     },
     {
       "id": "discovered-jonhrafe-cexi-public",
@@ -40079,6 +40145,50 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-29T06:58:18.904Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 7,
+      "totalSources": 85,
+      "selectedSourceIds": [
+        "discovered-vibhugupta10616-hand-gesture-presentation-system",
+        "motion-prompt",
+        "discovered-cezarypiatek-csharpmacros",
+        "discovered-halicotampa-crypto-motion-pack",
+        "discovered-bruce1986-vibe-to-prod-lab",
+        "discovered-sikuli-sikuli-slides",
+        "discovered-ianwieds-awesome-vibe-coding"
+      ],
+      "selectedCount": 7,
+      "sampledItemIds": [
+        "a1dd7c38d796daf01e8c",
+        "daf65bcae5981a8a4b71",
+        "61fec198e081e127c022",
+        "4ff5bab124776409f27f",
+        "27df39823e6235fd36c8",
+        "8cb4225d8f25d1042c73",
+        "3dc16d546e8095e459ae",
+        "20a6099e68a75b1942b0",
+        "0c66116734e3ed0c1770",
+        "05f6161d527c70faaeed",
+        "55632c35b84be56bc785"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "presentation automation fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "AI coding workflow fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=AI%20coding%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-28T06:11:19.345Z",
       "newCount": 1,
@@ -42357,59 +42467,58 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 95,
+    "pending": 96,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-28T06:11:14.318Z",
+    "at": "2026-12-29T06:58:14.292Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "text-to-video tutorial fork:false archived:false",
+        "query": "presentation automation fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=text-to-video%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       },
       {
-        "query": "creative coding examples fork:false archived:false",
+        "query": "AI coding workflow fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=AI%20coding%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-fujc683-seedance-2-5-flash-reference-video"
+      "discovered-sikuli-sikuli-slides",
+      "discovered-ningzimu-awesome-ai-ppt"
     ],
-    "errors": [
-      {
-        "phase": "readme",
-        "url": "https://api.github.com/repos/Evolink-AI/awesome-seedance-2.6-guides/readme",
-        "message": "Unreadable or oversized README"
-      }
-    ],
-    "poolCount": 73,
+    "errors": [],
+    "poolCount": 75,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 81,
+    "totalSourceCount": 83,
     "selectedSourceIds": [
-      "discovered-nexscope-ai-nexscope-ecommerce-api",
-      "discovered-zho-zho-zho-comfyui-workflows-zho",
-      "discovered-fujc683-seedance-2-5-flash-reference-video",
-      "discovered-maxidonkey-delphigemini",
-      "discovered-andreszs-comfyui-openpose-studio",
-      "discovered-ahekot-comfyui-vnccs-utils",
-      "discovered-bruce1986-vibe-to-prod-lab"
+      "discovered-vibhugupta10616-hand-gesture-presentation-system",
+      "motion-prompt",
+      "discovered-cezarypiatek-csharpmacros",
+      "discovered-halicotampa-crypto-motion-pack",
+      "discovered-bruce1986-vibe-to-prod-lab",
+      "discovered-sikuli-sikuli-slides",
+      "discovered-ianwieds-awesome-vibe-coding"
     ],
     "selectedCount": 7,
     "sampledItemIds": [
-      "72edb8bfcf65f187e881",
-      "6a6f8c51f6683e789959",
-      "d9dd0aa825c4a28db9c0",
-      "b19fdf09f07ebd6aced6",
+      "a1dd7c38d796daf01e8c",
+      "daf65bcae5981a8a4b71",
+      "61fec198e081e127c022",
+      "4ff5bab124776409f27f",
       "27df39823e6235fd36c8",
-      "e4404dc619a4a441681d",
-      "68ee4175e7690412c8ed"
+      "8cb4225d8f25d1042c73",
+      "3dc16d546e8095e459ae",
+      "20a6099e68a75b1942b0",
+      "0c66116734e3ed0c1770",
+      "05f6161d527c70faaeed",
+      "55632c35b84be56bc785"
     ],
-    "sampledCount": 7,
-    "selectedAt": "2026-12-28T06:11:19.363Z"
+    "sampledCount": 11,
+    "selectedAt": "2026-12-29T06:58:18.923Z"
   }
 }

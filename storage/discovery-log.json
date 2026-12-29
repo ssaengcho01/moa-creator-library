@@ -1,28 +1,23 @@
 {
-  "at": "2026-12-28T06:11:14.318Z",
+  "at": "2026-12-29T06:58:14.292Z",
   "provider": "github-public-search",
   "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
   "queries": [
     {
-      "query": "text-to-video tutorial fork:false archived:false",
+      "query": "presentation automation fork:false archived:false",
       "page": 1,
-      "url": "https://api.github.com/search/repositories?q=text-to-video%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
     },
     {
-      "query": "creative coding examples fork:false archived:false",
+      "query": "AI coding workflow fork:false archived:false",
       "page": 1,
-      "url": "https://api.github.com/search/repositories?q=creative%20coding%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      "url": "https://api.github.com/search/repositories?q=AI%20coding%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
     }
   ],
   "newSourceIds": [
-    "discovered-fujc683-seedance-2-5-flash-reference-video"
+    "discovered-sikuli-sikuli-slides",
+    "discovered-ningzimu-awesome-ai-ppt"
   ],
-  "errors": [
-    {
-      "phase": "readme",
-      "url": "https://api.github.com/repos/Evolink-AI/awesome-seedance-2.6-guides/readme",
-      "message": "Unreadable or oversized README"
-    }
-  ],
-  "poolCount": 73
+  "errors": [],
+  "poolCount": 75
 }
