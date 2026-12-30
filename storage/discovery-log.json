@@ -1,23 +1,22 @@
 {
-  "at": "2026-12-29T06:58:14.292Z",
+  "at": "2026-12-30T06:08:21.485Z",
   "provider": "github-public-search",
   "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
   "queries": [
     {
-      "query": "presentation automation fork:false archived:false",
-      "page": 1,
-      "url": "https://api.github.com/search/repositories?q=presentation%20automation%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      "query": "vibe coding templates fork:false archived:false",
+      "page": 2,
+      "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
     },
     {
-      "query": "AI coding workflow fork:false archived:false",
+      "query": "creator productivity workflow fork:false archived:false",
       "page": 1,
-      "url": "https://api.github.com/search/repositories?q=AI%20coding%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
     }
   ],
   "newSourceIds": [
-    "discovered-sikuli-sikuli-slides",
-    "discovered-ningzimu-awesome-ai-ppt"
+    "discovered-cz1993-vibe-coding-repository-standard"
   ],
   "errors": [],
-  "poolCount": 75
+  "poolCount": 76
 }

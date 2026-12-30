@@ -1498,5 +1498,25 @@
     "readmeUrl": "https://github.com/ningzimu/awesome-ai-ppt/blob/main/README.md",
     "readmeSha": "75f4c02afdf18de254b3bf5afc33d6bf590053ac",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-cz1993-vibe-coding-repository-standard",
+    "name": "바이브 코딩 · cz1993",
+    "owner": "cz1993",
+    "repo": "cz1993/vibe-coding-repository-standard",
+    "branch": "main",
+    "url": "https://github.com/cz1993/vibe-coding-repository-standard",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/cz1993/vibe-coding-repository-standard",
+    "seed": false,
+    "discoveredAt": "2026-12-30T06:08:21.485Z",
+    "discoveryQuery": "vibe coding templates fork:false archived:false",
+    "topicLabel": "바이브 코딩",
+    "displayTitle": "바이브 코딩 · vibe-coding-repository-standard",
+    "displayDescription": "바이브 코딩 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Open-source repository standard, starter template, validator, and multi-agent workflow for making vibe-coded and AI-generated software understandable, testable, reviewable, and maintainable. Codex-first reference implementation.",
+    "readmeUrl": "https://github.com/cz1993/vibe-coding-repository-standard/blob/main/README.md",
+    "readmeSha": "bbc6526376fe7c5c1f04b66cf6809819554431b0",
+    "thumbnailUrl": null
   }
 ]
