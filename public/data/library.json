@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:08:28.393Z",
+  "updatedAt": "2026-12-31T06:07:31.299Z",
   "items": [
     {
       "id": "cb60f07c50d9a23e6537",
@@ -290,7 +290,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/ui/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-29T06:58:17.395Z",
+        "checkedAt": "2026-12-31T06:07:30.558Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -300,7 +300,7 @@
       "thumbnailType": "page-screenshot",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-29T06:58:18.904Z",
+      "lastSeenAt": "2026-12-31T06:07:31.299Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -501,7 +501,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/lp/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-29T06:58:17.395Z",
+        "checkedAt": "2026-12-31T06:07:30.558Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -511,7 +511,7 @@
       "thumbnailType": "page-screenshot",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-29T06:58:18.904Z",
+      "lastSeenAt": "2026-12-31T06:07:31.299Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -544,7 +544,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/motion/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-29T06:58:17.395Z",
+        "checkedAt": "2026-12-31T06:07:30.558Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -554,7 +554,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-29T06:58:18.904Z",
+      "lastSeenAt": "2026-12-31T06:07:31.299Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -716,7 +716,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/photo/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-29T06:58:17.395Z",
+        "checkedAt": "2026-12-31T06:07:30.558Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -726,7 +726,7 @@
       "thumbnailType": "page-screenshot",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-29T06:58:18.904Z",
+      "lastSeenAt": "2026-12-31T06:07:31.299Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -969,7 +969,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/showheyohtaki/motion-prompt/blob/main/packs/camera/README.md",
         "method": "공개 저장소에서 해당 파일·폴더 존재 및 무료 열람 확인",
-        "checkedAt": "2026-12-29T06:58:17.395Z",
+        "checkedAt": "2026-12-31T06:07:30.558Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -979,7 +979,7 @@
       "thumbnailType": "page-image",
       "selectionMethod": "검증한 제작자 자료 중 선별한 컬렉션",
       "firstSeenAt": "2026-11-14T07:43:36.914Z",
-      "lastSeenAt": "2026-12-29T06:58:18.904Z",
+      "lastSeenAt": "2026-12-31T06:07:31.299Z",
       "updatedAt": "2026-11-14T07:43:36.914Z",
       "translationStatus": "native",
       "topicLabels": [
@@ -11264,8 +11264,8 @@
       "id": "threeui",
       "name": "쓰리유아이",
       "url": "https://threeui.com/",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-30T06:08:28.393Z",
       "lastSuccessAt": "2026-12-30T06:08:28.393Z",
       "itemCount": 871,
@@ -11328,10 +11328,10 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-29T06:58:18.904Z",
-      "lastSuccessAt": "2026-12-29T06:58:18.904Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 5,
       "newCount": 0,
       "changedCount": 0,
@@ -11424,10 +11424,10 @@
       "id": "discovered-fkimmel25-claude-video-editing-kit",
       "name": "모션·Remotion · fkimmel25",
       "url": "https://github.com/fkimmel25/claude-video-editing-kit",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-15T19:29:17.102Z",
-      "lastSuccessAt": "2026-12-15T19:29:17.102Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11552,10 +11552,10 @@
       "id": "discovered-cydiz-freevideoai-h3-tools",
       "name": "AI 영상 제작 · cydiz",
       "url": "https://github.com/cydiz/freevideoai-h3-tools",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-23T05:52:37.799Z",
-      "lastSuccessAt": "2026-12-23T05:52:37.799Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11632,8 +11632,8 @@
       "id": "discovered-rudy2steiner-open-prompts",
       "name": "AI 이미지 제작 · rudy2steiner",
       "url": "https://github.com/rudy2steiner/open-prompts",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-30T06:08:28.393Z",
       "lastSuccessAt": "2026-12-30T06:08:28.393Z",
       "itemCount": 1,
@@ -11696,10 +11696,10 @@
       "id": "discovered-conorbronsdon-ai-tools-for-creators",
       "name": "크리에이터·강사 생산성 · conorbronsdon",
       "url": "https://github.com/conorbronsdon/ai-tools-for-creators",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-21T05:26:24.616Z",
-      "lastSuccessAt": "2026-12-21T05:26:24.616Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -11856,8 +11856,8 @@
       "id": "discovered-anil-matcha-flux-3-comfyui",
       "name": "ComfyUI 워크플로 · Anil-matcha",
       "url": "https://github.com/Anil-matcha/flux-3-comfyui",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-30T06:08:28.393Z",
       "lastSuccessAt": "2026-12-30T06:08:28.393Z",
       "itemCount": 1,
@@ -12016,8 +12016,8 @@
       "id": "discovered-zho-zho-zho-comfyui-workflows-zho",
       "name": "ComfyUI 워크플로 · ZHO-ZHO-ZHO",
       "url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-30T06:08:28.393Z",
       "lastSuccessAt": "2026-12-30T06:08:28.393Z",
       "itemCount": 1,
@@ -12178,8 +12178,8 @@
       "url": "https://github.com/LudwigKienle/ai-video-production-editor",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-30T06:08:28.393Z",
-      "lastSuccessAt": "2026-12-30T06:08:28.393Z",
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12256,8 +12256,8 @@
       "id": "discovered-alwaysmavs-agent-skills",
       "name": "AI 이미지 제작 · alwaysmavs",
       "url": "https://github.com/alwaysmavs/agent-skills",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-30T06:08:28.393Z",
       "lastSuccessAt": "2026-12-30T06:08:28.393Z",
       "itemCount": 1,
@@ -12288,8 +12288,8 @@
       "id": "discovered-tecnodev-studio-monstr-ai-editor",
       "name": "모션·Remotion · Tecnodev-Studio",
       "url": "https://github.com/Tecnodev-Studio/MONSTR-AI-Editor",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-30T06:08:28.393Z",
       "lastSuccessAt": "2026-12-30T06:08:28.393Z",
       "itemCount": 1,
@@ -12448,10 +12448,10 @@
       "id": "discovered-easychen-keynote-mcp",
       "name": "크리에이터·강사 생산성 · easychen",
       "url": "https://github.com/easychen/keynote-mcp",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
-      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -12496,14 +12496,14 @@
       "id": "discovered-no8d-comfyui-no8d-controls",
       "name": "AI 이미지 제작 · no8d",
       "url": "https://github.com/no8d/ComfyUI-NO8D-controls",
-      "status": "not-run",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "itemCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
+      "itemCount": 1,
+      "newCount": 1,
       "changedCount": 0,
       "error": null,
-      "selectedThisRun": false,
       "eligibleCount": 0,
       "paidCount": 0,
       "unverifiedCount": 0
@@ -12576,10 +12576,42 @@
       "id": "discovered-cz1993-vibe-coding-repository-standard",
       "name": "바이브 코딩 · cz1993",
       "url": "https://github.com/cz1993/vibe-coding-repository-standard",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-30T06:08:28.393Z",
       "lastSuccessAt": "2026-12-30T06:08:28.393Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-pro2004-a11-comfyui-cinema-worldbuilder",
+      "name": "ComfyUI 워크플로 · Pro2004-a11",
+      "url": "https://github.com/Pro2004-a11/comfyui-cinema-worldbuilder",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false,
+      "eligibleCount": 0,
+      "paidCount": 0,
+      "unverifiedCount": 0
+    },
+    {
+      "id": "discovered-u533fu540d-comfyui-cometapi-apimart",
+      "name": "ComfyUI 워크플로 · u533fu540d",
+      "url": "https://github.com/u533fu540d/ComfyUI-CometAPI-APIMart",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
+      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -12622,6 +12654,57 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-31T06:07:31.299Z",
+      "newCount": 2,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 8,
+      "totalSources": 88,
+      "selectedSourceIds": [
+        "discovered-ludwigkienle-ai-video-production-editor",
+        "discovered-easychen-keynote-mcp",
+        "discovered-conorbronsdon-ai-tools-for-creators",
+        "discovered-fkimmel25-claude-video-editing-kit",
+        "discovered-cydiz-freevideoai-h3-tools",
+        "motion-prompt",
+        "discovered-no8d-comfyui-no8d-controls",
+        "discovered-u533fu540d-comfyui-cometapi-apimart"
+      ],
+      "selectedCount": 8,
+      "sampledItemIds": [
+        "a1dd7c38d796daf01e8c",
+        "20a6099e68a75b1942b0",
+        "605d3d7c05d21f90c42b",
+        "796952b77a320ad4f6da",
+        "0c1364938e36d8b560fa",
+        "7a3b24595db9b62a0205",
+        "5b9ca3d910c7d8ee79b4",
+        "05f6161d527c70faaeed",
+        "55632c35b84be56bc785",
+        "3dc16d546e8095e459ae",
+        "9ba032e209e9cd3ef0d7",
+        "9833b2dbed5f2275ea4f"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "design system templates fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-30T06:08:28.393Z",
       "newCount": 1,
@@ -14995,57 +15078,62 @@
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-30T06:08:21.485Z",
+    "at": "2026-12-31T06:07:25.998Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "vibe coding templates fork:false archived:false",
+        "query": "ComfyUI video examples fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "creator productivity workflow fork:false archived:false",
+        "query": "ComfyUI video examples fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      },
+      {
+        "query": "design system templates fork:false archived:false",
+        "page": 2,
+        "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-cz1993-vibe-coding-repository-standard"
+      "discovered-pro2004-a11-comfyui-cinema-worldbuilder",
+      "discovered-u533fu540d-comfyui-cometapi-apimart"
     ],
     "errors": [],
-    "poolCount": 76,
+    "poolCount": 78,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 84,
+    "totalSourceCount": 86,
     "selectedSourceIds": [
-      "discovered-tecnodev-studio-monstr-ai-editor",
-      "discovered-alwaysmavs-agent-skills",
-      "discovered-rudy2steiner-open-prompts",
       "discovered-ludwigkienle-ai-video-production-editor",
-      "discovered-zho-zho-zho-comfyui-workflows-zho",
-      "discovered-anil-matcha-flux-3-comfyui",
-      "threeui",
-      "discovered-google-labs-code-jules-action",
-      "discovered-cz1993-vibe-coding-repository-standard"
+      "discovered-easychen-keynote-mcp",
+      "discovered-conorbronsdon-ai-tools-for-creators",
+      "discovered-fkimmel25-claude-video-editing-kit",
+      "discovered-cydiz-freevideoai-h3-tools",
+      "motion-prompt",
+      "discovered-no8d-comfyui-no8d-controls",
+      "discovered-u533fu540d-comfyui-cometapi-apimart"
     ],
-    "selectedCount": 9,
+    "selectedCount": 8,
     "sampledItemIds": [
-      "13789cf72eda3da51802",
-      "3be6967fb77f34849b4f",
-      "4bc99a4879c8ca7b34e8",
-      "9b6cda60362c0d5fe90d",
-      "faf636b1fb3f30288a6e",
-      "2038c1c15fa990fd7e0c",
-      "d9b0d0ac92aaaa05ef46",
-      "eac7bb2ba1d6c87d1dfa",
-      "3bb77d1366f52c17f035",
-      "d5fdbd18b70ed351f6da",
-      "08ee0c6aed7275c386d6",
-      "a1a36bd5996f28547c2e"
+      "a1dd7c38d796daf01e8c",
+      "20a6099e68a75b1942b0",
+      "605d3d7c05d21f90c42b",
+      "796952b77a320ad4f6da",
+      "0c1364938e36d8b560fa",
+      "7a3b24595db9b62a0205",
+      "5b9ca3d910c7d8ee79b4",
+      "05f6161d527c70faaeed",
+      "55632c35b84be56bc785",
+      "3dc16d546e8095e459ae",
+      "9ba032e209e9cd3ef0d7",
+      "9833b2dbed5f2275ea4f"
     ],
     "sampledCount": 12,
-    "selectedAt": "2026-12-30T06:08:28.419Z"
+    "selectedAt": "2026-12-31T06:07:31.315Z"
   },
   "policy": {
     "freeOnly": true,
@@ -15057,14 +15145,14 @@
       "강의·콘텐츠 제작",
       "업무 자동화·생산성"
     ],
-    "checkedAt": "2026-12-30T06:08:28.441Z",
-    "originalItemCount": 1210,
+    "checkedAt": "2026-12-31T06:07:31.331Z",
+    "originalItemCount": 1212,
     "visibleItemCount": 278,
     "excludedCounts": {
       "paid": 620,
       "unverified": 237,
       "outOfScope": 2,
-      "translationPending": 73
+      "translationPending": 75
     },
     "notice": "자료 자체가 무료로 공개된 항목만 표시합니다. 유료 자료와 무료 여부 미확인 자료는 제외하며, 소개 도구의 비용은 별도입니다. 크리에이터·강사·디자이너를 위한 디자인·영상·모션·코딩·생산성 자료를 수집합니다."
   },
@@ -15076,6 +15164,6 @@
     "missing": 0,
     "errors": [],
     "storage": "cloud-build-assets",
-    "updatedAt": "2026-12-30T06:08:28.442Z"
+    "updatedAt": "2026-12-31T06:07:31.331Z"
   }
 }

@@ -1,22 +1,28 @@
 {
-  "at": "2026-12-30T06:08:21.485Z",
+  "at": "2026-12-31T06:07:25.998Z",
   "provider": "github-public-search",
   "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
   "queries": [
     {
-      "query": "vibe coding templates fork:false archived:false",
+      "query": "ComfyUI video examples fork:false archived:false",
       "page": 2,
-      "url": "https://api.github.com/search/repositories?q=vibe%20coding%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+      "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
     },
     {
-      "query": "creator productivity workflow fork:false archived:false",
+      "query": "ComfyUI video examples fork:false archived:false",
       "page": 1,
-      "url": "https://api.github.com/search/repositories?q=creator%20productivity%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+    },
+    {
+      "query": "design system templates fork:false archived:false",
+      "page": 2,
+      "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
     }
   ],
   "newSourceIds": [
-    "discovered-cz1993-vibe-coding-repository-standard"
+    "discovered-pro2004-a11-comfyui-cinema-worldbuilder",
+    "discovered-u533fu540d-comfyui-cometapi-apimart"
   ],
   "errors": [],
-  "poolCount": 76
+  "poolCount": 78
 }
