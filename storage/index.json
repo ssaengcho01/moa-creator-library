@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:07:31.299Z",
+  "updatedAt": "2027-01-01T06:42:12.644Z",
   "items": [
+    {
+      "id": "55d8550d6fe9374b4338",
+      "url": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter/blob/main/README.md",
+      "title": "AI 이미지 제작 · dreambooth-stable-diffusion-python-tkinter",
+      "description": "AI 이미지 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "dreambooth-stable-diffusion-python-tkinter",
+      "originalDescription": "Python project | Train Dreambooth Stable Diffusion | Image generation | Computer vision tutorial",
+      "sourceId": "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter",
+      "sourceName": "AI 이미지 제작 · computervisioneng",
+      "sourceUrl": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter",
+      "sourceEntryUrl": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter",
+      "sourceRevision": "f32b94e632d598f7fb84cb81f1ab8716fd4ddb1e",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "AI 이미지 제작",
+      "tags": [
+        "AI 이미지 제작",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter/blob/main/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2027-01-01T06:42:12.326Z",
+        "license": "MIT"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "AI 이미지 제작 · dreambooth-stable-diffusion-python-tkinter 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2027-01-01T06:42:12.644Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
+      "updatedAt": "2027-01-01T06:42:12.644Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "7a3b24595db9b62a0205",
       "url": "https://github.com/no8d/ComfyUI-NO8D-controls/blob/main/README.md",
@@ -66,7 +106,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/u533fu540d/ComfyUI-CometAPI-APIMart/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-31T06:07:31.296Z",
+        "checkedAt": "2027-01-01T06:42:10.426Z",
         "license": "NOASSERTION"
       },
       "toolCost": "unverified",
@@ -77,7 +117,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-31T06:07:31.299Z",
-      "lastSeenAt": "2026-12-31T06:07:31.299Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-12-31T06:07:31.299Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -666,7 +706,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/botingw/rulebook-ai/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-23T05:52:37.795Z",
+        "checkedAt": "2027-01-01T06:42:10.740Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -677,7 +717,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-23T05:52:37.799Z",
-      "lastSeenAt": "2026-12-23T05:52:37.799Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-12-23T05:52:37.799Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1459,7 +1499,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/andreszs/ComfyUI-OpenPose-Studio/blob/main/docs/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-28T06:11:18.640Z",
+        "checkedAt": "2027-01-01T06:42:11.982Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1470,7 +1510,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-14T13:56:02.371Z",
-      "lastSeenAt": "2026-12-28T06:11:19.345Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-12-14T13:56:02.371Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1681,7 +1721,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-22T06:37:36.278Z",
+        "checkedAt": "2027-01-01T06:42:11.642Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -1692,7 +1732,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-11T14:56:58.053Z",
-      "lastSeenAt": "2026-12-22T06:37:38.481Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-12-11T14:56:58.053Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1867,7 +1907,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/OvertliDS/overtli-studio-suite/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-14T13:56:01.058Z",
+        "checkedAt": "2027-01-01T06:42:11.033Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1878,7 +1918,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-08T10:52:03.754Z",
-      "lastSeenAt": "2026-12-14T13:56:02.371Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-12-08T10:52:03.754Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -3776,7 +3816,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/thelumiereguy/CreativeCodingExamples/blob/master/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-22T06:37:35.996Z",
+        "checkedAt": "2027-01-01T06:42:11.361Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -3787,7 +3827,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-21T06:58:35.139Z",
-      "lastSeenAt": "2026-12-22T06:37:38.481Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-11-21T06:58:35.139Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4335,7 +4375,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/HrudayVikas0203/Symposium_v2.0/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-24T05:56:44.501Z",
+        "checkedAt": "2027-01-01T06:42:12.641Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -4346,7 +4386,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-15T06:20:33.387Z",
-      "lastSeenAt": "2026-12-24T05:56:46.177Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-11-15T06:20:33.387Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -4535,7 +4575,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/ltdrdata/ComfyUI-Workflow-Component/blob/Main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-17T05:43:05.087Z",
+        "checkedAt": "2027-01-01T06:42:10.134Z",
         "license": "GPL-3.0"
       },
       "toolCost": "unverified",
@@ -4546,7 +4586,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-11-14T10:55:55.776Z",
-      "lastSeenAt": "2026-12-17T05:43:06.399Z",
+      "lastSeenAt": "2027-01-01T06:42:12.644Z",
       "updatedAt": "2026-11-14T10:55:55.776Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -39227,8 +39267,8 @@
       "id": "motion-prompt",
       "name": "Motion Prompt AI 표현 사전",
       "url": "https://github.com/showheyohtaki/motion-prompt",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-31T06:07:31.299Z",
       "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 5,
@@ -39305,8 +39345,8 @@
       "id": "discovered-fkimmel25-claude-video-editing-kit",
       "name": "모션·Remotion · fkimmel25",
       "url": "https://github.com/fkimmel25/claude-video-editing-kit",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-31T06:07:31.299Z",
       "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
@@ -39370,10 +39410,10 @@
       "id": "discovered-ltdrdata-comfyui-workflow-component",
       "name": "ComfyUI 워크플로 · ltdrdata",
       "url": "https://github.com/ltdrdata/ComfyUI-Workflow-Component",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-17T05:43:06.399Z",
-      "lastSuccessAt": "2026-12-17T05:43:06.399Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39396,10 +39436,10 @@
       "id": "discovered-hrudayvikas0203-symposium-v2-0",
       "name": "AI 영상 제작 · HrudayVikas0203",
       "url": "https://github.com/HrudayVikas0203/Symposium_v2.0",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-24T05:56:46.177Z",
-      "lastSuccessAt": "2026-12-24T05:56:46.177Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39409,8 +39449,8 @@
       "id": "discovered-cydiz-freevideoai-h3-tools",
       "name": "AI 영상 제작 · cydiz",
       "url": "https://github.com/cydiz/freevideoai-h3-tools",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-31T06:07:31.299Z",
       "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
@@ -39513,10 +39553,10 @@
       "id": "discovered-thelumiereguy-creativecodingexamples",
       "name": "디자인·웹 제작 · thelumiereguy",
       "url": "https://github.com/thelumiereguy/CreativeCodingExamples",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
-      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39526,8 +39566,8 @@
       "id": "discovered-conorbronsdon-ai-tools-for-creators",
       "name": "크리에이터·강사 생산성 · conorbronsdon",
       "url": "https://github.com/conorbronsdon/ai-tools-for-creators",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-31T06:07:31.299Z",
       "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
@@ -39708,10 +39748,10 @@
       "id": "discovered-overtlids-overtli-studio-suite",
       "name": "AI 영상 제작 · OvertliDS",
       "url": "https://github.com/OvertliDS/overtli-studio-suite",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-14T13:56:02.371Z",
-      "lastSuccessAt": "2026-12-14T13:56:02.371Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39864,10 +39904,10 @@
       "id": "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
       "name": "디자인·웹 제작 · lh728",
       "url": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-22T06:37:38.481Z",
-      "lastSuccessAt": "2026-12-22T06:37:38.481Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39890,10 +39930,10 @@
       "id": "discovered-andreszs-comfyui-openpose-studio",
       "name": "ComfyUI 워크플로 · andreszs",
       "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-28T06:11:19.345Z",
-      "lastSuccessAt": "2026-12-28T06:11:19.345Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39916,8 +39956,8 @@
       "id": "discovered-ludwigkienle-ai-video-production-editor",
       "name": "AI 이미지 제작 · LudwigKienle",
       "url": "https://github.com/LudwigKienle/ai-video-production-editor",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-31T06:07:31.299Z",
       "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
@@ -40033,10 +40073,10 @@
       "id": "discovered-botingw-rulebook-ai",
       "name": "바이브 코딩 · botingw",
       "url": "https://github.com/botingw/rulebook-ai",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-23T05:52:37.799Z",
-      "lastSuccessAt": "2026-12-23T05:52:37.799Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -40137,8 +40177,8 @@
       "id": "discovered-easychen-keynote-mcp",
       "name": "크리에이터·강사 생산성 · easychen",
       "url": "https://github.com/easychen/keynote-mcp",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-31T06:07:31.299Z",
       "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
@@ -40176,12 +40216,12 @@
       "id": "discovered-no8d-comfyui-no8d-controls",
       "name": "AI 이미지 제작 · no8d",
       "url": "https://github.com/no8d/ComfyUI-NO8D-controls",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2026-12-31T06:07:31.299Z",
       "lastSuccessAt": "2026-12-31T06:07:31.299Z",
       "itemCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "changedCount": 0,
       "error": null
     },
@@ -40269,8 +40309,21 @@
       "url": "https://github.com/u533fu540d/ComfyUI-CometAPI-APIMart",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2026-12-31T06:07:31.299Z",
-      "lastSuccessAt": "2026-12-31T06:07:31.299Z",
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter",
+      "name": "AI 이미지 제작 · computervisioneng",
+      "url": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
+      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -40304,6 +40357,55 @@
     }
   ],
   "runs": [
+    {
+      "at": "2027-01-01T06:42:12.644Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 9,
+      "totalSources": 89,
+      "selectedSourceIds": [
+        "discovered-ltdrdata-comfyui-workflow-component",
+        "discovered-u533fu540d-comfyui-cometapi-apimart",
+        "discovered-botingw-rulebook-ai",
+        "discovered-overtlids-overtli-studio-suite",
+        "discovered-thelumiereguy-creativecodingexamples",
+        "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+        "discovered-andreszs-comfyui-openpose-studio",
+        "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter",
+        "discovered-hrudayvikas0203-symposium-v2-0"
+      ],
+      "selectedCount": 9,
+      "sampledItemIds": [
+        "7340fa7151df5e341841",
+        "68ee4175e7690412c8ed",
+        "5a0cbcb253a9354f17d0",
+        "6897e6ef626d6276cc8c",
+        "796952b77a320ad4f6da",
+        "55d8550d6fe9374b4338",
+        "84c14f03c0c1d4b4ece0",
+        "541fc75ac5bea3a3b047",
+        "0e9233bd09f0785d6d0c"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "diffusion image tutorial fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        },
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "ComfyUI video examples fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2026-12-31T06:07:31.299Z",
       "newCount": 2,
@@ -42724,14 +42826,19 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 99,
+    "pending": 100,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2026-12-31T06:07:25.998Z",
+    "at": "2027-01-01T06:42:06.964Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
+      {
+        "query": "diffusion image tutorial fork:false archived:false",
+        "page": 1,
+        "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      },
       {
         "query": "ComfyUI video examples fork:false archived:false",
         "page": 2,
@@ -42741,48 +42848,40 @@
         "query": "ComfyUI video examples fork:false archived:false",
         "page": 1,
         "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
-      },
-      {
-        "query": "design system templates fork:false archived:false",
-        "page": 2,
-        "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       }
     ],
     "newSourceIds": [
-      "discovered-pro2004-a11-comfyui-cinema-worldbuilder",
-      "discovered-u533fu540d-comfyui-cometapi-apimart"
+      "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter"
     ],
     "errors": [],
-    "poolCount": 78,
+    "poolCount": 79,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 86,
+    "totalSourceCount": 87,
     "selectedSourceIds": [
-      "discovered-ludwigkienle-ai-video-production-editor",
-      "discovered-easychen-keynote-mcp",
-      "discovered-conorbronsdon-ai-tools-for-creators",
-      "discovered-fkimmel25-claude-video-editing-kit",
-      "discovered-cydiz-freevideoai-h3-tools",
-      "motion-prompt",
-      "discovered-no8d-comfyui-no8d-controls",
-      "discovered-u533fu540d-comfyui-cometapi-apimart"
+      "discovered-ltdrdata-comfyui-workflow-component",
+      "discovered-u533fu540d-comfyui-cometapi-apimart",
+      "discovered-botingw-rulebook-ai",
+      "discovered-overtlids-overtli-studio-suite",
+      "discovered-thelumiereguy-creativecodingexamples",
+      "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+      "discovered-andreszs-comfyui-openpose-studio",
+      "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter",
+      "discovered-hrudayvikas0203-symposium-v2-0"
     ],
-    "selectedCount": 8,
+    "selectedCount": 9,
     "sampledItemIds": [
-      "a1dd7c38d796daf01e8c",
-      "20a6099e68a75b1942b0",
-      "605d3d7c05d21f90c42b",
+      "7340fa7151df5e341841",
+      "68ee4175e7690412c8ed",
+      "5a0cbcb253a9354f17d0",
+      "6897e6ef626d6276cc8c",
       "796952b77a320ad4f6da",
-      "0c1364938e36d8b560fa",
-      "7a3b24595db9b62a0205",
-      "5b9ca3d910c7d8ee79b4",
-      "05f6161d527c70faaeed",
-      "55632c35b84be56bc785",
-      "3dc16d546e8095e459ae",
-      "9ba032e209e9cd3ef0d7",
-      "9833b2dbed5f2275ea4f"
+      "55d8550d6fe9374b4338",
+      "84c14f03c0c1d4b4ece0",
+      "541fc75ac5bea3a3b047",
+      "0e9233bd09f0785d6d0c"
     ],
-    "sampledCount": 12,
-    "selectedAt": "2026-12-31T06:07:31.315Z"
+    "sampledCount": 9,
+    "selectedAt": "2027-01-01T06:42:12.658Z"
   }
 }

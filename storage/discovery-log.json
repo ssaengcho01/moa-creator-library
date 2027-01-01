@@ -1,8 +1,13 @@
 {
-  "at": "2026-12-31T06:07:25.998Z",
+  "at": "2027-01-01T06:42:06.964Z",
   "provider": "github-public-search",
   "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
   "queries": [
+    {
+      "query": "diffusion image tutorial fork:false archived:false",
+      "page": 1,
+      "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+    },
     {
       "query": "ComfyUI video examples fork:false archived:false",
       "page": 2,
@@ -12,17 +17,11 @@
       "query": "ComfyUI video examples fork:false archived:false",
       "page": 1,
       "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
-    },
-    {
-      "query": "design system templates fork:false archived:false",
-      "page": 2,
-      "url": "https://api.github.com/search/repositories?q=design%20system%20templates%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
     }
   ],
   "newSourceIds": [
-    "discovered-pro2004-a11-comfyui-cinema-worldbuilder",
-    "discovered-u533fu540d-comfyui-cometapi-apimart"
+    "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter"
   ],
   "errors": [],
-  "poolCount": 78
+  "poolCount": 79
 }

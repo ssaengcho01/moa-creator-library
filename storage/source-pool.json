@@ -1558,5 +1558,25 @@
     "readmeUrl": "https://github.com/u533fu540d/ComfyUI-CometAPI-APIMart/blob/main/README.md",
     "readmeSha": "22874453470b4ddebe90acbe87d047eada341937",
     "thumbnailUrl": null
+  },
+  {
+    "id": "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter",
+    "name": "AI 이미지 제작 · computervisioneng",
+    "owner": "computervisioneng",
+    "repo": "computervisioneng/dreambooth-stable-diffusion-python-tkinter",
+    "branch": "main",
+    "url": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter",
+    "kind": "github-repository",
+    "feed": "https://api.github.com/repos/computervisioneng/dreambooth-stable-diffusion-python-tkinter",
+    "seed": false,
+    "discoveredAt": "2027-01-01T06:42:06.964Z",
+    "discoveryQuery": "diffusion image tutorial fork:false archived:false",
+    "topicLabel": "AI 이미지 제작",
+    "displayTitle": "AI 이미지 제작 · dreambooth-stable-diffusion-python-tkinter",
+    "displayDescription": "AI 이미지 제작 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+    "originalDescription": "Python project | Train Dreambooth Stable Diffusion | Image generation | Computer vision tutorial",
+    "readmeUrl": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter/blob/main/README.md",
+    "readmeSha": "f32b94e632d598f7fb84cb81f1ab8716fd4ddb1e",
+    "thumbnailUrl": null
   }
 ]
