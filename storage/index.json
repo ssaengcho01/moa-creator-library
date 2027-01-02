@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:42:12.644Z",
+  "updatedAt": "2027-01-02T05:57:56.875Z",
   "items": [
+    {
+      "id": "c3562d612638d99bdc2b",
+      "url": "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt/blob/master/README.md",
+      "title": "ComfyUI 워크플로 · ComfyUI-Workflow-Encrypt",
+      "description": "ComfyUI 워크플로 주제로 검색해 공개 README 열람을 확인한 자료입니다. 실행 도구·외부 서비스의 비용과 개별 라이선스는 별도 확인이 필요합니다.",
+      "originalTitle": "ComfyUI-Workflow-Encrypt",
+      "originalDescription": "Encrypt your comfyui workflow with key",
+      "sourceId": "discovered-jtydhr88-comfyui-workflow-encrypt",
+      "sourceName": "ComfyUI 워크플로 · jtydhr88",
+      "sourceUrl": "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt",
+      "sourceEntryUrl": "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt",
+      "sourceRevision": "67f6280e11b43cb181be208e4231e2107838cd31",
+      "collectionMethod": "무작위 관심 주제 검색 후 공개 저장소·README 검증",
+      "category": "ComfyUI 워크플로",
+      "tags": [
+        "ComfyUI 워크플로",
+        "새 출처"
+      ],
+      "publishedAt": null,
+      "access": "free",
+      "accessNote": "공개 README와 저장소 파일은 무료로 읽을 수 있습니다. 연결된 서비스와 실행 비용·라이선스는 별도입니다.",
+      "pricingEvidence": {
+        "sourceUrl": "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt/blob/master/README.md",
+        "method": "공개 저장소와 README 접근 확인",
+        "checkedAt": "2027-01-02T05:57:56.252Z",
+        "license": "AGPL-3.0"
+      },
+      "toolCost": "unverified",
+      "toolCostNote": "새로 발견한 출처입니다. 외부 도구 사용료와 모델·코드의 이용 조건을 원문에서 확인하세요.",
+      "thumbnailSourceUrl": null,
+      "thumbnailAlt": "ComfyUI 워크플로 · ComfyUI-Workflow-Encrypt 원본 페이지 미리보기",
+      "thumbnailType": "page-image",
+      "selectionMethod": "관심 주제 기반 무작위 신규 출처",
+      "reviewStatus": "공개 접근·주제 자동 확인",
+      "firstSeenAt": "2027-01-02T05:57:56.875Z",
+      "lastSeenAt": "2027-01-02T05:57:56.875Z",
+      "updatedAt": "2027-01-02T05:57:56.875Z",
+      "translationStatus": "pending",
+      "editorialStatus": "pending"
+    },
     {
       "id": "55d8550d6fe9374b4338",
       "url": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter/blob/main/README.md",
@@ -1021,7 +1061,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/alwaysmavs/agent-skills/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-30T06:08:25.490Z",
+        "checkedAt": "2027-01-02T05:57:56.870Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1032,7 +1072,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-17T05:43:06.399Z",
-      "lastSeenAt": "2026-12-30T06:08:28.393Z",
+      "lastSeenAt": "2027-01-02T05:57:56.875Z",
       "updatedAt": "2026-12-17T05:43:06.399Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1610,7 +1650,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/602387193c/ComfyUI-wiki/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2026-12-15T19:29:16.834Z",
+        "checkedAt": "2027-01-02T05:57:55.933Z",
         "license": "MIT"
       },
       "toolCost": "unverified",
@@ -1621,7 +1661,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-12T14:43:15.052Z",
-      "lastSeenAt": "2026-12-15T19:29:17.102Z",
+      "lastSeenAt": "2027-01-02T05:57:56.875Z",
       "updatedAt": "2026-12-12T14:43:15.052Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -1721,7 +1761,7 @@
       "pricingEvidence": {
         "sourceUrl": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template/blob/main/README.md",
         "method": "공개 저장소와 README 접근 확인",
-        "checkedAt": "2027-01-01T06:42:11.642Z",
+        "checkedAt": "2027-01-02T05:57:56.549Z",
         "license": "Apache-2.0"
       },
       "toolCost": "unverified",
@@ -1732,7 +1772,7 @@
       "selectionMethod": "관심 주제 기반 무작위 신규 출처",
       "reviewStatus": "공개 접근·주제 자동 확인",
       "firstSeenAt": "2026-12-11T14:56:58.053Z",
-      "lastSeenAt": "2027-01-01T06:42:12.644Z",
+      "lastSeenAt": "2027-01-02T05:57:56.875Z",
       "updatedAt": "2026-12-11T14:56:58.053Z",
       "translationStatus": "pending",
       "editorialStatus": "pending"
@@ -39410,8 +39450,8 @@
       "id": "discovered-ltdrdata-comfyui-workflow-component",
       "name": "ComfyUI 워크플로 · ltdrdata",
       "url": "https://github.com/ltdrdata/ComfyUI-Workflow-Component",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
@@ -39436,8 +39476,8 @@
       "id": "discovered-hrudayvikas0203-symposium-v2-0",
       "name": "AI 영상 제작 · HrudayVikas0203",
       "url": "https://github.com/HrudayVikas0203/Symposium_v2.0",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
@@ -39553,8 +39593,8 @@
       "id": "discovered-thelumiereguy-creativecodingexamples",
       "name": "디자인·웹 제작 · thelumiereguy",
       "url": "https://github.com/thelumiereguy/CreativeCodingExamples",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
@@ -39748,8 +39788,8 @@
       "id": "discovered-overtlids-overtli-studio-suite",
       "name": "AI 영상 제작 · OvertliDS",
       "url": "https://github.com/OvertliDS/overtli-studio-suite",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
@@ -39906,8 +39946,8 @@
       "url": "https://github.com/lh728/0-to-1-Microservices-Distributed-E-commerce-System-Template",
       "status": "ok",
       "selectedThisRun": true,
-      "lastAttemptAt": "2027-01-01T06:42:12.644Z",
-      "lastSuccessAt": "2027-01-01T06:42:12.644Z",
+      "lastAttemptAt": "2027-01-02T05:57:56.875Z",
+      "lastSuccessAt": "2027-01-02T05:57:56.875Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -39930,8 +39970,8 @@
       "id": "discovered-andreszs-comfyui-openpose-studio",
       "name": "ComfyUI 워크플로 · andreszs",
       "url": "https://github.com/andreszs/ComfyUI-OpenPose-Studio",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
@@ -39943,10 +39983,10 @@
       "id": "discovered-602387193c-comfyui-wiki",
       "name": "ComfyUI 워크플로 · 602387193c",
       "url": "https://github.com/602387193c/ComfyUI-wiki",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-15T19:29:17.102Z",
-      "lastSuccessAt": "2026-12-15T19:29:17.102Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-02T05:57:56.875Z",
+      "lastSuccessAt": "2027-01-02T05:57:56.875Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -40021,10 +40061,10 @@
       "id": "discovered-alwaysmavs-agent-skills",
       "name": "AI 이미지 제작 · alwaysmavs",
       "url": "https://github.com/alwaysmavs/agent-skills",
-      "status": "not-run",
-      "selectedThisRun": false,
-      "lastAttemptAt": "2026-12-30T06:08:28.393Z",
-      "lastSuccessAt": "2026-12-30T06:08:28.393Z",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-02T05:57:56.875Z",
+      "lastSuccessAt": "2027-01-02T05:57:56.875Z",
       "itemCount": 1,
       "newCount": 0,
       "changedCount": 0,
@@ -40073,8 +40113,8 @@
       "id": "discovered-botingw-rulebook-ai",
       "name": "바이브 코딩 · botingw",
       "url": "https://github.com/botingw/rulebook-ai",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
@@ -40307,8 +40347,8 @@
       "id": "discovered-u533fu540d-comfyui-cometapi-apimart",
       "name": "ComfyUI 워크플로 · u533fu540d",
       "url": "https://github.com/u533fu540d/ComfyUI-CometAPI-APIMart",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
       "itemCount": 1,
@@ -40320,10 +40360,36 @@
       "id": "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter",
       "name": "AI 이미지 제작 · computervisioneng",
       "url": "https://github.com/computervisioneng/dreambooth-stable-diffusion-python-tkinter",
-      "status": "ok",
-      "selectedThisRun": true,
+      "status": "not-run",
+      "selectedThisRun": false,
       "lastAttemptAt": "2027-01-01T06:42:12.644Z",
       "lastSuccessAt": "2027-01-01T06:42:12.644Z",
+      "itemCount": 1,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null
+    },
+    {
+      "id": "discovered-artokun-comfyui-mcp",
+      "name": "ComfyUI 워크플로 · artokun",
+      "url": "https://github.com/artokun/comfyui-mcp",
+      "status": "not-run",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "itemCount": 0,
+      "newCount": 0,
+      "changedCount": 0,
+      "error": null,
+      "selectedThisRun": false
+    },
+    {
+      "id": "discovered-jtydhr88-comfyui-workflow-encrypt",
+      "name": "ComfyUI 워크플로 · jtydhr88",
+      "url": "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt",
+      "status": "ok",
+      "selectedThisRun": true,
+      "lastAttemptAt": "2027-01-02T05:57:56.875Z",
+      "lastSuccessAt": "2027-01-02T05:57:56.875Z",
       "itemCount": 1,
       "newCount": 1,
       "changedCount": 0,
@@ -40357,6 +40423,40 @@
     }
   ],
   "runs": [
+    {
+      "at": "2027-01-02T05:57:56.875Z",
+      "newCount": 1,
+      "changedCount": 0,
+      "baseline": false,
+      "sourcesOk": 4,
+      "totalSources": 91,
+      "selectedSourceIds": [
+        "discovered-602387193c-comfyui-wiki",
+        "discovered-jtydhr88-comfyui-workflow-encrypt",
+        "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
+        "discovered-alwaysmavs-agent-skills"
+      ],
+      "selectedCount": 4,
+      "sampledItemIds": [
+        "6897e6ef626d6276cc8c",
+        "3a96fd4e3004de70e58e",
+        "c3562d612638d99bdc2b",
+        "b949dc4a9d0a0cf670e2"
+      ],
+      "discoveryQueries": [
+        {
+          "query": "ComfyUI workflow fork:false archived:false",
+          "page": 2,
+          "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        },
+        {
+          "query": "image generation workflow fork:false archived:false",
+          "page": 1,
+          "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        }
+      ],
+      "discoveryScope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다."
+    },
     {
       "at": "2027-01-01T06:42:12.644Z",
       "newCount": 1,
@@ -42826,62 +42926,48 @@
   "localization": {
     "language": "ko",
     "translated": 847,
-    "pending": 100,
+    "pending": 101,
     "updatedAt": "2026-11-14T09:04:24.779Z"
   },
   "discovery": {
-    "at": "2027-01-01T06:42:06.964Z",
+    "at": "2027-01-02T05:57:53.453Z",
     "provider": "github-public-search",
     "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
     "queries": [
       {
-        "query": "diffusion image tutorial fork:false archived:false",
-        "page": 1,
-        "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
-      },
-      {
-        "query": "ComfyUI video examples fork:false archived:false",
+        "query": "ComfyUI workflow fork:false archived:false",
         "page": 2,
-        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+        "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
       },
       {
-        "query": "ComfyUI video examples fork:false archived:false",
+        "query": "image generation workflow fork:false archived:false",
         "page": 1,
-        "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+        "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
       }
     ],
     "newSourceIds": [
-      "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter"
+      "discovered-artokun-comfyui-mcp",
+      "discovered-jtydhr88-comfyui-workflow-encrypt"
     ],
     "errors": [],
-    "poolCount": 79,
+    "poolCount": 81,
     "mode": "random",
     "seedSourceCount": 8,
-    "totalSourceCount": 87,
+    "totalSourceCount": 89,
     "selectedSourceIds": [
-      "discovered-ltdrdata-comfyui-workflow-component",
-      "discovered-u533fu540d-comfyui-cometapi-apimart",
-      "discovered-botingw-rulebook-ai",
-      "discovered-overtlids-overtli-studio-suite",
-      "discovered-thelumiereguy-creativecodingexamples",
+      "discovered-602387193c-comfyui-wiki",
+      "discovered-jtydhr88-comfyui-workflow-encrypt",
       "discovered-lh728-0-to-1-microservices-distributed-e-commerce-system-template",
-      "discovered-andreszs-comfyui-openpose-studio",
-      "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter",
-      "discovered-hrudayvikas0203-symposium-v2-0"
+      "discovered-alwaysmavs-agent-skills"
     ],
-    "selectedCount": 9,
+    "selectedCount": 4,
     "sampledItemIds": [
-      "7340fa7151df5e341841",
-      "68ee4175e7690412c8ed",
-      "5a0cbcb253a9354f17d0",
       "6897e6ef626d6276cc8c",
-      "796952b77a320ad4f6da",
-      "55d8550d6fe9374b4338",
-      "84c14f03c0c1d4b4ece0",
-      "541fc75ac5bea3a3b047",
-      "0e9233bd09f0785d6d0c"
+      "3a96fd4e3004de70e58e",
+      "c3562d612638d99bdc2b",
+      "b949dc4a9d0a0cf670e2"
     ],
-    "sampledCount": 9,
-    "selectedAt": "2027-01-01T06:42:12.658Z"
+    "sampledCount": 4,
+    "selectedAt": "2027-01-02T05:57:56.899Z"
   }
 }

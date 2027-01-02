@@ -1,27 +1,23 @@
 {
-  "at": "2027-01-01T06:42:06.964Z",
+  "at": "2027-01-02T05:57:53.453Z",
   "provider": "github-public-search",
   "scope": "GitHub 공개 저장소 검색과 README 확인만 수행합니다. 전체 웹·SNS를 크롤링하지 않습니다.",
   "queries": [
     {
-      "query": "diffusion image tutorial fork:false archived:false",
-      "page": 1,
-      "url": "https://api.github.com/search/repositories?q=diffusion%20image%20tutorial%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
-    },
-    {
-      "query": "ComfyUI video examples fork:false archived:false",
+      "query": "ComfyUI workflow fork:false archived:false",
       "page": 2,
-      "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
+      "url": "https://api.github.com/search/repositories?q=ComfyUI%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=2"
     },
     {
-      "query": "ComfyUI video examples fork:false archived:false",
+      "query": "image generation workflow fork:false archived:false",
       "page": 1,
-      "url": "https://api.github.com/search/repositories?q=ComfyUI%20video%20examples%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
+      "url": "https://api.github.com/search/repositories?q=image%20generation%20workflow%20fork%3Afalse%20archived%3Afalse&per_page=30&page=1"
     }
   ],
   "newSourceIds": [
-    "discovered-computervisioneng-dreambooth-stable-diffusion-python-tkinter"
+    "discovered-artokun-comfyui-mcp",
+    "discovered-jtydhr88-comfyui-workflow-encrypt"
   ],
   "errors": [],
-  "poolCount": 79
+  "poolCount": 81
 }
